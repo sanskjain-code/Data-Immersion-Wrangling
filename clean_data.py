@@ -1,7 +1,7 @@
 import pandas as pd
 
 # Load dataset
-df = pd.read_csv("dataset.csv")
+df = pd.read_csv("sales_dataset.csv")
 
 # First 5 rows
 print(df.head())
@@ -15,8 +15,8 @@ print(df.isnull().sum())
 # Remove duplicate rows
 df = df.drop_duplicates()
 
-# Fill missing Age values with average age
-df["Age"] = df["Age"].fillna(df["Age"].mean())
+# Fill missing values
+df = df.fillna("Not Available")
 
 # Save cleaned dataset
 df.to_csv("cleaned_dataset.csv", index=False)

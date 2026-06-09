@@ -1,892 +1,1001 @@
-PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
-1,0,3,"Braund, Mr. Owen Harris",male,22.0,1,0,A/5 21171,7.25,,S
-2,1,1,"Cumings, Mrs. John Bradley (Florence Briggs Thayer)",female,38.0,1,0,PC 17599,71.2833,C85,C
-3,1,3,"Heikkinen, Miss. Laina",female,26.0,0,0,STON/O2. 3101282,7.925,,S
-4,1,1,"Futrelle, Mrs. Jacques Heath (Lily May Peel)",female,35.0,1,0,113803,53.1,C123,S
-5,0,3,"Allen, Mr. William Henry",male,35.0,0,0,373450,8.05,,S
-6,0,3,"Moran, Mr. James",male,29.69911764705882,0,0,330877,8.4583,,Q
-7,0,1,"McCarthy, Mr. Timothy J",male,54.0,0,0,17463,51.8625,E46,S
-8,0,3,"Palsson, Master. Gosta Leonard",male,2.0,3,1,349909,21.075,,S
-9,1,3,"Johnson, Mrs. Oscar W (Elisabeth Vilhelmina Berg)",female,27.0,0,2,347742,11.1333,,S
-10,1,2,"Nasser, Mrs. Nicholas (Adele Achem)",female,14.0,1,0,237736,30.0708,,C
-11,1,3,"Sandstrom, Miss. Marguerite Rut",female,4.0,1,1,PP 9549,16.7,G6,S
-12,1,1,"Bonnell, Miss. Elizabeth",female,58.0,0,0,113783,26.55,C103,S
-13,0,3,"Saundercock, Mr. William Henry",male,20.0,0,0,A/5. 2151,8.05,,S
-14,0,3,"Andersson, Mr. Anders Johan",male,39.0,1,5,347082,31.275,,S
-15,0,3,"Vestrom, Miss. Hulda Amanda Adolfina",female,14.0,0,0,350406,7.8542,,S
-16,1,2,"Hewlett, Mrs. (Mary D Kingcome) ",female,55.0,0,0,248706,16.0,,S
-17,0,3,"Rice, Master. Eugene",male,2.0,4,1,382652,29.125,,Q
-18,1,2,"Williams, Mr. Charles Eugene",male,29.69911764705882,0,0,244373,13.0,,S
-19,0,3,"Vander Planke, Mrs. Julius (Emelia Maria Vandemoortele)",female,31.0,1,0,345763,18.0,,S
-20,1,3,"Masselmani, Mrs. Fatima",female,29.69911764705882,0,0,2649,7.225,,C
-21,0,2,"Fynney, Mr. Joseph J",male,35.0,0,0,239865,26.0,,S
-22,1,2,"Beesley, Mr. Lawrence",male,34.0,0,0,248698,13.0,D56,S
-23,1,3,"McGowan, Miss. Anna ""Annie""",female,15.0,0,0,330923,8.0292,,Q
-24,1,1,"Sloper, Mr. William Thompson",male,28.0,0,0,113788,35.5,A6,S
-25,0,3,"Palsson, Miss. Torborg Danira",female,8.0,3,1,349909,21.075,,S
-26,1,3,"Asplund, Mrs. Carl Oscar (Selma Augusta Emilia Johansson)",female,38.0,1,5,347077,31.3875,,S
-27,0,3,"Emir, Mr. Farred Chehab",male,29.69911764705882,0,0,2631,7.225,,C
-28,0,1,"Fortune, Mr. Charles Alexander",male,19.0,3,2,19950,263.0,C23 C25 C27,S
-29,1,3,"O'Dwyer, Miss. Ellen ""Nellie""",female,29.69911764705882,0,0,330959,7.8792,,Q
-30,0,3,"Todoroff, Mr. Lalio",male,29.69911764705882,0,0,349216,7.8958,,S
-31,0,1,"Uruchurtu, Don. Manuel E",male,40.0,0,0,PC 17601,27.7208,,C
-32,1,1,"Spencer, Mrs. William Augustus (Marie Eugenie)",female,29.69911764705882,1,0,PC 17569,146.5208,B78,C
-33,1,3,"Glynn, Miss. Mary Agatha",female,29.69911764705882,0,0,335677,7.75,,Q
-34,0,2,"Wheadon, Mr. Edward H",male,66.0,0,0,C.A. 24579,10.5,,S
-35,0,1,"Meyer, Mr. Edgar Joseph",male,28.0,1,0,PC 17604,82.1708,,C
-36,0,1,"Holverson, Mr. Alexander Oskar",male,42.0,1,0,113789,52.0,,S
-37,1,3,"Mamee, Mr. Hanna",male,29.69911764705882,0,0,2677,7.2292,,C
-38,0,3,"Cann, Mr. Ernest Charles",male,21.0,0,0,A./5. 2152,8.05,,S
-39,0,3,"Vander Planke, Miss. Augusta Maria",female,18.0,2,0,345764,18.0,,S
-40,1,3,"Nicola-Yarred, Miss. Jamila",female,14.0,1,0,2651,11.2417,,C
-41,0,3,"Ahlin, Mrs. Johan (Johanna Persdotter Larsson)",female,40.0,1,0,7546,9.475,,S
-42,0,2,"Turpin, Mrs. William John Robert (Dorothy Ann Wonnacott)",female,27.0,1,0,11668,21.0,,S
-43,0,3,"Kraeff, Mr. Theodor",male,29.69911764705882,0,0,349253,7.8958,,C
-44,1,2,"Laroche, Miss. Simonne Marie Anne Andree",female,3.0,1,2,SC/Paris 2123,41.5792,,C
-45,1,3,"Devaney, Miss. Margaret Delia",female,19.0,0,0,330958,7.8792,,Q
-46,0,3,"Rogers, Mr. William John",male,29.69911764705882,0,0,S.C./A.4. 23567,8.05,,S
-47,0,3,"Lennon, Mr. Denis",male,29.69911764705882,1,0,370371,15.5,,Q
-48,1,3,"O'Driscoll, Miss. Bridget",female,29.69911764705882,0,0,14311,7.75,,Q
-49,0,3,"Samaan, Mr. Youssef",male,29.69911764705882,2,0,2662,21.6792,,C
-50,0,3,"Arnold-Franchi, Mrs. Josef (Josefine Franchi)",female,18.0,1,0,349237,17.8,,S
-51,0,3,"Panula, Master. Juha Niilo",male,7.0,4,1,3101295,39.6875,,S
-52,0,3,"Nosworthy, Mr. Richard Cater",male,21.0,0,0,A/4. 39886,7.8,,S
-53,1,1,"Harper, Mrs. Henry Sleeper (Myna Haxtun)",female,49.0,1,0,PC 17572,76.7292,D33,C
-54,1,2,"Faunthorpe, Mrs. Lizzie (Elizabeth Anne Wilkinson)",female,29.0,1,0,2926,26.0,,S
-55,0,1,"Ostby, Mr. Engelhart Cornelius",male,65.0,0,1,113509,61.9792,B30,C
-56,1,1,"Woolner, Mr. Hugh",male,29.69911764705882,0,0,19947,35.5,C52,S
-57,1,2,"Rugg, Miss. Emily",female,21.0,0,0,C.A. 31026,10.5,,S
-58,0,3,"Novel, Mr. Mansouer",male,28.5,0,0,2697,7.2292,,C
-59,1,2,"West, Miss. Constance Mirium",female,5.0,1,2,C.A. 34651,27.75,,S
-60,0,3,"Goodwin, Master. William Frederick",male,11.0,5,2,CA 2144,46.9,,S
-61,0,3,"Sirayanian, Mr. Orsen",male,22.0,0,0,2669,7.2292,,C
-62,1,1,"Icard, Miss. Amelie",female,38.0,0,0,113572,80.0,B28,
-63,0,1,"Harris, Mr. Henry Birkhardt",male,45.0,1,0,36973,83.475,C83,S
-64,0,3,"Skoog, Master. Harald",male,4.0,3,2,347088,27.9,,S
-65,0,1,"Stewart, Mr. Albert A",male,29.69911764705882,0,0,PC 17605,27.7208,,C
-66,1,3,"Moubarek, Master. Gerios",male,29.69911764705882,1,1,2661,15.2458,,C
-67,1,2,"Nye, Mrs. (Elizabeth Ramell)",female,29.0,0,0,C.A. 29395,10.5,F33,S
-68,0,3,"Crease, Mr. Ernest James",male,19.0,0,0,S.P. 3464,8.1583,,S
-69,1,3,"Andersson, Miss. Erna Alexandra",female,17.0,4,2,3101281,7.925,,S
-70,0,3,"Kink, Mr. Vincenz",male,26.0,2,0,315151,8.6625,,S
-71,0,2,"Jenkin, Mr. Stephen Curnow",male,32.0,0,0,C.A. 33111,10.5,,S
-72,0,3,"Goodwin, Miss. Lillian Amy",female,16.0,5,2,CA 2144,46.9,,S
-73,0,2,"Hood, Mr. Ambrose Jr",male,21.0,0,0,S.O.C. 14879,73.5,,S
-74,0,3,"Chronopoulos, Mr. Apostolos",male,26.0,1,0,2680,14.4542,,C
-75,1,3,"Bing, Mr. Lee",male,32.0,0,0,1601,56.4958,,S
-76,0,3,"Moen, Mr. Sigurd Hansen",male,25.0,0,0,348123,7.65,F G73,S
-77,0,3,"Staneff, Mr. Ivan",male,29.69911764705882,0,0,349208,7.8958,,S
-78,0,3,"Moutal, Mr. Rahamin Haim",male,29.69911764705882,0,0,374746,8.05,,S
-79,1,2,"Caldwell, Master. Alden Gates",male,0.83,0,2,248738,29.0,,S
-80,1,3,"Dowdell, Miss. Elizabeth",female,30.0,0,0,364516,12.475,,S
-81,0,3,"Waelens, Mr. Achille",male,22.0,0,0,345767,9.0,,S
-82,1,3,"Sheerlinck, Mr. Jan Baptist",male,29.0,0,0,345779,9.5,,S
-83,1,3,"McDermott, Miss. Brigdet Delia",female,29.69911764705882,0,0,330932,7.7875,,Q
-84,0,1,"Carrau, Mr. Francisco M",male,28.0,0,0,113059,47.1,,S
-85,1,2,"Ilett, Miss. Bertha",female,17.0,0,0,SO/C 14885,10.5,,S
-86,1,3,"Backstrom, Mrs. Karl Alfred (Maria Mathilda Gustafsson)",female,33.0,3,0,3101278,15.85,,S
-87,0,3,"Ford, Mr. William Neal",male,16.0,1,3,W./C. 6608,34.375,,S
-88,0,3,"Slocovski, Mr. Selman Francis",male,29.69911764705882,0,0,SOTON/OQ 392086,8.05,,S
-89,1,1,"Fortune, Miss. Mabel Helen",female,23.0,3,2,19950,263.0,C23 C25 C27,S
-90,0,3,"Celotti, Mr. Francesco",male,24.0,0,0,343275,8.05,,S
-91,0,3,"Christmann, Mr. Emil",male,29.0,0,0,343276,8.05,,S
-92,0,3,"Andreasson, Mr. Paul Edvin",male,20.0,0,0,347466,7.8542,,S
-93,0,1,"Chaffee, Mr. Herbert Fuller",male,46.0,1,0,W.E.P. 5734,61.175,E31,S
-94,0,3,"Dean, Mr. Bertram Frank",male,26.0,1,2,C.A. 2315,20.575,,S
-95,0,3,"Coxon, Mr. Daniel",male,59.0,0,0,364500,7.25,,S
-96,0,3,"Shorney, Mr. Charles Joseph",male,29.69911764705882,0,0,374910,8.05,,S
-97,0,1,"Goldschmidt, Mr. George B",male,71.0,0,0,PC 17754,34.6542,A5,C
-98,1,1,"Greenfield, Mr. William Bertram",male,23.0,0,1,PC 17759,63.3583,D10 D12,C
-99,1,2,"Doling, Mrs. John T (Ada Julia Bone)",female,34.0,0,1,231919,23.0,,S
-100,0,2,"Kantor, Mr. Sinai",male,34.0,1,0,244367,26.0,,S
-101,0,3,"Petranec, Miss. Matilda",female,28.0,0,0,349245,7.8958,,S
-102,0,3,"Petroff, Mr. Pastcho (""Pentcho"")",male,29.69911764705882,0,0,349215,7.8958,,S
-103,0,1,"White, Mr. Richard Frasar",male,21.0,0,1,35281,77.2875,D26,S
-104,0,3,"Johansson, Mr. Gustaf Joel",male,33.0,0,0,7540,8.6542,,S
-105,0,3,"Gustafsson, Mr. Anders Vilhelm",male,37.0,2,0,3101276,7.925,,S
-106,0,3,"Mionoff, Mr. Stoytcho",male,28.0,0,0,349207,7.8958,,S
-107,1,3,"Salkjelsvik, Miss. Anna Kristine",female,21.0,0,0,343120,7.65,,S
-108,1,3,"Moss, Mr. Albert Johan",male,29.69911764705882,0,0,312991,7.775,,S
-109,0,3,"Rekic, Mr. Tido",male,38.0,0,0,349249,7.8958,,S
-110,1,3,"Moran, Miss. Bertha",female,29.69911764705882,1,0,371110,24.15,,Q
-111,0,1,"Porter, Mr. Walter Chamberlain",male,47.0,0,0,110465,52.0,C110,S
-112,0,3,"Zabour, Miss. Hileni",female,14.5,1,0,2665,14.4542,,C
-113,0,3,"Barton, Mr. David John",male,22.0,0,0,324669,8.05,,S
-114,0,3,"Jussila, Miss. Katriina",female,20.0,1,0,4136,9.825,,S
-115,0,3,"Attalah, Miss. Malake",female,17.0,0,0,2627,14.4583,,C
-116,0,3,"Pekoniemi, Mr. Edvard",male,21.0,0,0,STON/O 2. 3101294,7.925,,S
-117,0,3,"Connors, Mr. Patrick",male,70.5,0,0,370369,7.75,,Q
-118,0,2,"Turpin, Mr. William John Robert",male,29.0,1,0,11668,21.0,,S
-119,0,1,"Baxter, Mr. Quigg Edmond",male,24.0,0,1,PC 17558,247.5208,B58 B60,C
-120,0,3,"Andersson, Miss. Ellis Anna Maria",female,2.0,4,2,347082,31.275,,S
-121,0,2,"Hickman, Mr. Stanley George",male,21.0,2,0,S.O.C. 14879,73.5,,S
-122,0,3,"Moore, Mr. Leonard Charles",male,29.69911764705882,0,0,A4. 54510,8.05,,S
-123,0,2,"Nasser, Mr. Nicholas",male,32.5,1,0,237736,30.0708,,C
-124,1,2,"Webber, Miss. Susan",female,32.5,0,0,27267,13.0,E101,S
-125,0,1,"White, Mr. Percival Wayland",male,54.0,0,1,35281,77.2875,D26,S
-126,1,3,"Nicola-Yarred, Master. Elias",male,12.0,1,0,2651,11.2417,,C
-127,0,3,"McMahon, Mr. Martin",male,29.69911764705882,0,0,370372,7.75,,Q
-128,1,3,"Madsen, Mr. Fridtjof Arne",male,24.0,0,0,C 17369,7.1417,,S
-129,1,3,"Peter, Miss. Anna",female,29.69911764705882,1,1,2668,22.3583,F E69,C
-130,0,3,"Ekstrom, Mr. Johan",male,45.0,0,0,347061,6.975,,S
-131,0,3,"Drazenoic, Mr. Jozef",male,33.0,0,0,349241,7.8958,,C
-132,0,3,"Coelho, Mr. Domingos Fernandeo",male,20.0,0,0,SOTON/O.Q. 3101307,7.05,,S
-133,0,3,"Robins, Mrs. Alexander A (Grace Charity Laury)",female,47.0,1,0,A/5. 3337,14.5,,S
-134,1,2,"Weisz, Mrs. Leopold (Mathilde Francoise Pede)",female,29.0,1,0,228414,26.0,,S
-135,0,2,"Sobey, Mr. Samuel James Hayden",male,25.0,0,0,C.A. 29178,13.0,,S
-136,0,2,"Richard, Mr. Emile",male,23.0,0,0,SC/PARIS 2133,15.0458,,C
-137,1,1,"Newsom, Miss. Helen Monypeny",female,19.0,0,2,11752,26.2833,D47,S
-138,0,1,"Futrelle, Mr. Jacques Heath",male,37.0,1,0,113803,53.1,C123,S
-139,0,3,"Osen, Mr. Olaf Elon",male,16.0,0,0,7534,9.2167,,S
-140,0,1,"Giglio, Mr. Victor",male,24.0,0,0,PC 17593,79.2,B86,C
-141,0,3,"Boulos, Mrs. Joseph (Sultana)",female,29.69911764705882,0,2,2678,15.2458,,C
-142,1,3,"Nysten, Miss. Anna Sofia",female,22.0,0,0,347081,7.75,,S
-143,1,3,"Hakkarainen, Mrs. Pekka Pietari (Elin Matilda Dolck)",female,24.0,1,0,STON/O2. 3101279,15.85,,S
-144,0,3,"Burke, Mr. Jeremiah",male,19.0,0,0,365222,6.75,,Q
-145,0,2,"Andrew, Mr. Edgardo Samuel",male,18.0,0,0,231945,11.5,,S
-146,0,2,"Nicholls, Mr. Joseph Charles",male,19.0,1,1,C.A. 33112,36.75,,S
-147,1,3,"Andersson, Mr. August Edvard (""Wennerstrom"")",male,27.0,0,0,350043,7.7958,,S
-148,0,3,"Ford, Miss. Robina Maggie ""Ruby""",female,9.0,2,2,W./C. 6608,34.375,,S
-149,0,2,"Navratil, Mr. Michel (""Louis M Hoffman"")",male,36.5,0,2,230080,26.0,F2,S
-150,0,2,"Byles, Rev. Thomas Roussel Davids",male,42.0,0,0,244310,13.0,,S
-151,0,2,"Bateman, Rev. Robert James",male,51.0,0,0,S.O.P. 1166,12.525,,S
-152,1,1,"Pears, Mrs. Thomas (Edith Wearne)",female,22.0,1,0,113776,66.6,C2,S
-153,0,3,"Meo, Mr. Alfonzo",male,55.5,0,0,A.5. 11206,8.05,,S
-154,0,3,"van Billiard, Mr. Austin Blyler",male,40.5,0,2,A/5. 851,14.5,,S
-155,0,3,"Olsen, Mr. Ole Martin",male,29.69911764705882,0,0,Fa 265302,7.3125,,S
-156,0,1,"Williams, Mr. Charles Duane",male,51.0,0,1,PC 17597,61.3792,,C
-157,1,3,"Gilnagh, Miss. Katherine ""Katie""",female,16.0,0,0,35851,7.7333,,Q
-158,0,3,"Corn, Mr. Harry",male,30.0,0,0,SOTON/OQ 392090,8.05,,S
-159,0,3,"Smiljanic, Mr. Mile",male,29.69911764705882,0,0,315037,8.6625,,S
-160,0,3,"Sage, Master. Thomas Henry",male,29.69911764705882,8,2,CA. 2343,69.55,,S
-161,0,3,"Cribb, Mr. John Hatfield",male,44.0,0,1,371362,16.1,,S
-162,1,2,"Watt, Mrs. James (Elizabeth ""Bessie"" Inglis Milne)",female,40.0,0,0,C.A. 33595,15.75,,S
-163,0,3,"Bengtsson, Mr. John Viktor",male,26.0,0,0,347068,7.775,,S
-164,0,3,"Calic, Mr. Jovo",male,17.0,0,0,315093,8.6625,,S
-165,0,3,"Panula, Master. Eino Viljami",male,1.0,4,1,3101295,39.6875,,S
-166,1,3,"Goldsmith, Master. Frank John William ""Frankie""",male,9.0,0,2,363291,20.525,,S
-167,1,1,"Chibnall, Mrs. (Edith Martha Bowerman)",female,29.69911764705882,0,1,113505,55.0,E33,S
-168,0,3,"Skoog, Mrs. William (Anna Bernhardina Karlsson)",female,45.0,1,4,347088,27.9,,S
-169,0,1,"Baumann, Mr. John D",male,29.69911764705882,0,0,PC 17318,25.925,,S
-170,0,3,"Ling, Mr. Lee",male,28.0,0,0,1601,56.4958,,S
-171,0,1,"Van der hoef, Mr. Wyckoff",male,61.0,0,0,111240,33.5,B19,S
-172,0,3,"Rice, Master. Arthur",male,4.0,4,1,382652,29.125,,Q
-173,1,3,"Johnson, Miss. Eleanor Ileen",female,1.0,1,1,347742,11.1333,,S
-174,0,3,"Sivola, Mr. Antti Wilhelm",male,21.0,0,0,STON/O 2. 3101280,7.925,,S
-175,0,1,"Smith, Mr. James Clinch",male,56.0,0,0,17764,30.6958,A7,C
-176,0,3,"Klasen, Mr. Klas Albin",male,18.0,1,1,350404,7.8542,,S
-177,0,3,"Lefebre, Master. Henry Forbes",male,29.69911764705882,3,1,4133,25.4667,,S
-178,0,1,"Isham, Miss. Ann Elizabeth",female,50.0,0,0,PC 17595,28.7125,C49,C
-179,0,2,"Hale, Mr. Reginald",male,30.0,0,0,250653,13.0,,S
-180,0,3,"Leonard, Mr. Lionel",male,36.0,0,0,LINE,0.0,,S
-181,0,3,"Sage, Miss. Constance Gladys",female,29.69911764705882,8,2,CA. 2343,69.55,,S
-182,0,2,"Pernot, Mr. Rene",male,29.69911764705882,0,0,SC/PARIS 2131,15.05,,C
-183,0,3,"Asplund, Master. Clarence Gustaf Hugo",male,9.0,4,2,347077,31.3875,,S
-184,1,2,"Becker, Master. Richard F",male,1.0,2,1,230136,39.0,F4,S
-185,1,3,"Kink-Heilmann, Miss. Luise Gretchen",female,4.0,0,2,315153,22.025,,S
-186,0,1,"Rood, Mr. Hugh Roscoe",male,29.69911764705882,0,0,113767,50.0,A32,S
-187,1,3,"O'Brien, Mrs. Thomas (Johanna ""Hannah"" Godfrey)",female,29.69911764705882,1,0,370365,15.5,,Q
-188,1,1,"Romaine, Mr. Charles Hallace (""Mr C Rolmane"")",male,45.0,0,0,111428,26.55,,S
-189,0,3,"Bourke, Mr. John",male,40.0,1,1,364849,15.5,,Q
-190,0,3,"Turcin, Mr. Stjepan",male,36.0,0,0,349247,7.8958,,S
-191,1,2,"Pinsky, Mrs. (Rosa)",female,32.0,0,0,234604,13.0,,S
-192,0,2,"Carbines, Mr. William",male,19.0,0,0,28424,13.0,,S
-193,1,3,"Andersen-Jensen, Miss. Carla Christine Nielsine",female,19.0,1,0,350046,7.8542,,S
-194,1,2,"Navratil, Master. Michel M",male,3.0,1,1,230080,26.0,F2,S
-195,1,1,"Brown, Mrs. James Joseph (Margaret Tobin)",female,44.0,0,0,PC 17610,27.7208,B4,C
-196,1,1,"Lurette, Miss. Elise",female,58.0,0,0,PC 17569,146.5208,B80,C
-197,0,3,"Mernagh, Mr. Robert",male,29.69911764705882,0,0,368703,7.75,,Q
-198,0,3,"Olsen, Mr. Karl Siegwart Andreas",male,42.0,0,1,4579,8.4042,,S
-199,1,3,"Madigan, Miss. Margaret ""Maggie""",female,29.69911764705882,0,0,370370,7.75,,Q
-200,0,2,"Yrois, Miss. Henriette (""Mrs Harbeck"")",female,24.0,0,0,248747,13.0,,S
-201,0,3,"Vande Walle, Mr. Nestor Cyriel",male,28.0,0,0,345770,9.5,,S
-202,0,3,"Sage, Mr. Frederick",male,29.69911764705882,8,2,CA. 2343,69.55,,S
-203,0,3,"Johanson, Mr. Jakob Alfred",male,34.0,0,0,3101264,6.4958,,S
-204,0,3,"Youseff, Mr. Gerious",male,45.5,0,0,2628,7.225,,C
-205,1,3,"Cohen, Mr. Gurshon ""Gus""",male,18.0,0,0,A/5 3540,8.05,,S
-206,0,3,"Strom, Miss. Telma Matilda",female,2.0,0,1,347054,10.4625,G6,S
-207,0,3,"Backstrom, Mr. Karl Alfred",male,32.0,1,0,3101278,15.85,,S
-208,1,3,"Albimona, Mr. Nassef Cassem",male,26.0,0,0,2699,18.7875,,C
-209,1,3,"Carr, Miss. Helen ""Ellen""",female,16.0,0,0,367231,7.75,,Q
-210,1,1,"Blank, Mr. Henry",male,40.0,0,0,112277,31.0,A31,C
-211,0,3,"Ali, Mr. Ahmed",male,24.0,0,0,SOTON/O.Q. 3101311,7.05,,S
-212,1,2,"Cameron, Miss. Clear Annie",female,35.0,0,0,F.C.C. 13528,21.0,,S
-213,0,3,"Perkin, Mr. John Henry",male,22.0,0,0,A/5 21174,7.25,,S
-214,0,2,"Givard, Mr. Hans Kristensen",male,30.0,0,0,250646,13.0,,S
-215,0,3,"Kiernan, Mr. Philip",male,29.69911764705882,1,0,367229,7.75,,Q
-216,1,1,"Newell, Miss. Madeleine",female,31.0,1,0,35273,113.275,D36,C
-217,1,3,"Honkanen, Miss. Eliina",female,27.0,0,0,STON/O2. 3101283,7.925,,S
-218,0,2,"Jacobsohn, Mr. Sidney Samuel",male,42.0,1,0,243847,27.0,,S
-219,1,1,"Bazzani, Miss. Albina",female,32.0,0,0,11813,76.2917,D15,C
-220,0,2,"Harris, Mr. Walter",male,30.0,0,0,W/C 14208,10.5,,S
-221,1,3,"Sunderland, Mr. Victor Francis",male,16.0,0,0,SOTON/OQ 392089,8.05,,S
-222,0,2,"Bracken, Mr. James H",male,27.0,0,0,220367,13.0,,S
-223,0,3,"Green, Mr. George Henry",male,51.0,0,0,21440,8.05,,S
-224,0,3,"Nenkoff, Mr. Christo",male,29.69911764705882,0,0,349234,7.8958,,S
-225,1,1,"Hoyt, Mr. Frederick Maxfield",male,38.0,1,0,19943,90.0,C93,S
-226,0,3,"Berglund, Mr. Karl Ivar Sven",male,22.0,0,0,PP 4348,9.35,,S
-227,1,2,"Mellors, Mr. William John",male,19.0,0,0,SW/PP 751,10.5,,S
-228,0,3,"Lovell, Mr. John Hall (""Henry"")",male,20.5,0,0,A/5 21173,7.25,,S
-229,0,2,"Fahlstrom, Mr. Arne Jonas",male,18.0,0,0,236171,13.0,,S
-230,0,3,"Lefebre, Miss. Mathilde",female,29.69911764705882,3,1,4133,25.4667,,S
-231,1,1,"Harris, Mrs. Henry Birkhardt (Irene Wallach)",female,35.0,1,0,36973,83.475,C83,S
-232,0,3,"Larsson, Mr. Bengt Edvin",male,29.0,0,0,347067,7.775,,S
-233,0,2,"Sjostedt, Mr. Ernst Adolf",male,59.0,0,0,237442,13.5,,S
-234,1,3,"Asplund, Miss. Lillian Gertrud",female,5.0,4,2,347077,31.3875,,S
-235,0,2,"Leyson, Mr. Robert William Norman",male,24.0,0,0,C.A. 29566,10.5,,S
-236,0,3,"Harknett, Miss. Alice Phoebe",female,29.69911764705882,0,0,W./C. 6609,7.55,,S
-237,0,2,"Hold, Mr. Stephen",male,44.0,1,0,26707,26.0,,S
-238,1,2,"Collyer, Miss. Marjorie ""Lottie""",female,8.0,0,2,C.A. 31921,26.25,,S
-239,0,2,"Pengelly, Mr. Frederick William",male,19.0,0,0,28665,10.5,,S
-240,0,2,"Hunt, Mr. George Henry",male,33.0,0,0,SCO/W 1585,12.275,,S
-241,0,3,"Zabour, Miss. Thamine",female,29.69911764705882,1,0,2665,14.4542,,C
-242,1,3,"Murphy, Miss. Katherine ""Kate""",female,29.69911764705882,1,0,367230,15.5,,Q
-243,0,2,"Coleridge, Mr. Reginald Charles",male,29.0,0,0,W./C. 14263,10.5,,S
-244,0,3,"Maenpaa, Mr. Matti Alexanteri",male,22.0,0,0,STON/O 2. 3101275,7.125,,S
-245,0,3,"Attalah, Mr. Sleiman",male,30.0,0,0,2694,7.225,,C
-246,0,1,"Minahan, Dr. William Edward",male,44.0,2,0,19928,90.0,C78,Q
-247,0,3,"Lindahl, Miss. Agda Thorilda Viktoria",female,25.0,0,0,347071,7.775,,S
-248,1,2,"Hamalainen, Mrs. William (Anna)",female,24.0,0,2,250649,14.5,,S
-249,1,1,"Beckwith, Mr. Richard Leonard",male,37.0,1,1,11751,52.5542,D35,S
-250,0,2,"Carter, Rev. Ernest Courtenay",male,54.0,1,0,244252,26.0,,S
-251,0,3,"Reed, Mr. James George",male,29.69911764705882,0,0,362316,7.25,,S
-252,0,3,"Strom, Mrs. Wilhelm (Elna Matilda Persson)",female,29.0,1,1,347054,10.4625,G6,S
-253,0,1,"Stead, Mr. William Thomas",male,62.0,0,0,113514,26.55,C87,S
-254,0,3,"Lobb, Mr. William Arthur",male,30.0,1,0,A/5. 3336,16.1,,S
-255,0,3,"Rosblom, Mrs. Viktor (Helena Wilhelmina)",female,41.0,0,2,370129,20.2125,,S
-256,1,3,"Touma, Mrs. Darwis (Hanne Youssef Razi)",female,29.0,0,2,2650,15.2458,,C
-257,1,1,"Thorne, Mrs. Gertrude Maybelle",female,29.69911764705882,0,0,PC 17585,79.2,,C
-258,1,1,"Cherry, Miss. Gladys",female,30.0,0,0,110152,86.5,B77,S
-259,1,1,"Ward, Miss. Anna",female,35.0,0,0,PC 17755,512.3292,,C
-260,1,2,"Parrish, Mrs. (Lutie Davis)",female,50.0,0,1,230433,26.0,,S
-261,0,3,"Smith, Mr. Thomas",male,29.69911764705882,0,0,384461,7.75,,Q
-262,1,3,"Asplund, Master. Edvin Rojj Felix",male,3.0,4,2,347077,31.3875,,S
-263,0,1,"Taussig, Mr. Emil",male,52.0,1,1,110413,79.65,E67,S
-264,0,1,"Harrison, Mr. William",male,40.0,0,0,112059,0.0,B94,S
-265,0,3,"Henry, Miss. Delia",female,29.69911764705882,0,0,382649,7.75,,Q
-266,0,2,"Reeves, Mr. David",male,36.0,0,0,C.A. 17248,10.5,,S
-267,0,3,"Panula, Mr. Ernesti Arvid",male,16.0,4,1,3101295,39.6875,,S
-268,1,3,"Persson, Mr. Ernst Ulrik",male,25.0,1,0,347083,7.775,,S
-269,1,1,"Graham, Mrs. William Thompson (Edith Junkins)",female,58.0,0,1,PC 17582,153.4625,C125,S
-270,1,1,"Bissette, Miss. Amelia",female,35.0,0,0,PC 17760,135.6333,C99,S
-271,0,1,"Cairns, Mr. Alexander",male,29.69911764705882,0,0,113798,31.0,,S
-272,1,3,"Tornquist, Mr. William Henry",male,25.0,0,0,LINE,0.0,,S
-273,1,2,"Mellinger, Mrs. (Elizabeth Anne Maidment)",female,41.0,0,1,250644,19.5,,S
-274,0,1,"Natsch, Mr. Charles H",male,37.0,0,1,PC 17596,29.7,C118,C
-275,1,3,"Healy, Miss. Hanora ""Nora""",female,29.69911764705882,0,0,370375,7.75,,Q
-276,1,1,"Andrews, Miss. Kornelia Theodosia",female,63.0,1,0,13502,77.9583,D7,S
-277,0,3,"Lindblom, Miss. Augusta Charlotta",female,45.0,0,0,347073,7.75,,S
-278,0,2,"Parkes, Mr. Francis ""Frank""",male,29.69911764705882,0,0,239853,0.0,,S
-279,0,3,"Rice, Master. Eric",male,7.0,4,1,382652,29.125,,Q
-280,1,3,"Abbott, Mrs. Stanton (Rosa Hunt)",female,35.0,1,1,C.A. 2673,20.25,,S
-281,0,3,"Duane, Mr. Frank",male,65.0,0,0,336439,7.75,,Q
-282,0,3,"Olsson, Mr. Nils Johan Goransson",male,28.0,0,0,347464,7.8542,,S
-283,0,3,"de Pelsmaeker, Mr. Alfons",male,16.0,0,0,345778,9.5,,S
-284,1,3,"Dorking, Mr. Edward Arthur",male,19.0,0,0,A/5. 10482,8.05,,S
-285,0,1,"Smith, Mr. Richard William",male,29.69911764705882,0,0,113056,26.0,A19,S
-286,0,3,"Stankovic, Mr. Ivan",male,33.0,0,0,349239,8.6625,,C
-287,1,3,"de Mulder, Mr. Theodore",male,30.0,0,0,345774,9.5,,S
-288,0,3,"Naidenoff, Mr. Penko",male,22.0,0,0,349206,7.8958,,S
-289,1,2,"Hosono, Mr. Masabumi",male,42.0,0,0,237798,13.0,,S
-290,1,3,"Connolly, Miss. Kate",female,22.0,0,0,370373,7.75,,Q
-291,1,1,"Barber, Miss. Ellen ""Nellie""",female,26.0,0,0,19877,78.85,,S
-292,1,1,"Bishop, Mrs. Dickinson H (Helen Walton)",female,19.0,1,0,11967,91.0792,B49,C
-293,0,2,"Levy, Mr. Rene Jacques",male,36.0,0,0,SC/Paris 2163,12.875,D,C
-294,0,3,"Haas, Miss. Aloisia",female,24.0,0,0,349236,8.85,,S
-295,0,3,"Mineff, Mr. Ivan",male,24.0,0,0,349233,7.8958,,S
-296,0,1,"Lewy, Mr. Ervin G",male,29.69911764705882,0,0,PC 17612,27.7208,,C
-297,0,3,"Hanna, Mr. Mansour",male,23.5,0,0,2693,7.2292,,C
-298,0,1,"Allison, Miss. Helen Loraine",female,2.0,1,2,113781,151.55,C22 C26,S
-299,1,1,"Saalfeld, Mr. Adolphe",male,29.69911764705882,0,0,19988,30.5,C106,S
-300,1,1,"Baxter, Mrs. James (Helene DeLaudeniere Chaput)",female,50.0,0,1,PC 17558,247.5208,B58 B60,C
-301,1,3,"Kelly, Miss. Anna Katherine ""Annie Kate""",female,29.69911764705882,0,0,9234,7.75,,Q
-302,1,3,"McCoy, Mr. Bernard",male,29.69911764705882,2,0,367226,23.25,,Q
-303,0,3,"Johnson, Mr. William Cahoone Jr",male,19.0,0,0,LINE,0.0,,S
-304,1,2,"Keane, Miss. Nora A",female,29.69911764705882,0,0,226593,12.35,E101,Q
-305,0,3,"Williams, Mr. Howard Hugh ""Harry""",male,29.69911764705882,0,0,A/5 2466,8.05,,S
-306,1,1,"Allison, Master. Hudson Trevor",male,0.92,1,2,113781,151.55,C22 C26,S
-307,1,1,"Fleming, Miss. Margaret",female,29.69911764705882,0,0,17421,110.8833,,C
-308,1,1,"Penasco y Castellana, Mrs. Victor de Satode (Maria Josefa Perez de Soto y Vallejo)",female,17.0,1,0,PC 17758,108.9,C65,C
-309,0,2,"Abelson, Mr. Samuel",male,30.0,1,0,P/PP 3381,24.0,,C
-310,1,1,"Francatelli, Miss. Laura Mabel",female,30.0,0,0,PC 17485,56.9292,E36,C
-311,1,1,"Hays, Miss. Margaret Bechstein",female,24.0,0,0,11767,83.1583,C54,C
-312,1,1,"Ryerson, Miss. Emily Borie",female,18.0,2,2,PC 17608,262.375,B57 B59 B63 B66,C
-313,0,2,"Lahtinen, Mrs. William (Anna Sylfven)",female,26.0,1,1,250651,26.0,,S
-314,0,3,"Hendekovic, Mr. Ignjac",male,28.0,0,0,349243,7.8958,,S
-315,0,2,"Hart, Mr. Benjamin",male,43.0,1,1,F.C.C. 13529,26.25,,S
-316,1,3,"Nilsson, Miss. Helmina Josefina",female,26.0,0,0,347470,7.8542,,S
-317,1,2,"Kantor, Mrs. Sinai (Miriam Sternin)",female,24.0,1,0,244367,26.0,,S
-318,0,2,"Moraweck, Dr. Ernest",male,54.0,0,0,29011,14.0,,S
-319,1,1,"Wick, Miss. Mary Natalie",female,31.0,0,2,36928,164.8667,C7,S
-320,1,1,"Spedden, Mrs. Frederic Oakley (Margaretta Corning Stone)",female,40.0,1,1,16966,134.5,E34,C
-321,0,3,"Dennis, Mr. Samuel",male,22.0,0,0,A/5 21172,7.25,,S
-322,0,3,"Danoff, Mr. Yoto",male,27.0,0,0,349219,7.8958,,S
-323,1,2,"Slayter, Miss. Hilda Mary",female,30.0,0,0,234818,12.35,,Q
-324,1,2,"Caldwell, Mrs. Albert Francis (Sylvia Mae Harbaugh)",female,22.0,1,1,248738,29.0,,S
-325,0,3,"Sage, Mr. George John Jr",male,29.69911764705882,8,2,CA. 2343,69.55,,S
-326,1,1,"Young, Miss. Marie Grice",female,36.0,0,0,PC 17760,135.6333,C32,C
-327,0,3,"Nysveen, Mr. Johan Hansen",male,61.0,0,0,345364,6.2375,,S
-328,1,2,"Ball, Mrs. (Ada E Hall)",female,36.0,0,0,28551,13.0,D,S
-329,1,3,"Goldsmith, Mrs. Frank John (Emily Alice Brown)",female,31.0,1,1,363291,20.525,,S
-330,1,1,"Hippach, Miss. Jean Gertrude",female,16.0,0,1,111361,57.9792,B18,C
-331,1,3,"McCoy, Miss. Agnes",female,29.69911764705882,2,0,367226,23.25,,Q
-332,0,1,"Partner, Mr. Austen",male,45.5,0,0,113043,28.5,C124,S
-333,0,1,"Graham, Mr. George Edward",male,38.0,0,1,PC 17582,153.4625,C91,S
-334,0,3,"Vander Planke, Mr. Leo Edmondus",male,16.0,2,0,345764,18.0,,S
-335,1,1,"Frauenthal, Mrs. Henry William (Clara Heinsheimer)",female,29.69911764705882,1,0,PC 17611,133.65,,S
-336,0,3,"Denkoff, Mr. Mitto",male,29.69911764705882,0,0,349225,7.8958,,S
-337,0,1,"Pears, Mr. Thomas Clinton",male,29.0,1,0,113776,66.6,C2,S
-338,1,1,"Burns, Miss. Elizabeth Margaret",female,41.0,0,0,16966,134.5,E40,C
-339,1,3,"Dahl, Mr. Karl Edwart",male,45.0,0,0,7598,8.05,,S
-340,0,1,"Blackwell, Mr. Stephen Weart",male,45.0,0,0,113784,35.5,T,S
-341,1,2,"Navratil, Master. Edmond Roger",male,2.0,1,1,230080,26.0,F2,S
-342,1,1,"Fortune, Miss. Alice Elizabeth",female,24.0,3,2,19950,263.0,C23 C25 C27,S
-343,0,2,"Collander, Mr. Erik Gustaf",male,28.0,0,0,248740,13.0,,S
-344,0,2,"Sedgwick, Mr. Charles Frederick Waddington",male,25.0,0,0,244361,13.0,,S
-345,0,2,"Fox, Mr. Stanley Hubert",male,36.0,0,0,229236,13.0,,S
-346,1,2,"Brown, Miss. Amelia ""Mildred""",female,24.0,0,0,248733,13.0,F33,S
-347,1,2,"Smith, Miss. Marion Elsie",female,40.0,0,0,31418,13.0,,S
-348,1,3,"Davison, Mrs. Thomas Henry (Mary E Finck)",female,29.69911764705882,1,0,386525,16.1,,S
-349,1,3,"Coutts, Master. William Loch ""William""",male,3.0,1,1,C.A. 37671,15.9,,S
-350,0,3,"Dimic, Mr. Jovan",male,42.0,0,0,315088,8.6625,,S
-351,0,3,"Odahl, Mr. Nils Martin",male,23.0,0,0,7267,9.225,,S
-352,0,1,"Williams-Lambert, Mr. Fletcher Fellows",male,29.69911764705882,0,0,113510,35.0,C128,S
-353,0,3,"Elias, Mr. Tannous",male,15.0,1,1,2695,7.2292,,C
-354,0,3,"Arnold-Franchi, Mr. Josef",male,25.0,1,0,349237,17.8,,S
-355,0,3,"Yousif, Mr. Wazli",male,29.69911764705882,0,0,2647,7.225,,C
-356,0,3,"Vanden Steen, Mr. Leo Peter",male,28.0,0,0,345783,9.5,,S
-357,1,1,"Bowerman, Miss. Elsie Edith",female,22.0,0,1,113505,55.0,E33,S
-358,0,2,"Funk, Miss. Annie Clemmer",female,38.0,0,0,237671,13.0,,S
-359,1,3,"McGovern, Miss. Mary",female,29.69911764705882,0,0,330931,7.8792,,Q
-360,1,3,"Mockler, Miss. Helen Mary ""Ellie""",female,29.69911764705882,0,0,330980,7.8792,,Q
-361,0,3,"Skoog, Mr. Wilhelm",male,40.0,1,4,347088,27.9,,S
-362,0,2,"del Carlo, Mr. Sebastiano",male,29.0,1,0,SC/PARIS 2167,27.7208,,C
-363,0,3,"Barbara, Mrs. (Catherine David)",female,45.0,0,1,2691,14.4542,,C
-364,0,3,"Asim, Mr. Adola",male,35.0,0,0,SOTON/O.Q. 3101310,7.05,,S
-365,0,3,"O'Brien, Mr. Thomas",male,29.69911764705882,1,0,370365,15.5,,Q
-366,0,3,"Adahl, Mr. Mauritz Nils Martin",male,30.0,0,0,C 7076,7.25,,S
-367,1,1,"Warren, Mrs. Frank Manley (Anna Sophia Atkinson)",female,60.0,1,0,110813,75.25,D37,C
-368,1,3,"Moussa, Mrs. (Mantoura Boulos)",female,29.69911764705882,0,0,2626,7.2292,,C
-369,1,3,"Jermyn, Miss. Annie",female,29.69911764705882,0,0,14313,7.75,,Q
-370,1,1,"Aubart, Mme. Leontine Pauline",female,24.0,0,0,PC 17477,69.3,B35,C
-371,1,1,"Harder, Mr. George Achilles",male,25.0,1,0,11765,55.4417,E50,C
-372,0,3,"Wiklund, Mr. Jakob Alfred",male,18.0,1,0,3101267,6.4958,,S
-373,0,3,"Beavan, Mr. William Thomas",male,19.0,0,0,323951,8.05,,S
-374,0,1,"Ringhini, Mr. Sante",male,22.0,0,0,PC 17760,135.6333,,C
-375,0,3,"Palsson, Miss. Stina Viola",female,3.0,3,1,349909,21.075,,S
-376,1,1,"Meyer, Mrs. Edgar Joseph (Leila Saks)",female,29.69911764705882,1,0,PC 17604,82.1708,,C
-377,1,3,"Landergren, Miss. Aurora Adelia",female,22.0,0,0,C 7077,7.25,,S
-378,0,1,"Widener, Mr. Harry Elkins",male,27.0,0,2,113503,211.5,C82,C
-379,0,3,"Betros, Mr. Tannous",male,20.0,0,0,2648,4.0125,,C
-380,0,3,"Gustafsson, Mr. Karl Gideon",male,19.0,0,0,347069,7.775,,S
-381,1,1,"Bidois, Miss. Rosalie",female,42.0,0,0,PC 17757,227.525,,C
-382,1,3,"Nakid, Miss. Maria (""Mary"")",female,1.0,0,2,2653,15.7417,,C
-383,0,3,"Tikkanen, Mr. Juho",male,32.0,0,0,STON/O 2. 3101293,7.925,,S
-384,1,1,"Holverson, Mrs. Alexander Oskar (Mary Aline Towner)",female,35.0,1,0,113789,52.0,,S
-385,0,3,"Plotcharsky, Mr. Vasil",male,29.69911764705882,0,0,349227,7.8958,,S
-386,0,2,"Davies, Mr. Charles Henry",male,18.0,0,0,S.O.C. 14879,73.5,,S
-387,0,3,"Goodwin, Master. Sidney Leonard",male,1.0,5,2,CA 2144,46.9,,S
-388,1,2,"Buss, Miss. Kate",female,36.0,0,0,27849,13.0,,S
-389,0,3,"Sadlier, Mr. Matthew",male,29.69911764705882,0,0,367655,7.7292,,Q
-390,1,2,"Lehmann, Miss. Bertha",female,17.0,0,0,SC 1748,12.0,,C
-391,1,1,"Carter, Mr. William Ernest",male,36.0,1,2,113760,120.0,B96 B98,S
-392,1,3,"Jansson, Mr. Carl Olof",male,21.0,0,0,350034,7.7958,,S
-393,0,3,"Gustafsson, Mr. Johan Birger",male,28.0,2,0,3101277,7.925,,S
-394,1,1,"Newell, Miss. Marjorie",female,23.0,1,0,35273,113.275,D36,C
-395,1,3,"Sandstrom, Mrs. Hjalmar (Agnes Charlotta Bengtsson)",female,24.0,0,2,PP 9549,16.7,G6,S
-396,0,3,"Johansson, Mr. Erik",male,22.0,0,0,350052,7.7958,,S
-397,0,3,"Olsson, Miss. Elina",female,31.0,0,0,350407,7.8542,,S
-398,0,2,"McKane, Mr. Peter David",male,46.0,0,0,28403,26.0,,S
-399,0,2,"Pain, Dr. Alfred",male,23.0,0,0,244278,10.5,,S
-400,1,2,"Trout, Mrs. William H (Jessie L)",female,28.0,0,0,240929,12.65,,S
-401,1,3,"Niskanen, Mr. Juha",male,39.0,0,0,STON/O 2. 3101289,7.925,,S
-402,0,3,"Adams, Mr. John",male,26.0,0,0,341826,8.05,,S
-403,0,3,"Jussila, Miss. Mari Aina",female,21.0,1,0,4137,9.825,,S
-404,0,3,"Hakkarainen, Mr. Pekka Pietari",male,28.0,1,0,STON/O2. 3101279,15.85,,S
-405,0,3,"Oreskovic, Miss. Marija",female,20.0,0,0,315096,8.6625,,S
-406,0,2,"Gale, Mr. Shadrach",male,34.0,1,0,28664,21.0,,S
-407,0,3,"Widegren, Mr. Carl/Charles Peter",male,51.0,0,0,347064,7.75,,S
-408,1,2,"Richards, Master. William Rowe",male,3.0,1,1,29106,18.75,,S
-409,0,3,"Birkeland, Mr. Hans Martin Monsen",male,21.0,0,0,312992,7.775,,S
-410,0,3,"Lefebre, Miss. Ida",female,29.69911764705882,3,1,4133,25.4667,,S
-411,0,3,"Sdycoff, Mr. Todor",male,29.69911764705882,0,0,349222,7.8958,,S
-412,0,3,"Hart, Mr. Henry",male,29.69911764705882,0,0,394140,6.8583,,Q
-413,1,1,"Minahan, Miss. Daisy E",female,33.0,1,0,19928,90.0,C78,Q
-414,0,2,"Cunningham, Mr. Alfred Fleming",male,29.69911764705882,0,0,239853,0.0,,S
-415,1,3,"Sundman, Mr. Johan Julian",male,44.0,0,0,STON/O 2. 3101269,7.925,,S
-416,0,3,"Meek, Mrs. Thomas (Annie Louise Rowley)",female,29.69911764705882,0,0,343095,8.05,,S
-417,1,2,"Drew, Mrs. James Vivian (Lulu Thorne Christian)",female,34.0,1,1,28220,32.5,,S
-418,1,2,"Silven, Miss. Lyyli Karoliina",female,18.0,0,2,250652,13.0,,S
-419,0,2,"Matthews, Mr. William John",male,30.0,0,0,28228,13.0,,S
-420,0,3,"Van Impe, Miss. Catharina",female,10.0,0,2,345773,24.15,,S
-421,0,3,"Gheorgheff, Mr. Stanio",male,29.69911764705882,0,0,349254,7.8958,,C
-422,0,3,"Charters, Mr. David",male,21.0,0,0,A/5. 13032,7.7333,,Q
-423,0,3,"Zimmerman, Mr. Leo",male,29.0,0,0,315082,7.875,,S
-424,0,3,"Danbom, Mrs. Ernst Gilbert (Anna Sigrid Maria Brogren)",female,28.0,1,1,347080,14.4,,S
-425,0,3,"Rosblom, Mr. Viktor Richard",male,18.0,1,1,370129,20.2125,,S
-426,0,3,"Wiseman, Mr. Phillippe",male,29.69911764705882,0,0,A/4. 34244,7.25,,S
-427,1,2,"Clarke, Mrs. Charles V (Ada Maria Winfield)",female,28.0,1,0,2003,26.0,,S
-428,1,2,"Phillips, Miss. Kate Florence (""Mrs Kate Louise Phillips Marshall"")",female,19.0,0,0,250655,26.0,,S
-429,0,3,"Flynn, Mr. James",male,29.69911764705882,0,0,364851,7.75,,Q
-430,1,3,"Pickard, Mr. Berk (Berk Trembisky)",male,32.0,0,0,SOTON/O.Q. 392078,8.05,E10,S
-431,1,1,"Bjornstrom-Steffansson, Mr. Mauritz Hakan",male,28.0,0,0,110564,26.55,C52,S
-432,1,3,"Thorneycroft, Mrs. Percival (Florence Kate White)",female,29.69911764705882,1,0,376564,16.1,,S
-433,1,2,"Louch, Mrs. Charles Alexander (Alice Adelaide Slow)",female,42.0,1,0,SC/AH 3085,26.0,,S
-434,0,3,"Kallio, Mr. Nikolai Erland",male,17.0,0,0,STON/O 2. 3101274,7.125,,S
-435,0,1,"Silvey, Mr. William Baird",male,50.0,1,0,13507,55.9,E44,S
-436,1,1,"Carter, Miss. Lucile Polk",female,14.0,1,2,113760,120.0,B96 B98,S
-437,0,3,"Ford, Miss. Doolina Margaret ""Daisy""",female,21.0,2,2,W./C. 6608,34.375,,S
-438,1,2,"Richards, Mrs. Sidney (Emily Hocking)",female,24.0,2,3,29106,18.75,,S
-439,0,1,"Fortune, Mr. Mark",male,64.0,1,4,19950,263.0,C23 C25 C27,S
-440,0,2,"Kvillner, Mr. Johan Henrik Johannesson",male,31.0,0,0,C.A. 18723,10.5,,S
-441,1,2,"Hart, Mrs. Benjamin (Esther Ada Bloomfield)",female,45.0,1,1,F.C.C. 13529,26.25,,S
-442,0,3,"Hampe, Mr. Leon",male,20.0,0,0,345769,9.5,,S
-443,0,3,"Petterson, Mr. Johan Emil",male,25.0,1,0,347076,7.775,,S
-444,1,2,"Reynaldo, Ms. Encarnacion",female,28.0,0,0,230434,13.0,,S
-445,1,3,"Johannesen-Bratthammer, Mr. Bernt",male,29.69911764705882,0,0,65306,8.1125,,S
-446,1,1,"Dodge, Master. Washington",male,4.0,0,2,33638,81.8583,A34,S
-447,1,2,"Mellinger, Miss. Madeleine Violet",female,13.0,0,1,250644,19.5,,S
-448,1,1,"Seward, Mr. Frederic Kimber",male,34.0,0,0,113794,26.55,,S
-449,1,3,"Baclini, Miss. Marie Catherine",female,5.0,2,1,2666,19.2583,,C
-450,1,1,"Peuchen, Major. Arthur Godfrey",male,52.0,0,0,113786,30.5,C104,S
-451,0,2,"West, Mr. Edwy Arthur",male,36.0,1,2,C.A. 34651,27.75,,S
-452,0,3,"Hagland, Mr. Ingvald Olai Olsen",male,29.69911764705882,1,0,65303,19.9667,,S
-453,0,1,"Foreman, Mr. Benjamin Laventall",male,30.0,0,0,113051,27.75,C111,C
-454,1,1,"Goldenberg, Mr. Samuel L",male,49.0,1,0,17453,89.1042,C92,C
-455,0,3,"Peduzzi, Mr. Joseph",male,29.69911764705882,0,0,A/5 2817,8.05,,S
-456,1,3,"Jalsevac, Mr. Ivan",male,29.0,0,0,349240,7.8958,,C
-457,0,1,"Millet, Mr. Francis Davis",male,65.0,0,0,13509,26.55,E38,S
-458,1,1,"Kenyon, Mrs. Frederick R (Marion)",female,29.69911764705882,1,0,17464,51.8625,D21,S
-459,1,2,"Toomey, Miss. Ellen",female,50.0,0,0,F.C.C. 13531,10.5,,S
-460,0,3,"O'Connor, Mr. Maurice",male,29.69911764705882,0,0,371060,7.75,,Q
-461,1,1,"Anderson, Mr. Harry",male,48.0,0,0,19952,26.55,E12,S
-462,0,3,"Morley, Mr. William",male,34.0,0,0,364506,8.05,,S
-463,0,1,"Gee, Mr. Arthur H",male,47.0,0,0,111320,38.5,E63,S
-464,0,2,"Milling, Mr. Jacob Christian",male,48.0,0,0,234360,13.0,,S
-465,0,3,"Maisner, Mr. Simon",male,29.69911764705882,0,0,A/S 2816,8.05,,S
-466,0,3,"Goncalves, Mr. Manuel Estanslas",male,38.0,0,0,SOTON/O.Q. 3101306,7.05,,S
-467,0,2,"Campbell, Mr. William",male,29.69911764705882,0,0,239853,0.0,,S
-468,0,1,"Smart, Mr. John Montgomery",male,56.0,0,0,113792,26.55,,S
-469,0,3,"Scanlan, Mr. James",male,29.69911764705882,0,0,36209,7.725,,Q
-470,1,3,"Baclini, Miss. Helene Barbara",female,0.75,2,1,2666,19.2583,,C
-471,0,3,"Keefe, Mr. Arthur",male,29.69911764705882,0,0,323592,7.25,,S
-472,0,3,"Cacic, Mr. Luka",male,38.0,0,0,315089,8.6625,,S
-473,1,2,"West, Mrs. Edwy Arthur (Ada Mary Worth)",female,33.0,1,2,C.A. 34651,27.75,,S
-474,1,2,"Jerwan, Mrs. Amin S (Marie Marthe Thuillard)",female,23.0,0,0,SC/AH Basle 541,13.7917,D,C
-475,0,3,"Strandberg, Miss. Ida Sofia",female,22.0,0,0,7553,9.8375,,S
-476,0,1,"Clifford, Mr. George Quincy",male,29.69911764705882,0,0,110465,52.0,A14,S
-477,0,2,"Renouf, Mr. Peter Henry",male,34.0,1,0,31027,21.0,,S
-478,0,3,"Braund, Mr. Lewis Richard",male,29.0,1,0,3460,7.0458,,S
-479,0,3,"Karlsson, Mr. Nils August",male,22.0,0,0,350060,7.5208,,S
-480,1,3,"Hirvonen, Miss. Hildur E",female,2.0,0,1,3101298,12.2875,,S
-481,0,3,"Goodwin, Master. Harold Victor",male,9.0,5,2,CA 2144,46.9,,S
-482,0,2,"Frost, Mr. Anthony Wood ""Archie""",male,29.69911764705882,0,0,239854,0.0,,S
-483,0,3,"Rouse, Mr. Richard Henry",male,50.0,0,0,A/5 3594,8.05,,S
-484,1,3,"Turkula, Mrs. (Hedwig)",female,63.0,0,0,4134,9.5875,,S
-485,1,1,"Bishop, Mr. Dickinson H",male,25.0,1,0,11967,91.0792,B49,C
-486,0,3,"Lefebre, Miss. Jeannie",female,29.69911764705882,3,1,4133,25.4667,,S
-487,1,1,"Hoyt, Mrs. Frederick Maxfield (Jane Anne Forby)",female,35.0,1,0,19943,90.0,C93,S
-488,0,1,"Kent, Mr. Edward Austin",male,58.0,0,0,11771,29.7,B37,C
-489,0,3,"Somerton, Mr. Francis William",male,30.0,0,0,A.5. 18509,8.05,,S
-490,1,3,"Coutts, Master. Eden Leslie ""Neville""",male,9.0,1,1,C.A. 37671,15.9,,S
-491,0,3,"Hagland, Mr. Konrad Mathias Reiersen",male,29.69911764705882,1,0,65304,19.9667,,S
-492,0,3,"Windelov, Mr. Einar",male,21.0,0,0,SOTON/OQ 3101317,7.25,,S
-493,0,1,"Molson, Mr. Harry Markland",male,55.0,0,0,113787,30.5,C30,S
-494,0,1,"Artagaveytia, Mr. Ramon",male,71.0,0,0,PC 17609,49.5042,,C
-495,0,3,"Stanley, Mr. Edward Roland",male,21.0,0,0,A/4 45380,8.05,,S
-496,0,3,"Yousseff, Mr. Gerious",male,29.69911764705882,0,0,2627,14.4583,,C
-497,1,1,"Eustis, Miss. Elizabeth Mussey",female,54.0,1,0,36947,78.2667,D20,C
-498,0,3,"Shellard, Mr. Frederick William",male,29.69911764705882,0,0,C.A. 6212,15.1,,S
-499,0,1,"Allison, Mrs. Hudson J C (Bessie Waldo Daniels)",female,25.0,1,2,113781,151.55,C22 C26,S
-500,0,3,"Svensson, Mr. Olof",male,24.0,0,0,350035,7.7958,,S
-501,0,3,"Calic, Mr. Petar",male,17.0,0,0,315086,8.6625,,S
-502,0,3,"Canavan, Miss. Mary",female,21.0,0,0,364846,7.75,,Q
-503,0,3,"O'Sullivan, Miss. Bridget Mary",female,29.69911764705882,0,0,330909,7.6292,,Q
-504,0,3,"Laitinen, Miss. Kristina Sofia",female,37.0,0,0,4135,9.5875,,S
-505,1,1,"Maioni, Miss. Roberta",female,16.0,0,0,110152,86.5,B79,S
-506,0,1,"Penasco y Castellana, Mr. Victor de Satode",male,18.0,1,0,PC 17758,108.9,C65,C
-507,1,2,"Quick, Mrs. Frederick Charles (Jane Richards)",female,33.0,0,2,26360,26.0,,S
-508,1,1,"Bradley, Mr. George (""George Arthur Brayton"")",male,29.69911764705882,0,0,111427,26.55,,S
-509,0,3,"Olsen, Mr. Henry Margido",male,28.0,0,0,C 4001,22.525,,S
-510,1,3,"Lang, Mr. Fang",male,26.0,0,0,1601,56.4958,,S
-511,1,3,"Daly, Mr. Eugene Patrick",male,29.0,0,0,382651,7.75,,Q
-512,0,3,"Webber, Mr. James",male,29.69911764705882,0,0,SOTON/OQ 3101316,8.05,,S
-513,1,1,"McGough, Mr. James Robert",male,36.0,0,0,PC 17473,26.2875,E25,S
-514,1,1,"Rothschild, Mrs. Martin (Elizabeth L. Barrett)",female,54.0,1,0,PC 17603,59.4,,C
-515,0,3,"Coleff, Mr. Satio",male,24.0,0,0,349209,7.4958,,S
-516,0,1,"Walker, Mr. William Anderson",male,47.0,0,0,36967,34.0208,D46,S
-517,1,2,"Lemore, Mrs. (Amelia Milley)",female,34.0,0,0,C.A. 34260,10.5,F33,S
-518,0,3,"Ryan, Mr. Patrick",male,29.69911764705882,0,0,371110,24.15,,Q
-519,1,2,"Angle, Mrs. William A (Florence ""Mary"" Agnes Hughes)",female,36.0,1,0,226875,26.0,,S
-520,0,3,"Pavlovic, Mr. Stefo",male,32.0,0,0,349242,7.8958,,S
-521,1,1,"Perreault, Miss. Anne",female,30.0,0,0,12749,93.5,B73,S
-522,0,3,"Vovk, Mr. Janko",male,22.0,0,0,349252,7.8958,,S
-523,0,3,"Lahoud, Mr. Sarkis",male,29.69911764705882,0,0,2624,7.225,,C
-524,1,1,"Hippach, Mrs. Louis Albert (Ida Sophia Fischer)",female,44.0,0,1,111361,57.9792,B18,C
-525,0,3,"Kassem, Mr. Fared",male,29.69911764705882,0,0,2700,7.2292,,C
-526,0,3,"Farrell, Mr. James",male,40.5,0,0,367232,7.75,,Q
-527,1,2,"Ridsdale, Miss. Lucy",female,50.0,0,0,W./C. 14258,10.5,,S
-528,0,1,"Farthing, Mr. John",male,29.69911764705882,0,0,PC 17483,221.7792,C95,S
-529,0,3,"Salonen, Mr. Johan Werner",male,39.0,0,0,3101296,7.925,,S
-530,0,2,"Hocking, Mr. Richard George",male,23.0,2,1,29104,11.5,,S
-531,1,2,"Quick, Miss. Phyllis May",female,2.0,1,1,26360,26.0,,S
-532,0,3,"Toufik, Mr. Nakli",male,29.69911764705882,0,0,2641,7.2292,,C
-533,0,3,"Elias, Mr. Joseph Jr",male,17.0,1,1,2690,7.2292,,C
-534,1,3,"Peter, Mrs. Catherine (Catherine Rizk)",female,29.69911764705882,0,2,2668,22.3583,,C
-535,0,3,"Cacic, Miss. Marija",female,30.0,0,0,315084,8.6625,,S
-536,1,2,"Hart, Miss. Eva Miriam",female,7.0,0,2,F.C.C. 13529,26.25,,S
-537,0,1,"Butt, Major. Archibald Willingham",male,45.0,0,0,113050,26.55,B38,S
-538,1,1,"LeRoy, Miss. Bertha",female,30.0,0,0,PC 17761,106.425,,C
-539,0,3,"Risien, Mr. Samuel Beard",male,29.69911764705882,0,0,364498,14.5,,S
-540,1,1,"Frolicher, Miss. Hedwig Margaritha",female,22.0,0,2,13568,49.5,B39,C
-541,1,1,"Crosby, Miss. Harriet R",female,36.0,0,2,WE/P 5735,71.0,B22,S
-542,0,3,"Andersson, Miss. Ingeborg Constanzia",female,9.0,4,2,347082,31.275,,S
-543,0,3,"Andersson, Miss. Sigrid Elisabeth",female,11.0,4,2,347082,31.275,,S
-544,1,2,"Beane, Mr. Edward",male,32.0,1,0,2908,26.0,,S
-545,0,1,"Douglas, Mr. Walter Donald",male,50.0,1,0,PC 17761,106.425,C86,C
-546,0,1,"Nicholson, Mr. Arthur Ernest",male,64.0,0,0,693,26.0,,S
-547,1,2,"Beane, Mrs. Edward (Ethel Clarke)",female,19.0,1,0,2908,26.0,,S
-548,1,2,"Padro y Manent, Mr. Julian",male,29.69911764705882,0,0,SC/PARIS 2146,13.8625,,C
-549,0,3,"Goldsmith, Mr. Frank John",male,33.0,1,1,363291,20.525,,S
-550,1,2,"Davies, Master. John Morgan Jr",male,8.0,1,1,C.A. 33112,36.75,,S
-551,1,1,"Thayer, Mr. John Borland Jr",male,17.0,0,2,17421,110.8833,C70,C
-552,0,2,"Sharp, Mr. Percival James R",male,27.0,0,0,244358,26.0,,S
-553,0,3,"O'Brien, Mr. Timothy",male,29.69911764705882,0,0,330979,7.8292,,Q
-554,1,3,"Leeni, Mr. Fahim (""Philip Zenni"")",male,22.0,0,0,2620,7.225,,C
-555,1,3,"Ohman, Miss. Velin",female,22.0,0,0,347085,7.775,,S
-556,0,1,"Wright, Mr. George",male,62.0,0,0,113807,26.55,,S
-557,1,1,"Duff Gordon, Lady. (Lucille Christiana Sutherland) (""Mrs Morgan"")",female,48.0,1,0,11755,39.6,A16,C
-558,0,1,"Robbins, Mr. Victor",male,29.69911764705882,0,0,PC 17757,227.525,,C
-559,1,1,"Taussig, Mrs. Emil (Tillie Mandelbaum)",female,39.0,1,1,110413,79.65,E67,S
-560,1,3,"de Messemaeker, Mrs. Guillaume Joseph (Emma)",female,36.0,1,0,345572,17.4,,S
-561,0,3,"Morrow, Mr. Thomas Rowan",male,29.69911764705882,0,0,372622,7.75,,Q
-562,0,3,"Sivic, Mr. Husein",male,40.0,0,0,349251,7.8958,,S
-563,0,2,"Norman, Mr. Robert Douglas",male,28.0,0,0,218629,13.5,,S
-564,0,3,"Simmons, Mr. John",male,29.69911764705882,0,0,SOTON/OQ 392082,8.05,,S
-565,0,3,"Meanwell, Miss. (Marion Ogden)",female,29.69911764705882,0,0,SOTON/O.Q. 392087,8.05,,S
-566,0,3,"Davies, Mr. Alfred J",male,24.0,2,0,A/4 48871,24.15,,S
-567,0,3,"Stoytcheff, Mr. Ilia",male,19.0,0,0,349205,7.8958,,S
-568,0,3,"Palsson, Mrs. Nils (Alma Cornelia Berglund)",female,29.0,0,4,349909,21.075,,S
-569,0,3,"Doharr, Mr. Tannous",male,29.69911764705882,0,0,2686,7.2292,,C
-570,1,3,"Jonsson, Mr. Carl",male,32.0,0,0,350417,7.8542,,S
-571,1,2,"Harris, Mr. George",male,62.0,0,0,S.W./PP 752,10.5,,S
-572,1,1,"Appleton, Mrs. Edward Dale (Charlotte Lamson)",female,53.0,2,0,11769,51.4792,C101,S
-573,1,1,"Flynn, Mr. John Irwin (""Irving"")",male,36.0,0,0,PC 17474,26.3875,E25,S
-574,1,3,"Kelly, Miss. Mary",female,29.69911764705882,0,0,14312,7.75,,Q
-575,0,3,"Rush, Mr. Alfred George John",male,16.0,0,0,A/4. 20589,8.05,,S
-576,0,3,"Patchett, Mr. George",male,19.0,0,0,358585,14.5,,S
-577,1,2,"Garside, Miss. Ethel",female,34.0,0,0,243880,13.0,,S
-578,1,1,"Silvey, Mrs. William Baird (Alice Munger)",female,39.0,1,0,13507,55.9,E44,S
-579,0,3,"Caram, Mrs. Joseph (Maria Elias)",female,29.69911764705882,1,0,2689,14.4583,,C
-580,1,3,"Jussila, Mr. Eiriik",male,32.0,0,0,STON/O 2. 3101286,7.925,,S
-581,1,2,"Christy, Miss. Julie Rachel",female,25.0,1,1,237789,30.0,,S
-582,1,1,"Thayer, Mrs. John Borland (Marian Longstreth Morris)",female,39.0,1,1,17421,110.8833,C68,C
-583,0,2,"Downton, Mr. William James",male,54.0,0,0,28403,26.0,,S
-584,0,1,"Ross, Mr. John Hugo",male,36.0,0,0,13049,40.125,A10,C
-585,0,3,"Paulner, Mr. Uscher",male,29.69911764705882,0,0,3411,8.7125,,C
-586,1,1,"Taussig, Miss. Ruth",female,18.0,0,2,110413,79.65,E68,S
-587,0,2,"Jarvis, Mr. John Denzil",male,47.0,0,0,237565,15.0,,S
-588,1,1,"Frolicher-Stehli, Mr. Maxmillian",male,60.0,1,1,13567,79.2,B41,C
-589,0,3,"Gilinski, Mr. Eliezer",male,22.0,0,0,14973,8.05,,S
-590,0,3,"Murdlin, Mr. Joseph",male,29.69911764705882,0,0,A./5. 3235,8.05,,S
-591,0,3,"Rintamaki, Mr. Matti",male,35.0,0,0,STON/O 2. 3101273,7.125,,S
-592,1,1,"Stephenson, Mrs. Walter Bertram (Martha Eustis)",female,52.0,1,0,36947,78.2667,D20,C
-593,0,3,"Elsbury, Mr. William James",male,47.0,0,0,A/5 3902,7.25,,S
-594,0,3,"Bourke, Miss. Mary",female,29.69911764705882,0,2,364848,7.75,,Q
-595,0,2,"Chapman, Mr. John Henry",male,37.0,1,0,SC/AH 29037,26.0,,S
-596,0,3,"Van Impe, Mr. Jean Baptiste",male,36.0,1,1,345773,24.15,,S
-597,1,2,"Leitch, Miss. Jessie Wills",female,29.69911764705882,0,0,248727,33.0,,S
-598,0,3,"Johnson, Mr. Alfred",male,49.0,0,0,LINE,0.0,,S
-599,0,3,"Boulos, Mr. Hanna",male,29.69911764705882,0,0,2664,7.225,,C
-600,1,1,"Duff Gordon, Sir. Cosmo Edmund (""Mr Morgan"")",male,49.0,1,0,PC 17485,56.9292,A20,C
-601,1,2,"Jacobsohn, Mrs. Sidney Samuel (Amy Frances Christy)",female,24.0,2,1,243847,27.0,,S
-602,0,3,"Slabenoff, Mr. Petco",male,29.69911764705882,0,0,349214,7.8958,,S
-603,0,1,"Harrington, Mr. Charles H",male,29.69911764705882,0,0,113796,42.4,,S
-604,0,3,"Torber, Mr. Ernst William",male,44.0,0,0,364511,8.05,,S
-605,1,1,"Homer, Mr. Harry (""Mr E Haven"")",male,35.0,0,0,111426,26.55,,C
-606,0,3,"Lindell, Mr. Edvard Bengtsson",male,36.0,1,0,349910,15.55,,S
-607,0,3,"Karaic, Mr. Milan",male,30.0,0,0,349246,7.8958,,S
-608,1,1,"Daniel, Mr. Robert Williams",male,27.0,0,0,113804,30.5,,S
-609,1,2,"Laroche, Mrs. Joseph (Juliette Marie Louise Lafargue)",female,22.0,1,2,SC/Paris 2123,41.5792,,C
-610,1,1,"Shutes, Miss. Elizabeth W",female,40.0,0,0,PC 17582,153.4625,C125,S
-611,0,3,"Andersson, Mrs. Anders Johan (Alfrida Konstantia Brogren)",female,39.0,1,5,347082,31.275,,S
-612,0,3,"Jardin, Mr. Jose Neto",male,29.69911764705882,0,0,SOTON/O.Q. 3101305,7.05,,S
-613,1,3,"Murphy, Miss. Margaret Jane",female,29.69911764705882,1,0,367230,15.5,,Q
-614,0,3,"Horgan, Mr. John",male,29.69911764705882,0,0,370377,7.75,,Q
-615,0,3,"Brocklebank, Mr. William Alfred",male,35.0,0,0,364512,8.05,,S
-616,1,2,"Herman, Miss. Alice",female,24.0,1,2,220845,65.0,,S
-617,0,3,"Danbom, Mr. Ernst Gilbert",male,34.0,1,1,347080,14.4,,S
-618,0,3,"Lobb, Mrs. William Arthur (Cordelia K Stanlick)",female,26.0,1,0,A/5. 3336,16.1,,S
-619,1,2,"Becker, Miss. Marion Louise",female,4.0,2,1,230136,39.0,F4,S
-620,0,2,"Gavey, Mr. Lawrence",male,26.0,0,0,31028,10.5,,S
-621,0,3,"Yasbeck, Mr. Antoni",male,27.0,1,0,2659,14.4542,,C
-622,1,1,"Kimball, Mr. Edwin Nelson Jr",male,42.0,1,0,11753,52.5542,D19,S
-623,1,3,"Nakid, Mr. Sahid",male,20.0,1,1,2653,15.7417,,C
-624,0,3,"Hansen, Mr. Henry Damsgaard",male,21.0,0,0,350029,7.8542,,S
-625,0,3,"Bowen, Mr. David John ""Dai""",male,21.0,0,0,54636,16.1,,S
-626,0,1,"Sutton, Mr. Frederick",male,61.0,0,0,36963,32.3208,D50,S
-627,0,2,"Kirkland, Rev. Charles Leonard",male,57.0,0,0,219533,12.35,,Q
-628,1,1,"Longley, Miss. Gretchen Fiske",female,21.0,0,0,13502,77.9583,D9,S
-629,0,3,"Bostandyeff, Mr. Guentcho",male,26.0,0,0,349224,7.8958,,S
-630,0,3,"O'Connell, Mr. Patrick D",male,29.69911764705882,0,0,334912,7.7333,,Q
-631,1,1,"Barkworth, Mr. Algernon Henry Wilson",male,80.0,0,0,27042,30.0,A23,S
-632,0,3,"Lundahl, Mr. Johan Svensson",male,51.0,0,0,347743,7.0542,,S
-633,1,1,"Stahelin-Maeglin, Dr. Max",male,32.0,0,0,13214,30.5,B50,C
-634,0,1,"Parr, Mr. William Henry Marsh",male,29.69911764705882,0,0,112052,0.0,,S
-635,0,3,"Skoog, Miss. Mabel",female,9.0,3,2,347088,27.9,,S
-636,1,2,"Davis, Miss. Mary",female,28.0,0,0,237668,13.0,,S
-637,0,3,"Leinonen, Mr. Antti Gustaf",male,32.0,0,0,STON/O 2. 3101292,7.925,,S
-638,0,2,"Collyer, Mr. Harvey",male,31.0,1,1,C.A. 31921,26.25,,S
-639,0,3,"Panula, Mrs. Juha (Maria Emilia Ojala)",female,41.0,0,5,3101295,39.6875,,S
-640,0,3,"Thorneycroft, Mr. Percival",male,29.69911764705882,1,0,376564,16.1,,S
-641,0,3,"Jensen, Mr. Hans Peder",male,20.0,0,0,350050,7.8542,,S
-642,1,1,"Sagesser, Mlle. Emma",female,24.0,0,0,PC 17477,69.3,B35,C
-643,0,3,"Skoog, Miss. Margit Elizabeth",female,2.0,3,2,347088,27.9,,S
-644,1,3,"Foo, Mr. Choong",male,29.69911764705882,0,0,1601,56.4958,,S
-645,1,3,"Baclini, Miss. Eugenie",female,0.75,2,1,2666,19.2583,,C
-646,1,1,"Harper, Mr. Henry Sleeper",male,48.0,1,0,PC 17572,76.7292,D33,C
-647,0,3,"Cor, Mr. Liudevit",male,19.0,0,0,349231,7.8958,,S
-648,1,1,"Simonius-Blumer, Col. Oberst Alfons",male,56.0,0,0,13213,35.5,A26,C
-649,0,3,"Willey, Mr. Edward",male,29.69911764705882,0,0,S.O./P.P. 751,7.55,,S
-650,1,3,"Stanley, Miss. Amy Zillah Elsie",female,23.0,0,0,CA. 2314,7.55,,S
-651,0,3,"Mitkoff, Mr. Mito",male,29.69911764705882,0,0,349221,7.8958,,S
-652,1,2,"Doling, Miss. Elsie",female,18.0,0,1,231919,23.0,,S
-653,0,3,"Kalvik, Mr. Johannes Halvorsen",male,21.0,0,0,8475,8.4333,,S
-654,1,3,"O'Leary, Miss. Hanora ""Norah""",female,29.69911764705882,0,0,330919,7.8292,,Q
-655,0,3,"Hegarty, Miss. Hanora ""Nora""",female,18.0,0,0,365226,6.75,,Q
-656,0,2,"Hickman, Mr. Leonard Mark",male,24.0,2,0,S.O.C. 14879,73.5,,S
-657,0,3,"Radeff, Mr. Alexander",male,29.69911764705882,0,0,349223,7.8958,,S
-658,0,3,"Bourke, Mrs. John (Catherine)",female,32.0,1,1,364849,15.5,,Q
-659,0,2,"Eitemiller, Mr. George Floyd",male,23.0,0,0,29751,13.0,,S
-660,0,1,"Newell, Mr. Arthur Webster",male,58.0,0,2,35273,113.275,D48,C
-661,1,1,"Frauenthal, Dr. Henry William",male,50.0,2,0,PC 17611,133.65,,S
-662,0,3,"Badt, Mr. Mohamed",male,40.0,0,0,2623,7.225,,C
-663,0,1,"Colley, Mr. Edward Pomeroy",male,47.0,0,0,5727,25.5875,E58,S
-664,0,3,"Coleff, Mr. Peju",male,36.0,0,0,349210,7.4958,,S
-665,1,3,"Lindqvist, Mr. Eino William",male,20.0,1,0,STON/O 2. 3101285,7.925,,S
-666,0,2,"Hickman, Mr. Lewis",male,32.0,2,0,S.O.C. 14879,73.5,,S
-667,0,2,"Butler, Mr. Reginald Fenton",male,25.0,0,0,234686,13.0,,S
-668,0,3,"Rommetvedt, Mr. Knud Paust",male,29.69911764705882,0,0,312993,7.775,,S
-669,0,3,"Cook, Mr. Jacob",male,43.0,0,0,A/5 3536,8.05,,S
-670,1,1,"Taylor, Mrs. Elmer Zebley (Juliet Cummins Wright)",female,29.69911764705882,1,0,19996,52.0,C126,S
-671,1,2,"Brown, Mrs. Thomas William Solomon (Elizabeth Catherine Ford)",female,40.0,1,1,29750,39.0,,S
-672,0,1,"Davidson, Mr. Thornton",male,31.0,1,0,F.C. 12750,52.0,B71,S
-673,0,2,"Mitchell, Mr. Henry Michael",male,70.0,0,0,C.A. 24580,10.5,,S
-674,1,2,"Wilhelms, Mr. Charles",male,31.0,0,0,244270,13.0,,S
-675,0,2,"Watson, Mr. Ennis Hastings",male,29.69911764705882,0,0,239856,0.0,,S
-676,0,3,"Edvardsson, Mr. Gustaf Hjalmar",male,18.0,0,0,349912,7.775,,S
-677,0,3,"Sawyer, Mr. Frederick Charles",male,24.5,0,0,342826,8.05,,S
-678,1,3,"Turja, Miss. Anna Sofia",female,18.0,0,0,4138,9.8417,,S
-679,0,3,"Goodwin, Mrs. Frederick (Augusta Tyler)",female,43.0,1,6,CA 2144,46.9,,S
-680,1,1,"Cardeza, Mr. Thomas Drake Martinez",male,36.0,0,1,PC 17755,512.3292,B51 B53 B55,C
-681,0,3,"Peters, Miss. Katie",female,29.69911764705882,0,0,330935,8.1375,,Q
-682,1,1,"Hassab, Mr. Hammad",male,27.0,0,0,PC 17572,76.7292,D49,C
-683,0,3,"Olsvigen, Mr. Thor Anderson",male,20.0,0,0,6563,9.225,,S
-684,0,3,"Goodwin, Mr. Charles Edward",male,14.0,5,2,CA 2144,46.9,,S
-685,0,2,"Brown, Mr. Thomas William Solomon",male,60.0,1,1,29750,39.0,,S
-686,0,2,"Laroche, Mr. Joseph Philippe Lemercier",male,25.0,1,2,SC/Paris 2123,41.5792,,C
-687,0,3,"Panula, Mr. Jaako Arnold",male,14.0,4,1,3101295,39.6875,,S
-688,0,3,"Dakic, Mr. Branko",male,19.0,0,0,349228,10.1708,,S
-689,0,3,"Fischer, Mr. Eberhard Thelander",male,18.0,0,0,350036,7.7958,,S
-690,1,1,"Madill, Miss. Georgette Alexandra",female,15.0,0,1,24160,211.3375,B5,S
-691,1,1,"Dick, Mr. Albert Adrian",male,31.0,1,0,17474,57.0,B20,S
-692,1,3,"Karun, Miss. Manca",female,4.0,0,1,349256,13.4167,,C
-693,1,3,"Lam, Mr. Ali",male,29.69911764705882,0,0,1601,56.4958,,S
-694,0,3,"Saad, Mr. Khalil",male,25.0,0,0,2672,7.225,,C
-695,0,1,"Weir, Col. John",male,60.0,0,0,113800,26.55,,S
-696,0,2,"Chapman, Mr. Charles Henry",male,52.0,0,0,248731,13.5,,S
-697,0,3,"Kelly, Mr. James",male,44.0,0,0,363592,8.05,,S
-698,1,3,"Mullens, Miss. Katherine ""Katie""",female,29.69911764705882,0,0,35852,7.7333,,Q
-699,0,1,"Thayer, Mr. John Borland",male,49.0,1,1,17421,110.8833,C68,C
-700,0,3,"Humblen, Mr. Adolf Mathias Nicolai Olsen",male,42.0,0,0,348121,7.65,F G63,S
-701,1,1,"Astor, Mrs. John Jacob (Madeleine Talmadge Force)",female,18.0,1,0,PC 17757,227.525,C62 C64,C
-702,1,1,"Silverthorne, Mr. Spencer Victor",male,35.0,0,0,PC 17475,26.2875,E24,S
-703,0,3,"Barbara, Miss. Saiide",female,18.0,0,1,2691,14.4542,,C
-704,0,3,"Gallagher, Mr. Martin",male,25.0,0,0,36864,7.7417,,Q
-705,0,3,"Hansen, Mr. Henrik Juul",male,26.0,1,0,350025,7.8542,,S
-706,0,2,"Morley, Mr. Henry Samuel (""Mr Henry Marshall"")",male,39.0,0,0,250655,26.0,,S
-707,1,2,"Kelly, Mrs. Florence ""Fannie""",female,45.0,0,0,223596,13.5,,S
-708,1,1,"Calderhead, Mr. Edward Pennington",male,42.0,0,0,PC 17476,26.2875,E24,S
-709,1,1,"Cleaver, Miss. Alice",female,22.0,0,0,113781,151.55,,S
-710,1,3,"Moubarek, Master. Halim Gonios (""William George"")",male,29.69911764705882,1,1,2661,15.2458,,C
-711,1,1,"Mayne, Mlle. Berthe Antonine (""Mrs de Villiers"")",female,24.0,0,0,PC 17482,49.5042,C90,C
-712,0,1,"Klaber, Mr. Herman",male,29.69911764705882,0,0,113028,26.55,C124,S
-713,1,1,"Taylor, Mr. Elmer Zebley",male,48.0,1,0,19996,52.0,C126,S
-714,0,3,"Larsson, Mr. August Viktor",male,29.0,0,0,7545,9.4833,,S
-715,0,2,"Greenberg, Mr. Samuel",male,52.0,0,0,250647,13.0,,S
-716,0,3,"Soholt, Mr. Peter Andreas Lauritz Andersen",male,19.0,0,0,348124,7.65,F G73,S
-717,1,1,"Endres, Miss. Caroline Louise",female,38.0,0,0,PC 17757,227.525,C45,C
-718,1,2,"Troutt, Miss. Edwina Celia ""Winnie""",female,27.0,0,0,34218,10.5,E101,S
-719,0,3,"McEvoy, Mr. Michael",male,29.69911764705882,0,0,36568,15.5,,Q
-720,0,3,"Johnson, Mr. Malkolm Joackim",male,33.0,0,0,347062,7.775,,S
-721,1,2,"Harper, Miss. Annie Jessie ""Nina""",female,6.0,0,1,248727,33.0,,S
-722,0,3,"Jensen, Mr. Svend Lauritz",male,17.0,1,0,350048,7.0542,,S
-723,0,2,"Gillespie, Mr. William Henry",male,34.0,0,0,12233,13.0,,S
-724,0,2,"Hodges, Mr. Henry Price",male,50.0,0,0,250643,13.0,,S
-725,1,1,"Chambers, Mr. Norman Campbell",male,27.0,1,0,113806,53.1,E8,S
-726,0,3,"Oreskovic, Mr. Luka",male,20.0,0,0,315094,8.6625,,S
-727,1,2,"Renouf, Mrs. Peter Henry (Lillian Jefferys)",female,30.0,3,0,31027,21.0,,S
-728,1,3,"Mannion, Miss. Margareth",female,29.69911764705882,0,0,36866,7.7375,,Q
-729,0,2,"Bryhl, Mr. Kurt Arnold Gottfrid",male,25.0,1,0,236853,26.0,,S
-730,0,3,"Ilmakangas, Miss. Pieta Sofia",female,25.0,1,0,STON/O2. 3101271,7.925,,S
-731,1,1,"Allen, Miss. Elisabeth Walton",female,29.0,0,0,24160,211.3375,B5,S
-732,0,3,"Hassan, Mr. Houssein G N",male,11.0,0,0,2699,18.7875,,C
-733,0,2,"Knight, Mr. Robert J",male,29.69911764705882,0,0,239855,0.0,,S
-734,0,2,"Berriman, Mr. William John",male,23.0,0,0,28425,13.0,,S
-735,0,2,"Troupiansky, Mr. Moses Aaron",male,23.0,0,0,233639,13.0,,S
-736,0,3,"Williams, Mr. Leslie",male,28.5,0,0,54636,16.1,,S
-737,0,3,"Ford, Mrs. Edward (Margaret Ann Watson)",female,48.0,1,3,W./C. 6608,34.375,,S
-738,1,1,"Lesurer, Mr. Gustave J",male,35.0,0,0,PC 17755,512.3292,B101,C
-739,0,3,"Ivanoff, Mr. Kanio",male,29.69911764705882,0,0,349201,7.8958,,S
-740,0,3,"Nankoff, Mr. Minko",male,29.69911764705882,0,0,349218,7.8958,,S
-741,1,1,"Hawksford, Mr. Walter James",male,29.69911764705882,0,0,16988,30.0,D45,S
-742,0,1,"Cavendish, Mr. Tyrell William",male,36.0,1,0,19877,78.85,C46,S
-743,1,1,"Ryerson, Miss. Susan Parker ""Suzette""",female,21.0,2,2,PC 17608,262.375,B57 B59 B63 B66,C
-744,0,3,"McNamee, Mr. Neal",male,24.0,1,0,376566,16.1,,S
-745,1,3,"Stranden, Mr. Juho",male,31.0,0,0,STON/O 2. 3101288,7.925,,S
-746,0,1,"Crosby, Capt. Edward Gifford",male,70.0,1,1,WE/P 5735,71.0,B22,S
-747,0,3,"Abbott, Mr. Rossmore Edward",male,16.0,1,1,C.A. 2673,20.25,,S
-748,1,2,"Sinkkonen, Miss. Anna",female,30.0,0,0,250648,13.0,,S
-749,0,1,"Marvin, Mr. Daniel Warner",male,19.0,1,0,113773,53.1,D30,S
-750,0,3,"Connaghton, Mr. Michael",male,31.0,0,0,335097,7.75,,Q
-751,1,2,"Wells, Miss. Joan",female,4.0,1,1,29103,23.0,,S
-752,1,3,"Moor, Master. Meier",male,6.0,0,1,392096,12.475,E121,S
-753,0,3,"Vande Velde, Mr. Johannes Joseph",male,33.0,0,0,345780,9.5,,S
-754,0,3,"Jonkoff, Mr. Lalio",male,23.0,0,0,349204,7.8958,,S
-755,1,2,"Herman, Mrs. Samuel (Jane Laver)",female,48.0,1,2,220845,65.0,,S
-756,1,2,"Hamalainen, Master. Viljo",male,0.67,1,1,250649,14.5,,S
-757,0,3,"Carlsson, Mr. August Sigfrid",male,28.0,0,0,350042,7.7958,,S
-758,0,2,"Bailey, Mr. Percy Andrew",male,18.0,0,0,29108,11.5,,S
-759,0,3,"Theobald, Mr. Thomas Leonard",male,34.0,0,0,363294,8.05,,S
-760,1,1,"Rothes, the Countess. of (Lucy Noel Martha Dyer-Edwards)",female,33.0,0,0,110152,86.5,B77,S
-761,0,3,"Garfirth, Mr. John",male,29.69911764705882,0,0,358585,14.5,,S
-762,0,3,"Nirva, Mr. Iisakki Antino Aijo",male,41.0,0,0,SOTON/O2 3101272,7.125,,S
-763,1,3,"Barah, Mr. Hanna Assi",male,20.0,0,0,2663,7.2292,,C
-764,1,1,"Carter, Mrs. William Ernest (Lucile Polk)",female,36.0,1,2,113760,120.0,B96 B98,S
-765,0,3,"Eklund, Mr. Hans Linus",male,16.0,0,0,347074,7.775,,S
-766,1,1,"Hogeboom, Mrs. John C (Anna Andrews)",female,51.0,1,0,13502,77.9583,D11,S
-767,0,1,"Brewe, Dr. Arthur Jackson",male,29.69911764705882,0,0,112379,39.6,,C
-768,0,3,"Mangan, Miss. Mary",female,30.5,0,0,364850,7.75,,Q
-769,0,3,"Moran, Mr. Daniel J",male,29.69911764705882,1,0,371110,24.15,,Q
-770,0,3,"Gronnestad, Mr. Daniel Danielsen",male,32.0,0,0,8471,8.3625,,S
-771,0,3,"Lievens, Mr. Rene Aime",male,24.0,0,0,345781,9.5,,S
-772,0,3,"Jensen, Mr. Niels Peder",male,48.0,0,0,350047,7.8542,,S
-773,0,2,"Mack, Mrs. (Mary)",female,57.0,0,0,S.O./P.P. 3,10.5,E77,S
-774,0,3,"Elias, Mr. Dibo",male,29.69911764705882,0,0,2674,7.225,,C
-775,1,2,"Hocking, Mrs. Elizabeth (Eliza Needs)",female,54.0,1,3,29105,23.0,,S
-776,0,3,"Myhrman, Mr. Pehr Fabian Oliver Malkolm",male,18.0,0,0,347078,7.75,,S
-777,0,3,"Tobin, Mr. Roger",male,29.69911764705882,0,0,383121,7.75,F38,Q
-778,1,3,"Emanuel, Miss. Virginia Ethel",female,5.0,0,0,364516,12.475,,S
-779,0,3,"Kilgannon, Mr. Thomas J",male,29.69911764705882,0,0,36865,7.7375,,Q
-780,1,1,"Robert, Mrs. Edward Scott (Elisabeth Walton McMillan)",female,43.0,0,1,24160,211.3375,B3,S
-781,1,3,"Ayoub, Miss. Banoura",female,13.0,0,0,2687,7.2292,,C
-782,1,1,"Dick, Mrs. Albert Adrian (Vera Gillespie)",female,17.0,1,0,17474,57.0,B20,S
-783,0,1,"Long, Mr. Milton Clyde",male,29.0,0,0,113501,30.0,D6,S
-784,0,3,"Johnston, Mr. Andrew G",male,29.69911764705882,1,2,W./C. 6607,23.45,,S
-785,0,3,"Ali, Mr. William",male,25.0,0,0,SOTON/O.Q. 3101312,7.05,,S
-786,0,3,"Harmer, Mr. Abraham (David Lishin)",male,25.0,0,0,374887,7.25,,S
-787,1,3,"Sjoblom, Miss. Anna Sofia",female,18.0,0,0,3101265,7.4958,,S
-788,0,3,"Rice, Master. George Hugh",male,8.0,4,1,382652,29.125,,Q
-789,1,3,"Dean, Master. Bertram Vere",male,1.0,1,2,C.A. 2315,20.575,,S
-790,0,1,"Guggenheim, Mr. Benjamin",male,46.0,0,0,PC 17593,79.2,B82 B84,C
-791,0,3,"Keane, Mr. Andrew ""Andy""",male,29.69911764705882,0,0,12460,7.75,,Q
-792,0,2,"Gaskell, Mr. Alfred",male,16.0,0,0,239865,26.0,,S
-793,0,3,"Sage, Miss. Stella Anna",female,29.69911764705882,8,2,CA. 2343,69.55,,S
-794,0,1,"Hoyt, Mr. William Fisher",male,29.69911764705882,0,0,PC 17600,30.6958,,C
-795,0,3,"Dantcheff, Mr. Ristiu",male,25.0,0,0,349203,7.8958,,S
-796,0,2,"Otter, Mr. Richard",male,39.0,0,0,28213,13.0,,S
-797,1,1,"Leader, Dr. Alice (Farnham)",female,49.0,0,0,17465,25.9292,D17,S
-798,1,3,"Osman, Mrs. Mara",female,31.0,0,0,349244,8.6833,,S
-799,0,3,"Ibrahim Shawah, Mr. Yousseff",male,30.0,0,0,2685,7.2292,,C
-800,0,3,"Van Impe, Mrs. Jean Baptiste (Rosalie Paula Govaert)",female,30.0,1,1,345773,24.15,,S
-801,0,2,"Ponesell, Mr. Martin",male,34.0,0,0,250647,13.0,,S
-802,1,2,"Collyer, Mrs. Harvey (Charlotte Annie Tate)",female,31.0,1,1,C.A. 31921,26.25,,S
-803,1,1,"Carter, Master. William Thornton II",male,11.0,1,2,113760,120.0,B96 B98,S
-804,1,3,"Thomas, Master. Assad Alexander",male,0.42,0,1,2625,8.5167,,C
-805,1,3,"Hedman, Mr. Oskar Arvid",male,27.0,0,0,347089,6.975,,S
-806,0,3,"Johansson, Mr. Karl Johan",male,31.0,0,0,347063,7.775,,S
-807,0,1,"Andrews, Mr. Thomas Jr",male,39.0,0,0,112050,0.0,A36,S
-808,0,3,"Pettersson, Miss. Ellen Natalia",female,18.0,0,0,347087,7.775,,S
-809,0,2,"Meyer, Mr. August",male,39.0,0,0,248723,13.0,,S
-810,1,1,"Chambers, Mrs. Norman Campbell (Bertha Griggs)",female,33.0,1,0,113806,53.1,E8,S
-811,0,3,"Alexander, Mr. William",male,26.0,0,0,3474,7.8875,,S
-812,0,3,"Lester, Mr. James",male,39.0,0,0,A/4 48871,24.15,,S
-813,0,2,"Slemen, Mr. Richard James",male,35.0,0,0,28206,10.5,,S
-814,0,3,"Andersson, Miss. Ebba Iris Alfrida",female,6.0,4,2,347082,31.275,,S
-815,0,3,"Tomlin, Mr. Ernest Portage",male,30.5,0,0,364499,8.05,,S
-816,0,1,"Fry, Mr. Richard",male,29.69911764705882,0,0,112058,0.0,B102,S
-817,0,3,"Heininen, Miss. Wendla Maria",female,23.0,0,0,STON/O2. 3101290,7.925,,S
-818,0,2,"Mallet, Mr. Albert",male,31.0,1,1,S.C./PARIS 2079,37.0042,,C
-819,0,3,"Holm, Mr. John Fredrik Alexander",male,43.0,0,0,C 7075,6.45,,S
-820,0,3,"Skoog, Master. Karl Thorsten",male,10.0,3,2,347088,27.9,,S
-821,1,1,"Hays, Mrs. Charles Melville (Clara Jennings Gregg)",female,52.0,1,1,12749,93.5,B69,S
-822,1,3,"Lulic, Mr. Nikola",male,27.0,0,0,315098,8.6625,,S
-823,0,1,"Reuchlin, Jonkheer. John George",male,38.0,0,0,19972,0.0,,S
-824,1,3,"Moor, Mrs. (Beila)",female,27.0,0,1,392096,12.475,E121,S
-825,0,3,"Panula, Master. Urho Abraham",male,2.0,4,1,3101295,39.6875,,S
-826,0,3,"Flynn, Mr. John",male,29.69911764705882,0,0,368323,6.95,,Q
-827,0,3,"Lam, Mr. Len",male,29.69911764705882,0,0,1601,56.4958,,S
-828,1,2,"Mallet, Master. Andre",male,1.0,0,2,S.C./PARIS 2079,37.0042,,C
-829,1,3,"McCormack, Mr. Thomas Joseph",male,29.69911764705882,0,0,367228,7.75,,Q
-830,1,1,"Stone, Mrs. George Nelson (Martha Evelyn)",female,62.0,0,0,113572,80.0,B28,
-831,1,3,"Yasbeck, Mrs. Antoni (Selini Alexander)",female,15.0,1,0,2659,14.4542,,C
-832,1,2,"Richards, Master. George Sibley",male,0.83,1,1,29106,18.75,,S
-833,0,3,"Saad, Mr. Amin",male,29.69911764705882,0,0,2671,7.2292,,C
-834,0,3,"Augustsson, Mr. Albert",male,23.0,0,0,347468,7.8542,,S
-835,0,3,"Allum, Mr. Owen George",male,18.0,0,0,2223,8.3,,S
-836,1,1,"Compton, Miss. Sara Rebecca",female,39.0,1,1,PC 17756,83.1583,E49,C
-837,0,3,"Pasic, Mr. Jakob",male,21.0,0,0,315097,8.6625,,S
-838,0,3,"Sirota, Mr. Maurice",male,29.69911764705882,0,0,392092,8.05,,S
-839,1,3,"Chip, Mr. Chang",male,32.0,0,0,1601,56.4958,,S
-840,1,1,"Marechal, Mr. Pierre",male,29.69911764705882,0,0,11774,29.7,C47,C
-841,0,3,"Alhomaki, Mr. Ilmari Rudolf",male,20.0,0,0,SOTON/O2 3101287,7.925,,S
-842,0,2,"Mudd, Mr. Thomas Charles",male,16.0,0,0,S.O./P.P. 3,10.5,,S
-843,1,1,"Serepeca, Miss. Augusta",female,30.0,0,0,113798,31.0,,C
-844,0,3,"Lemberopolous, Mr. Peter L",male,34.5,0,0,2683,6.4375,,C
-845,0,3,"Culumovic, Mr. Jeso",male,17.0,0,0,315090,8.6625,,S
-846,0,3,"Abbing, Mr. Anthony",male,42.0,0,0,C.A. 5547,7.55,,S
-847,0,3,"Sage, Mr. Douglas Bullen",male,29.69911764705882,8,2,CA. 2343,69.55,,S
-848,0,3,"Markoff, Mr. Marin",male,35.0,0,0,349213,7.8958,,C
-849,0,2,"Harper, Rev. John",male,28.0,0,1,248727,33.0,,S
-850,1,1,"Goldenberg, Mrs. Samuel L (Edwiga Grabowska)",female,29.69911764705882,1,0,17453,89.1042,C92,C
-851,0,3,"Andersson, Master. Sigvard Harald Elias",male,4.0,4,2,347082,31.275,,S
-852,0,3,"Svensson, Mr. Johan",male,74.0,0,0,347060,7.775,,S
-853,0,3,"Boulos, Miss. Nourelain",female,9.0,1,1,2678,15.2458,,C
-854,1,1,"Lines, Miss. Mary Conover",female,16.0,0,1,PC 17592,39.4,D28,S
-855,0,2,"Carter, Mrs. Ernest Courtenay (Lilian Hughes)",female,44.0,1,0,244252,26.0,,S
-856,1,3,"Aks, Mrs. Sam (Leah Rosen)",female,18.0,0,1,392091,9.35,,S
-857,1,1,"Wick, Mrs. George Dennick (Mary Hitchcock)",female,45.0,1,1,36928,164.8667,,S
-858,1,1,"Daly, Mr. Peter Denis ",male,51.0,0,0,113055,26.55,E17,S
-859,1,3,"Baclini, Mrs. Solomon (Latifa Qurban)",female,24.0,0,3,2666,19.2583,,C
-860,0,3,"Razi, Mr. Raihed",male,29.69911764705882,0,0,2629,7.2292,,C
-861,0,3,"Hansen, Mr. Claus Peter",male,41.0,2,0,350026,14.1083,,S
-862,0,2,"Giles, Mr. Frederick Edward",male,21.0,1,0,28134,11.5,,S
-863,1,1,"Swift, Mrs. Frederick Joel (Margaret Welles Barron)",female,48.0,0,0,17466,25.9292,D17,S
-864,0,3,"Sage, Miss. Dorothy Edith ""Dolly""",female,29.69911764705882,8,2,CA. 2343,69.55,,S
-865,0,2,"Gill, Mr. John William",male,24.0,0,0,233866,13.0,,S
-866,1,2,"Bystrom, Mrs. (Karolina)",female,42.0,0,0,236852,13.0,,S
-867,1,2,"Duran y More, Miss. Asuncion",female,27.0,1,0,SC/PARIS 2149,13.8583,,C
-868,0,1,"Roebling, Mr. Washington Augustus II",male,31.0,0,0,PC 17590,50.4958,A24,S
-869,0,3,"van Melkebeke, Mr. Philemon",male,29.69911764705882,0,0,345777,9.5,,S
-870,1,3,"Johnson, Master. Harold Theodor",male,4.0,1,1,347742,11.1333,,S
-871,0,3,"Balkic, Mr. Cerin",male,26.0,0,0,349248,7.8958,,S
-872,1,1,"Beckwith, Mrs. Richard Leonard (Sallie Monypeny)",female,47.0,1,1,11751,52.5542,D35,S
-873,0,1,"Carlsson, Mr. Frans Olof",male,33.0,0,0,695,5.0,B51 B53 B55,S
-874,0,3,"Vander Cruyssen, Mr. Victor",male,47.0,0,0,345765,9.0,,S
-875,1,2,"Abelson, Mrs. Samuel (Hannah Wizosky)",female,28.0,1,0,P/PP 3381,24.0,,C
-876,1,3,"Najib, Miss. Adele Kiamie ""Jane""",female,15.0,0,0,2667,7.225,,C
-877,0,3,"Gustafsson, Mr. Alfred Ossian",male,20.0,0,0,7534,9.8458,,S
-878,0,3,"Petroff, Mr. Nedelio",male,19.0,0,0,349212,7.8958,,S
-879,0,3,"Laleff, Mr. Kristo",male,29.69911764705882,0,0,349217,7.8958,,S
-880,1,1,"Potter, Mrs. Thomas Jr (Lily Alexenia Wilson)",female,56.0,0,1,11767,83.1583,C50,C
-881,1,2,"Shelley, Mrs. William (Imanita Parrish Hall)",female,25.0,0,1,230433,26.0,,S
-882,0,3,"Markun, Mr. Johann",male,33.0,0,0,349257,7.8958,,S
-883,0,3,"Dahlberg, Miss. Gerda Ulrika",female,22.0,0,0,7552,10.5167,,S
-884,0,2,"Banfield, Mr. Frederick James",male,28.0,0,0,C.A./SOTON 34068,10.5,,S
-885,0,3,"Sutehall, Mr. Henry Jr",male,25.0,0,0,SOTON/OQ 392076,7.05,,S
-886,0,3,"Rice, Mrs. William (Margaret Norton)",female,39.0,0,5,382652,29.125,,Q
-887,0,2,"Montvila, Rev. Juozas",male,27.0,0,0,211536,13.0,,S
-888,1,1,"Graham, Miss. Margaret Edith",female,19.0,0,0,112053,30.0,B42,S
-889,0,3,"Johnston, Miss. Catherine Helen ""Carrie""",female,29.69911764705882,1,2,W./C. 6607,23.45,,S
-890,1,1,"Behr, Mr. Karl Howell",male,26.0,0,0,111369,30.0,C148,C
-891,0,3,"Dooley, Mr. Patrick",male,32.0,0,0,370376,7.75,,Q
+Order_ID	Order_Date	Customer_ID	Customer_Name	Age	Gender	City	Product	Category	Quantity	Unit_Price	Total_Sales
+ORD100002	2025-02-25	CUST5529	Customer_227	30	Female	Bengaluru	Rice	Grocery	7	2829.77	19808.39
+ORD100003	2025-10-14	CUST3127	Customer_182	63	Male	Bengaluru	Book	Education	5	27906.16	139530.8
+ORD100004	2025-05-13	CUST8887	Customer_487	62	Female	Bengaluru	Book	Education	8	37491.06	299928.48
+ORD100005	2025-12-02	CUST2515	Customer_470	65	Female	Kolkata	Mobile	Electronics	9	28541.36	256872.24
+ORD100006	2025-11-20	CUST4796	Customer_380	44	Male	Bengaluru	Rice	Grocery	10	14036.59	140365.9
+ORD100007	2025-12-31	CUST3952	Customer_71	40	Female	Hyderabad	Laptop	Electronics	9	35947.47	323527.23
+ORD100008	2025-10-14	CUST1758	Customer_335	61	Male	Patna	Mobile	Electronics	6	49997.53	299985.18
+ORD100009	2025-12-05	CUST9622	Customer_224	35	Male	Kolkata	Laptop	Electronics	3	9488.83	28466.49
+ORD100010	2025-11-21	CUST9770	Customer_494	41	Female	Mumbai	Book	Education	6	19488.23	116929.38
+ORD100011	2025-04-16	CUST1312	Customer_40	30	Male	Kolkata	Mobile	Electronics	8	18024.34	144194.72
+ORD100012	2025-05-05	CUST9642	Customer_162	51	Male	Delhi	Shoes	Fashion	3	14151.42	42454.26
+ORD100013	2025-05-02	CUST3228	Customer_209	55	Female	Patna	Chair	Furniture	6	47175.43	283052.58
+ORD100014	2025-05-06	CUST1038	Customer_454	32	Male	Patna	Rice	Grocery	5	7413.68	37068.4
+ORD100015	2025-04-24	CUST6413	Customer_490	50	Female	Patna	Shoes	Fashion	8	12042.52	96340.16
+ORD100016	2025-03-12	CUST8660	Customer_213	42	Female	Patna	Mobile	Electronics	8	25465.31	203722.48
+ORD100017	2025-08-30	CUST9307	Customer_313	36	Female	Delhi	Shoes	Fashion	10	20111.09	201110.9
+ORD100018	2025-11-30	CUST4363	Customer_161	30	Female	Delhi	Book	Education	10	40109.12	401091.2
+ORD100019	2025-10-19	CUST3508	Customer_67	31	Male	Gaya	Shoes	Fashion	1	7280.64	7280.64
+ORD100020	2025-07-24	CUST5806	Customer_103	57	Female	Mumbai	Chair	Furniture	5	6122.59	30612.95
+ORD100021	2025-03-20	CUST6504	Customer_357	34	Male	Kolkata	Laptop	Electronics	8	23770.36	190162.88
+ORD100022	2025-03-18	CUST8908	Customer_190	65	Male	Pune	Shoes	Fashion	1	2344.98	2344.98
+ORD100023	2025-10-04	CUST2903	Customer_122	31	Female	Mumbai	Book	Education	7	15396.37	107774.59
+ORD100024	2025-11-23	CUST1406	Customer_499	52	Male	Gaya	Shoes	Fashion	10	31576.5	315765
+ORD100025	2025-09-14	CUST8036	Customer_173	44	Male	Patna	Laptop	Electronics	2	11127.06	22254.12
+ORD100026	2025-03-16	CUST6532	Customer_348	30	Male	Pune	Rice	Grocery	7	36069.86	252489.02
+ORD100027	2025-04-10	CUST2482	Customer_183	65	Male	Mumbai	Book	Education	9	39414.46	354730.14
+ORD100028	2025-08-01	CUST2003	Customer_48	35	Female	Mumbai	Rice	Grocery	2	23837.41	47674.82
+ORD100029	2025-08-10	CUST6149	Customer_181	32	Female	Patna	Laptop	Electronics	5	14534.79	72673.95
+ORD100030	2025-02-05	CUST3688	Customer_205	38	Female	Bengaluru	Mobile	Electronics	10	21393.69	213936.9
+ORD100031	2025-08-09	CUST3212	Customer_415	33	Male	Gaya	Rice	Grocery	2	21382.16	42764.32
+ORD100032	2025-05-13	CUST5063	Customer_50	33	Female	Mumbai	Mobile	Electronics	1	15831.03	15831.03
+ORD100033	2025-10-22	CUST9565	Customer_350	21	Female	Mumbai	Book	Education	8	21791.66	174333.28
+ORD100034	2025-12-04	CUST9325	Customer_352	44	Female	Mumbai	Laptop	Electronics	5	17556.08	87780.4
+ORD100035	2025-05-03	CUST4002	Customer_388	18	Female	Gaya	Laptop	Electronics	5	46822.84	234114.2
+ORD100036	2025-03-08	CUST8975	Customer_315	36	Female	Gaya	Mobile	Electronics	4	47896.7	191586.8
+ORD100037	2025-02-07	CUST2669	Customer_151	46	Male	Bengaluru	Laptop	Electronics	8	44911.49	359291.92
+ORD100038	2025-02-20	CUST5869	Customer_415	23	Male	Delhi	Chair	Furniture	7	40746.79	285227.53
+ORD100039	2025-10-20	CUST7249	Customer_144	29	Male	Kolkata	Rice	Grocery	4	4794.08	19176.32
+ORD100040	2025-03-07	CUST7465	Customer_345	58	Female	Bengaluru	Shoes	Fashion	8	29270.98	234167.84
+ORD100041	2025-04-21	CUST7988	Customer_383	39	Female	Mumbai	Shoes	Fashion	1	3992.85	3992.85
+ORD100042	2025-05-31	CUST9953	Customer_484	50	Female	Hyderabad	Mobile	Electronics	5	44365.94	221829.7
+ORD100043	2025-04-20	CUST6938	Customer_344	43	Female	Kolkata	Mobile	Electronics	4	29915.72	119662.88
+ORD100044	2025-09-22	CUST3006	Customer_256	58	Male	Patna	Chair	Furniture	6	16521.44	99128.64
+ORD100045	2025-07-04	CUST5151	Customer_409	55	Female	Bengaluru	Rice	Grocery	6	14399.11	86394.66
+ORD100046	2025-04-26	CUST5903	Customer_396	27	Female	Hyderabad	Shoes	Fashion	9	1491.63	13424.67
+ORD100047	2025-05-11	CUST4943	Customer_198	34	Male	Mumbai	Rice	Grocery	2	6210.24	12420.48
+ORD100048	2025-09-02	CUST4750	Customer_78	42	Female	Delhi	Mobile	Electronics	2	47649.61	95299.22
+ORD100049	2025-10-25	CUST2705	Customer_117	55	Male	Kolkata	Mobile	Electronics	5	24854.05	124270.25
+ORD100050	2025-10-03	CUST5523	Customer_432		Male	Pune	Chair	Furniture	9	30834.87	277513.83
+ORD100051	2025-02-27	CUST1557	Customer_87	39	Female	Mumbai	Chair	Furniture	6	20561.97	123371.82
+ORD100052	2025-09-09	CUST2062	Customer_254	58	Male	Patna	Book	Education	10	49367.75	493677.5
+ORD100053	2025-06-08	CUST9203	Customer_70	33	Male	Delhi	Laptop	Electronics	6	4656.1	27936.6
+ORD100054	2025-07-07	CUST8053	Customer_408	58	Male	Delhi	Rice	Grocery	7	42345.82	296420.74
+ORD100055	2025-04-16	CUST1017	Customer_387	42	Female	Pune	Shoes	Fashion	7	37747.24	264230.68
+ORD100056	2025-11-16	CUST2690	Customer_11	26	Male	Delhi	Book	Education	2	33304.17	66608.34
+ORD100057	2025-12-07	CUST2791	Customer_20	58	Female	Bengaluru	Laptop	Electronics	6	41157.44	246944.64
+ORD100058	2025-03-12	CUST4496	Customer_53	18	Female	Bengaluru	Chair	Furniture	7	47669.63	333687.41
+ORD100059	2025-12-12	CUST8811	Customer_115	50	Female	Bengaluru	Chair	Furniture	1	44708.5	44708.5
+ORD100060	2025-01-15	CUST2411	Customer_292	47	Female	Mumbai	Mobile	Electronics	5	36809.08	184045.4
+ORD100061	2025-11-08	CUST2350	Customer_205	46	Male	Pune	Mobile	Electronics	4	25292.97	101171.88
+ORD100062	2025-07-06	CUST9745	Customer_48	27	Male	Mumbai	Shoes	Fashion	1	29263.26	29263.26
+ORD100063	2025-07-15	CUST6236	Customer_312	43	Female	Kolkata	Laptop	Electronics	3	5679.91	17039.73
+ORD100064	2025-09-26	CUST1887	Customer_209	21	Male	Hyderabad	Chair	Furniture	6	46235.96	277415.76
+ORD100065	2025-05-16	CUST5386	Customer_125	47	Male	Gaya	Rice	Grocery	9	27164.06	244476.54
+ORD100066	2025-07-25	CUST8065	Customer_92	53	Male	Kolkata	Mobile	Electronics	10	8905.49	89054.9
+ORD100067	2025-01-30	CUST8841	Customer_407	36	Female	Patna	Book	Education	10	17406.52	174065.2
+ORD100068	2025-02-25	CUST5871	Customer_335	39	Female	Delhi	Chair	Furniture	5	27366.58	136832.9
+ORD100069	2025-06-24	CUST9869	Customer_394	40	Female	Hyderabad	Book	Education	5	41282.63	206413.15
+ORD100070	2025-08-15	CUST9017	Customer_51	26	Female	Delhi	Book	Education	8	13645.41	109163.28
+ORD100071	2025-10-21	CUST1808	Customer_150	56	Male	Patna	Chair	Furniture	8	27337.64	218701.12
+ORD100072	2025-08-25	CUST2565	Customer_360	52	Female	Hyderabad	Shoes	Fashion	5	29219.72	146098.6
+ORD100073	2025-06-19	CUST4958	Customer_160	45	Male	Gaya	Rice	Grocery	3	8572.65	25717.95
+ORD100074	2025-12-04	CUST7587	Customer_223	27	Male	Pune	Laptop	Electronics	9	45419.62	408776.58
+ORD100075	2025-03-30	CUST2157	Customer_31	58	Male		Mobile	Electronics	4	21599.26	86397.04
+ORD100076	2025-12-30	CUST8430	Customer_277	45	Male	Gaya	Laptop	Electronics	2	8883.45	17766.9
+ORD100077	2025-12-27	CUST1956	Customer_317	22	Female	Bengaluru	Shoes	Fashion	9	12290.45	110614.05
+ORD100078	2025-04-14	CUST9846	Customer_298	58	Female	Patna	Book	Education	6	10784.64	64707.84
+ORD100079	2026-01-01	CUST4706	Customer_34	62	Female	Delhi	Rice	Grocery	1	35862.34	35862.34
+ORD100080	2025-08-21	CUST5607	Customer_265	61	Female	Gaya	Rice	Grocery	1	13129.64	13129.64
+ORD100081	2025-03-05	CUST8211	Customer_62	19	Female	Gaya	Chair	Furniture	9	45747.37	411726.33
+ORD100082	2025-09-01	CUST5367	Customer_499	25	Female	Hyderabad	Book	Education	6	5849.89	35099.34
+ORD100083	2025-01-06	CUST8346	Customer_384	30	Male	Hyderabad	Laptop	Electronics	9	48845.5	439609.5
+ORD100084	2025-10-24	CUST7484	Customer_478	36	Male	Gaya	Book	Education	9	24828.05	223452.45
+ORD100085	2025-03-07	CUST7911	Customer_7	59	Male	Delhi	Mobile	Electronics	8	17841.4	142731.2
+ORD100086	2025-08-24	CUST4229	Customer_234	51	Male	Hyderabad	Book	Education	10	13662.66	136626.6
+ORD100087	2025-03-17	CUST2290	Customer_195	56	Male	Mumbai	Book	Education	4	12169.49	48677.96
+ORD100088	2025-12-17	CUST1246	Customer_165	59	Female	Kolkata	Mobile	Electronics	6	349.06	2094.36
+ORD100089	2025-04-16	CUST3689	Customer_179	44	Female	Delhi	Laptop	Electronics	8	20498.74	163989.92
+ORD100090	2025-10-29	CUST7476	Customer_45	21	Female	Hyderabad	Book	Education	9	13111.39	118002.51
+ORD100091	2025-12-15	CUST7037	Customer_45	34	Male	Mumbai	Rice	Grocery	9	45000.49	405004.41
+ORD100092	2025-12-24	CUST8578	Customer_154	48	Male	Kolkata	Laptop	Electronics	2	3455.06	6910.12
+ORD100093	2025-04-28	CUST6618	Customer_311	19	Male	Pune	Shoes	Fashion	8	28874.64	230997.12
+ORD100094	2025-11-07	CUST4650	Customer_370	32	Male	Delhi	Shoes	Fashion	3	47917.49	143752.47
+ORD100095	2025-02-19	CUST5091	Customer_375	47	Male	Bengaluru	Rice	Grocery	10	21399.51	213995.1
+ORD100096	2025-05-31	CUST2190	Customer_318	38	Male	Hyderabad	Rice	Grocery	5	15127.88	75639.4
+ORD100097	2025-11-12	CUST7277	Customer_320	62	Female	Mumbai	Shoes	Fashion	7	41677.34	291741.38
+ORD100098	2025-01-22	CUST8623	Customer_84	32	Male	Hyderabad	Mobile	Electronics	10	40745.55	407455.5
+ORD100099	2025-02-13	CUST5232	Customer_395	54	Male	Gaya	Mobile	Electronics	2	31217.12	62434.24
+ORD100100	2025-11-02	CUST7462	Customer_379		Male	Patna	Laptop	Electronics	5	553.62	2768.1
+ORD100101	2025-10-05	CUST7588	Customer_67	47	Male	Pune	Rice	Grocery	4	6974.66	27898.64
+ORD100102	2025-12-19	CUST5005	Customer_176	20	Female	Kolkata	Book	Education	9	19437.88	174940.92
+ORD100103	2025-01-14	CUST3210	Customer_15	43	Female	Mumbai	Laptop	Electronics	9	13617.93	122561.37
+ORD100104	2025-12-12	CUST5926	Customer_308	54	Male	Gaya	Chair	Furniture	8	38897.58	311180.64
+ORD100105	2025-11-23	CUST3809	Customer_394	44	Female	Gaya	Book	Education	6	8547.07	51282.42
+ORD100106	2025-10-26	CUST2079	Customer_35	44	Male	Mumbai	Chair	Furniture	7	46263.01	323841.07
+ORD100107	2025-08-09	CUST4881	Customer_389	32	Male	Patna	Book	Education	2	2814.55	5629.1
+ORD100108	2025-03-20	CUST6707	Customer_420	33	Male	Pune	Mobile	Electronics	8	41112.05	328896.4
+ORD100109	2025-09-18	CUST2796	Customer_471	29	Male	Patna	Book	Education	4	36826.88	147307.52
+ORD100110	2025-10-15	CUST5524	Customer_154	44	Male	Hyderabad	Chair	Furniture	3	42806.52	128419.56
+ORD100111	2025-09-04	CUST9882	Customer_103	28	Female	Kolkata	Laptop	Electronics	6	5533	33198
+ORD100112	2025-03-01	CUST3001	Customer_341	32	Male	Gaya	Laptop	Electronics	3	2638.97	7916.91
+ORD100113	2025-01-17	CUST5433	Customer_355	49	Male	Delhi	Book	Education	4	25002.72	100010.88
+ORD100114	2025-07-11	CUST3794	Customer_315	35	Female	Hyderabad	Book	Education	10	10391.75	103917.5
+ORD100115	2025-09-09	CUST2345	Customer_302	48	Male	Bengaluru	Book	Education	10	22437.16	224371.6
+ORD100116	2025-02-13	CUST8316	Customer_121	63	Female	Hyderabad	Laptop	Electronics	9	41053.56	369482.04
+ORD100117	2025-03-27	CUST9354	Customer_241	46	Female	Patna	Rice	Grocery	2	21391.19	42782.38
+ORD100118	2025-09-18	CUST2871	Customer_8	33	Female	Delhi	Chair	Furniture	4	36875.19	147500.76
+ORD100119	2025-04-10	CUST7341	Customer_457	49	Female	Hyderabad	Mobile	Electronics	4	41640.74	166562.96
+ORD100050	2025-01-22	CUST3194	Customer_114	34	Male	Kolkata	Book	Education	2	25795.55	51591.1
+ORD100121	2025-05-19	CUST9563	Customer_166	24	Male	Gaya	Book	Education	8	4391.72	35133.76
+ORD100122	2025-12-22	CUST2286	Customer_298	39	Female	Patna	Laptop	Electronics	2	18152.14	36304.28
+ORD100123	2025-11-20	CUST2423	Customer_376	23	Male	Hyderabad	Mobile	Electronics	7	16254.12	113778.84
+ORD100124	2025-07-08	CUST2378	Customer_95	53	Male	Hyderabad	Shoes	Fashion	5	3805.27	19026.35
+ORD100125	2025-01-14	CUST6995	Customer_374	33	Male	Hyderabad	Book	Education	7	46489.41	325425.87
+ORD100126	2025-06-13	CUST3677	Customer_459	34	Female	Patna	Shoes	Fashion	1	17041.21	17041.21
+ORD100127	2025-01-14	CUST6627	Customer_353	57	Male	Patna	Rice	Grocery	6	41494.43	248966.58
+ORD100128	2025-12-04	CUST6238	Customer_258	55	Male	Gaya	Rice	Grocery	10	25930.1	259301
+ORD100129	2025-03-04	CUST8352	Customer_400	44	Male	Gaya	Laptop	Electronics	8	26281.83	210254.64
+ORD100130	2025-03-09	CUST2870	Customer_495	33	Male	Patna	Mobile	Electronics	8	21833.32	174666.56
+ORD100131	2025-11-29	CUST4751	Customer_260	20	Male	Patna	Rice	Grocery	6	40577.1	243462.6
+ORD100132	2025-01-17	CUST7031	Customer_224	37	Female	Gaya	Shoes	Fashion	5	39039.96	195199.8
+ORD100133	2025-03-25	CUST8366	Customer_355	65	Female	Bengaluru	Book	Education	10	29902.97	299029.7
+ORD100134	2025-02-10	CUST2863	Customer_375	34	Female	Patna	Mobile	Electronics	7	18967.46	132772.22
+ORD100135	2025-03-10	CUST8298	Customer_489	45	Female	Delhi	Mobile	Electronics	10	42943.17	429431.7
+ORD100136	2025-03-21	CUST9577	Customer_302	46	Male	Mumbai	Laptop	Electronics	6	24216.91	145301.46
+ORD100137	2025-05-30	CUST3054	Customer_96	28	Female	Mumbai	Chair	Furniture	9	7093.9	63845.1
+ORD100138	2025-11-27	CUST6791	Customer_430	22	Female	Pune	Chair	Furniture	5	29748.17	148740.85
+ORD100139	2025-09-18	CUST7062	Customer_92	52	Male	Bengaluru	Laptop	Electronics	8	22563.72	180509.76
+ORD100140	2025-04-04	CUST6625	Customer_121	18	Male	Hyderabad	Mobile	Electronics	7	17321.68	121251.76
+ORD100141	2025-01-25	CUST4824	Customer_98	24	Male	Gaya	Laptop	Electronics	9	25138.42	226245.78
+ORD100142	2025-07-31	CUST1339	Customer_107	54	Male	Kolkata	Book	Education	6	33887.35	203324.1
+ORD100143	2025-03-05	CUST1113	Customer_104	33	Female	Gaya	Shoes	Fashion	6	30177.21	181063.26
+ORD100144	2025-06-30	CUST4034	Customer_271	32	Female	Kolkata	Mobile	Electronics	3	28572.4	85717.2
+ORD100145	2025-12-06	CUST6997	Customer_244	28	Male	Gaya	Mobile	Electronics	4	6898.4	27593.6
+ORD100146	2025-03-12	CUST2480	Customer_491	59	Female	Gaya	Shoes	Fashion	1	20740.93	20740.93
+ORD100147	2025-06-08	CUST9450	Customer_230	18	Male	Bengaluru	Laptop	Electronics	3	37576.35	112729.05
+ORD100148	2025-07-07	CUST8408	Customer_249	51	Female	Delhi	Mobile	Electronics	6	20416.04	122496.24
+ORD100149	2025-09-17	CUST7178	Customer_478	64	Male	Bengaluru	Chair	Furniture	2	8092.78	16185.56
+ORD100150	2025-04-01	CUST4132	Customer_47		Female		Chair	Furniture	4	1973.64	7894.56
+ORD100151	2025-09-13	CUST4829	Customer_202	19	Female	Mumbai	Shoes	Fashion	8	41749.55	333996.4
+ORD100152	2025-02-08	CUST5188	Customer_286	53	Male	Gaya	Laptop	Electronics	9	48833.27	439499.43
+ORD100153	2025-06-26	CUST1928	Customer_17	30	Female	Mumbai	Mobile	Electronics	7	48642.53	340497.71
+ORD100154	2025-10-26	CUST3887	Customer_371	56	Female	Mumbai	Laptop	Electronics	4	42299.16	169196.64
+ORD100155	2025-03-18	CUST5211	Customer_215	53	Female	Patna	Book	Education	5	38233.51	191167.55
+ORD100156	2025-07-22	CUST2236	Customer_173	64	Male	Pune	Mobile	Electronics	4	6502.53	26010.12
+ORD100157	2025-03-11	CUST5375	Customer_265	60	Male	Bengaluru	Book	Education	2	18293.96	36587.92
+ORD100158	2025-08-31	CUST4137	Customer_221	36	Male	Gaya	Mobile	Electronics	2	40810.01	81620.02
+ORD100159	2025-02-16	CUST5113	Customer_271	30	Female	Kolkata	Mobile	Electronics	7	28469	199283
+ORD100160	2025-09-20	CUST7263	Customer_120	55	Male	Hyderabad	Chair	Furniture	10	1085.13	10851.3
+ORD100161	2025-10-22	CUST2562	Customer_280	65	Male	Bengaluru	Rice	Grocery	3	145.78	437.34
+ORD100162	2025-06-03	CUST9297	Customer_488	27	Female	Kolkata	Mobile	Electronics	9	22636.01	203724.09
+ORD100163	2025-11-04	CUST2295	Customer_319	57	Male	Mumbai	Book	Education	6	39830.65	238983.9
+ORD100164	2025-01-07	CUST3839	Customer_274	61	Male	Bengaluru	Mobile	Electronics	10	41054.72	410547.2
+ORD100165	2026-01-01	CUST8010	Customer_187	41	Female	Hyderabad	Rice	Grocery	4	35300.11	141200.44
+ORD100166	2025-10-20	CUST9008	Customer_279	54	Female	Hyderabad	Book	Education	5	25053.25	125266.25
+ORD100167	2025-09-04	CUST3714	Customer_295	37	Female	Patna	Rice	Grocery	7	23674.97	165724.79
+ORD100168	2025-03-03	CUST5036	Customer_468	32	Male	Patna	Chair	Furniture	8	37436.26	299490.08
+ORD100169	2025-08-06	CUST1479	Customer_375	35	Female	Bengaluru	Chair	Furniture	10	31730.57	317305.7
+ORD100170	2025-04-04	CUST9875	Customer_6	49	Male	Bengaluru	Laptop	Electronics	4	30139.27	120557.08
+ORD100171	2025-01-20	CUST3522	Customer_67	24	Male	Bengaluru	Chair	Furniture	3	10289.67	30869.01
+ORD100172	2025-05-10	CUST4062	Customer_23	56	Female	Mumbai	Chair	Furniture	1	8906.18	8906.18
+ORD100173	2025-01-26	CUST4009	Customer_273	18	Male	Hyderabad	Rice	Grocery	2	21856.64	43713.28
+ORD100174	2025-04-08	CUST4685	Customer_22	35	Male	Gaya	Rice	Grocery	9	26781.39	241032.51
+ORD100175	2025-06-07	CUST3564	Customer_267	41	Male	Patna	Rice	Grocery	9	49390.42	444513.78
+ORD100176	2025-01-11	CUST8722	Customer_475	21	Male	Mumbai	Laptop	Electronics	9	21792.76	196134.84
+ORD100177	2025-06-04	CUST3602	Customer_295	54	Male	Pune	Mobile	Electronics	4	16850.46	67401.84
+ORD100178	2025-06-21	CUST9812	Customer_333	20	Female	Pune	Mobile	Electronics	2	14098.13	28196.26
+ORD100179	2025-07-01	CUST4747	Customer_193	44	Male	Gaya	Mobile	Electronics	3	34033.11	102099.33
+ORD100180	2025-03-05	CUST1766	Customer_319	27	Male	Kolkata	Laptop	Electronics	5	1423.81	7119.05
+ORD100181	2025-10-31	CUST3366	Customer_363	55	Male	Delhi	Rice	Grocery	8	29735.57	237884.56
+ORD100182	2025-01-26	CUST1215	Customer_19	35	Male	Gaya	Chair	Furniture	7	1481	10367
+ORD100183	2025-11-14	CUST3508	Customer_163	60	Female	Pune	Laptop	Electronics	8	23129.36	185034.88
+ORD100184	2025-10-24	CUST5988	Customer_266	43	Male	Kolkata	Chair	Furniture	2	44336.38	88672.76
+ORD100185	2025-01-15	CUST3662	Customer_223	34	Female	Hyderabad	Laptop	Electronics	5	2983.97	14919.85
+ORD100186	2025-03-08	CUST3397	Customer_101	44	Male	Gaya	Chair	Furniture	3	8820.55	26461.65
+ORD100187	2025-05-13	CUST4777	Customer_233	60	Female	Gaya	Laptop	Electronics	1	21001.73	21001.73
+ORD100188	2025-04-27	CUST9059	Customer_288	33	Male	Delhi	Laptop	Electronics	9	16767.5	150907.5
+ORD100189	2025-06-26	CUST5600	Customer_176	27	Male	Bengaluru	Rice	Grocery	3	47959.38	143878.14
+ORD100190	2025-09-08	CUST7574	Customer_66	43	Female	Delhi	Chair	Furniture	5	7642.84	38214.2
+ORD100191	2025-11-27	CUST1436	Customer_144	60	Female	Delhi	Laptop	Electronics	10	1959.05	19590.5
+ORD100192	2025-02-26	CUST3625	Customer_382	55	Female	Kolkata	Mobile	Electronics	4	26460.39	105841.56
+ORD100193	2025-06-05	CUST5168	Customer_295	25	Male	Hyderabad	Laptop	Electronics	6	9132.85	54797.1
+ORD100194	2025-06-13	CUST6821	Customer_73	24	Male	Pune	Book	Education	8	34260.45	274083.6
+ORD100195	2025-08-06	CUST6228	Customer_466	41	Female	Pune	Book	Education	4	22321.8	89287.2
+ORD100196	2025-11-19	CUST3002	Customer_57	61	Male	Mumbai	Book	Education	8	27492.16	219937.28
+ORD100197	2025-10-26	CUST3685	Customer_94	23	Female	Delhi	Chair	Furniture	1	35489.21	35489.21
+ORD100198	2025-02-08	CUST3417	Customer_102	36	Male	Patna	Laptop	Electronics	8	31510.55	252084.4
+ORD100199	2025-01-04	CUST7187	Customer_149	38	Male	Patna	Mobile	Electronics	1	16633.85	16633.85
+ORD100200	2025-02-24	CUST2953	Customer_435		Female	Kolkata	Rice	Grocery	8	27608.55	220868.4
+ORD100201	2025-12-23	CUST2779	Customer_336	44	Female	Patna	Rice	Grocery	7	25521.26	178648.82
+ORD100202	2025-02-26	CUST6564	Customer_216	59	Female	Patna	Mobile	Electronics	4	35658.89	142635.56
+ORD100203	2025-03-10	CUST4996	Customer_449	61	Female	Hyderabad	Laptop	Electronics	8	18088.02	144704.16
+ORD100204	2025-12-16	CUST2428	Customer_127	52	Female	Mumbai	Book	Education	3	16041.29	48123.87
+ORD100205	2025-02-26	CUST2448	Customer_444	59	Female	Kolkata	Chair	Furniture	9	16533.74	148803.66
+ORD100206	2025-03-09	CUST1049	Customer_243	55	Female	Hyderabad	Book	Education	1	16714.64	16714.64
+ORD100207	2025-08-30	CUST9728	Customer_338	45	Male	Gaya	Rice	Grocery	4	46356.08	185424.32
+ORD100208	2025-02-25	CUST6932	Customer_304	31	Male	Kolkata	Shoes	Fashion	8	2636.28	21090.24
+ORD100209	2025-04-05	CUST9159	Customer_12	40	Female	Kolkata	Mobile	Electronics	6	34808.76	208852.56
+ORD100210	2025-08-25	CUST6518	Customer_410	44	Female	Hyderabad	Shoes	Fashion	10	17713.87	177138.7
+ORD100211	2025-04-16	CUST4756	Customer_15	55	Female	Bengaluru	Book	Education	3	4421.33	13263.99
+ORD100212	2025-04-10	CUST7659	Customer_445	20	Male	Patna	Chair	Furniture	1	49067.82	49067.82
+ORD100213	2025-11-09	CUST6727	Customer_452	34	Female	Mumbai	Mobile	Electronics	6	18644.18	111865.08
+ORD100214	2025-08-25	CUST8049	Customer_384	37	Female	Delhi	Laptop	Electronics	9	14462.81	130165.29
+ORD100215	2025-07-18	CUST4705	Customer_53	43	Female	Hyderabad	Shoes	Fashion	1	29838.32	29838.32
+ORD100216	2025-03-20	CUST5355	Customer_108	23	Male	Delhi	Rice	Grocery	5	9508.4	47542
+ORD100217	2025-03-23	CUST3186	Customer_412	60	Female	Delhi	Mobile	Electronics	4	39054.95	156219.8
+ORD100218	2025-10-07	CUST1822	Customer_174	39	Male	Kolkata	Mobile	Electronics	6	20308.85	121853.1
+ORD100219	2025-01-13	CUST9645	Customer_341	25	Female	Hyderabad	Rice	Grocery	4	15549.95	62199.8
+ORD100220	2025-09-14	CUST2997	Customer_181	23	Female	Hyderabad	Laptop	Electronics	1	34192.3	34192.3
+ORD100221	2025-04-27	CUST2088	Customer_382	65	Female	Hyderabad	Book	Education	2	12214.1	24428.2
+ORD100222	2025-07-13	CUST1711	Customer_36	20	Female	Bengaluru	Shoes	Fashion	10	49086.64	490866.4
+ORD100223	2025-01-10	CUST9840	Customer_347	38	Female	Bengaluru	Mobile	Electronics	8	20404.62	163236.96
+ORD100224	2025-12-06	CUST7613	Customer_432	22	Male	Mumbai	Laptop	Electronics	8	49347.28	394778.24
+ORD100225	2025-12-07	CUST1443	Customer_315	37	Female		Rice	Grocery	1	25336.7	25336.7
+ORD100226	2025-02-08	CUST9319	Customer_434	54	Female	Pune	Rice	Grocery	5	7361.11	36805.55
+ORD100227	2025-04-07	CUST6773	Customer_200	22	Male	Hyderabad	Laptop	Electronics	4	33205.94	132823.76
+ORD100228	2025-06-19	CUST5214	Customer_142	63	Female	Patna	Chair	Furniture	4	21609.52	86438.08
+ORD100229	2025-07-08	CUST3618	Customer_131	28	Male	Pune	Laptop	Electronics	10	33072.39	330723.9
+ORD100230	2025-11-01	CUST3668	Customer_415	63	Male	Patna	Mobile	Electronics	6	46679.69	280078.14
+ORD100231	2025-05-16	CUST7315	Customer_283	45	Female	Mumbai	Book	Education	3	17931.34	53794.02
+ORD100232	2025-04-11	CUST9158	Customer_297	61	Male	Gaya	Chair	Furniture	4	5518.32	22073.28
+ORD100233	2025-06-21	CUST6522	Customer_468	61	Male	Mumbai	Book	Education	7	15331.09	107317.63
+ORD100234	2025-09-05	CUST3760	Customer_360	63	Female	Bengaluru	Shoes	Fashion	1	41626.11	41626.11
+ORD100235	2025-10-22	CUST5079	Customer_348	41	Female	Bengaluru	Chair	Furniture	8	33479.62	267836.96
+ORD100236	2025-05-19	CUST6082	Customer_301	62	Male	Mumbai	Laptop	Electronics	9	44135.66	397220.94
+ORD100237	2025-06-25	CUST8311	Customer_225	32	Male	Bengaluru	Mobile	Electronics	10	4504.89	45048.9
+ORD100238	2025-02-04	CUST5945	Customer_49	40	Female	Kolkata	Shoes	Fashion	7	28710.98	200976.86
+ORD100239	2025-02-23	CUST9191	Customer_323	38	Male	Hyderabad	Book	Education	6	25562.3	153373.8
+ORD100050	2025-03-01	CUST8467	Customer_104	23	Male	Bengaluru	Book	Education	3	2860.83	8582.49
+ORD100241	2025-02-12	CUST1197	Customer_419	36	Male	Pune	Book	Education	4	1486.03	5944.12
+ORD100242	2025-12-22	CUST6111	Customer_204	34	Female	Hyderabad	Laptop	Electronics	8	4159.17	33273.36
+ORD100243	2025-05-04	CUST1367	Customer_48	21	Female	Bengaluru	Book	Education	7	6218.47	43529.29
+ORD100244	2025-03-27	CUST6584	Customer_449	21	Male	Mumbai	Mobile	Electronics	10	29646.26	296462.6
+ORD100245	2025-09-21	CUST2862	Customer_122	25	Male	Bengaluru	Rice	Grocery	7	10674.88	74724.16
+ORD100246	2025-05-31	CUST4094	Customer_382	51	Male	Hyderabad	Rice	Grocery	4	44577.29	178309.16
+ORD100247	2025-09-17	CUST5129	Customer_404	54	Male	Bengaluru	Book	Education	6	36587.03	219522.18
+ORD100248	2025-02-09	CUST4629	Customer_167	40	Female	Patna	Mobile	Electronics	3	25277.79	75833.37
+ORD100249	2025-01-23	CUST5454	Customer_368	19	Female	Hyderabad	Chair	Furniture	10	30855.5	308555
+ORD100250	2025-12-20	CUST3169	Customer_138		Female	Delhi	Mobile	Electronics	7	19829.73	138808.11
+ORD100251	2025-04-02	CUST9047	Customer_363	42	Male	Patna	Laptop	Electronics	7	46461.17	325228.19
+ORD100252	2025-08-28	CUST9097	Customer_384	26	Male	Hyderabad	Book	Education	2	32168.36	64336.72
+ORD100253	2025-04-16	CUST2006	Customer_131	50	Male	Kolkata	Book	Education	2	1655.36	3310.72
+ORD100254	2025-08-17	CUST5418	Customer_491	41	Female	Kolkata	Book	Education	4	44463.18	177852.72
+ORD100255	2025-05-02	CUST8067	Customer_283	47	Female	Patna	Chair	Furniture	6	43576.14	261456.84
+ORD100256	2025-05-03	CUST3080	Customer_378	41	Female	Pune	Chair	Furniture	1	43789.89	43789.89
+ORD100257	2025-12-15	CUST6728	Customer_413	64	Male	Bengaluru	Mobile	Electronics	1	34757.71	34757.71
+ORD100258	2025-09-10	CUST7801	Customer_150	41	Male	Pune	Chair	Furniture	7	6196.22	43373.54
+ORD100259	2025-06-18	CUST4686	Customer_473	27	Male	Pune	Rice	Grocery	8	36364.84	290918.72
+ORD100260	2025-01-20	CUST6345	Customer_420	32	Male	Hyderabad	Chair	Furniture	3	15948.34	47845.02
+ORD100261	2025-07-09	CUST6927	Customer_165	23	Male	Gaya	Chair	Furniture	5	17292.4	86462
+ORD100262	2025-10-28	CUST8686	Customer_404	56	Female	Patna	Chair	Furniture	6	29255.02	175530.12
+ORD100263	2025-06-22	CUST6585	Customer_214	21	Male	Hyderabad	Rice	Grocery	4	25906.46	103625.84
+ORD100264	2025-04-18	CUST7176	Customer_434	33	Male	Bengaluru	Chair	Furniture	9	6110.1	54990.9
+ORD100265	2025-05-04	CUST9233	Customer_485	35	Male	Hyderabad	Chair	Furniture	10	36331.75	363317.5
+ORD100266	2025-11-26	CUST7501	Customer_2	40	Female	Gaya	Rice	Grocery	8	6459.95	51679.6
+ORD100267	2025-05-06	CUST7082	Customer_492	21	Female	Bengaluru	Book	Education	4	25164.5	100658
+ORD100268	2025-04-04	CUST2463	Customer_390	25	Male	Bengaluru	Laptop	Electronics	5	49665.71	248328.55
+ORD100269	2025-08-01	CUST1662	Customer_365	31	Female	Pune	Book	Education	7	13789.53	96526.71
+ORD100270	2025-10-25	CUST7413	Customer_4	54	Male	Kolkata	Laptop	Electronics	5	16404.25	82021.25
+ORD100271	2025-12-26	CUST1994	Customer_390	48	Male	Pune	Book	Education	3	32373.88	97121.64
+ORD100272	2025-08-03	CUST6173	Customer_51	22	Male	Pune	Mobile	Electronics	7	21466.96	150268.72
+ORD100273	2025-01-10	CUST7374	Customer_375	62	Female	Patna	Book	Education	5	47201.84	236009.2
+ORD100274	2025-09-11	CUST4737	Customer_367	22	Female	Patna	Book	Education	5	36171.66	180858.3
+ORD100275	2025-06-07	CUST3689	Customer_335	34	Female	Patna	Laptop	Electronics	8	47311.77	378494.16
+ORD100276	2025-09-06	CUST6444	Customer_251	23	Female	Mumbai	Book	Education	9	28865.26	259787.34
+ORD100277	2025-09-13	CUST2152	Customer_99	63	Female	Bengaluru	Mobile	Electronics	2	48433.7	96867.4
+ORD100278	2025-09-14	CUST1636	Customer_243	63	Female	Patna	Chair	Furniture	7	7528.42	52698.94
+ORD100279	2025-09-30	CUST3341	Customer_263	54	Male	Gaya	Mobile	Electronics	4	46629.93	186519.72
+ORD100280	2025-08-19	CUST1463	Customer_397	21	Female	Bengaluru	Shoes	Fashion	3	32403.32	97209.96
+ORD100281	2025-12-26	CUST3877	Customer_133	18	Male	Delhi	Mobile	Electronics	6	14220.63	85323.78
+ORD100282	2025-12-28	CUST6407	Customer_157	26	Female	Delhi	Laptop	Electronics	6	5810.2	34861.2
+ORD100283	2025-01-09	CUST4381	Customer_324	39	Female	Kolkata	Laptop	Electronics	6	22627.46	135764.76
+ORD100284	2025-05-09	CUST5097	Customer_302	65	Female	Mumbai	Mobile	Electronics	9	20619.08	185571.72
+ORD100285	2025-10-17	CUST9910	Customer_110	18	Male	Hyderabad	Shoes	Fashion	2	45034.12	90068.24
+ORD100286	2025-10-23	CUST7806	Customer_4	64	Female	Hyderabad	Rice	Grocery	2	40768.5	81537
+ORD100287	2025-01-11	CUST8105	Customer_385	52	Male	Delhi	Mobile	Electronics	3	35888.63	107665.89
+ORD100288	2025-11-04	CUST6002	Customer_83	46	Male	Delhi	Laptop	Electronics	9	23875.09	214875.81
+ORD100289	2025-11-07	CUST1334	Customer_364	31	Male	Kolkata	Shoes	Fashion	2	17100.29	34200.58
+ORD100290	2025-04-06	CUST9248	Customer_451	51	Male	Mumbai	Chair	Furniture	7	15202.84	106419.88
+ORD100291	2025-08-31	CUST7152	Customer_423	22	Female	Patna	Mobile	Electronics	6	17696.96	106181.76
+ORD100292	2025-02-20	CUST8650	Customer_384	23	Male	Gaya	Rice	Grocery	6	13138.1	78828.6
+ORD100293	2025-04-16	CUST9284	Customer_212	44	Female	Kolkata	Book	Education	5	3842.06	19210.3
+ORD100294	2025-03-02	CUST4169	Customer_307	41	Female	Hyderabad	Rice	Grocery	4	6495.5	25982
+ORD100295	2025-05-04	CUST3464	Customer_1	18	Female	Bengaluru	Book	Education	4	43207.48	172829.92
+ORD100296	2025-07-04	CUST8294	Customer_103	30	Female	Hyderabad	Book	Education	4	49876.67	199506.68
+ORD100297	2025-11-18	CUST4845	Customer_401	18	Male	Mumbai	Chair	Furniture	1	2599.12	2599.12
+ORD100298	2025-07-28	CUST6538	Customer_365	37	Female	Pune	Mobile	Electronics	4	6652.95	26611.8
+ORD100299	2025-03-25	CUST6028	Customer_58	39	Male	Delhi	Laptop	Electronics	4	20533.23	82132.92
+ORD100300	2025-07-01	CUST7944	Customer_282		Male		Chair	Furniture	6	28595.31	171571.86
+ORD100301	2025-09-12	CUST5406	Customer_164	30	Male	Kolkata	Mobile	Electronics	5	9509.13	47545.65
+ORD100302	2025-08-09	CUST9552	Customer_340	30	Male	Patna	Chair	Furniture	7	1106.55	7745.85
+ORD100303	2025-03-27	CUST3059	Customer_104	36	Male	Patna	Shoes	Fashion	6	39075.07	234450.42
+ORD100304	2025-07-06	CUST1183	Customer_189	20	Female	Gaya	Chair	Furniture	7	7046.4	49324.8
+ORD100305	2025-08-27	CUST1088	Customer_1	40	Male	Patna	Shoes	Fashion	5	40763.95	203819.75
+ORD100306	2025-08-02	CUST8195	Customer_388	52	Female	Patna	Shoes	Fashion	1	3727.43	3727.43
+ORD100307	2026-01-01	CUST1231	Customer_339	53	Male	Patna	Rice	Grocery	4	46771.94	187087.76
+ORD100308	2025-12-12	CUST6206	Customer_18	50	Male	Kolkata	Book	Education	7	43207.91	302455.37
+ORD100309	2025-03-23	CUST7625	Customer_251	50	Female	Patna	Book	Education	3	5803.11	17409.33
+ORD100310	2025-07-29	CUST1762	Customer_141	27	Male	Delhi	Book	Education	4	30974.95	123899.8
+ORD100311	2025-09-08	CUST1743	Customer_222	56	Male	Hyderabad	Shoes	Fashion	4	40276.76	161107.04
+ORD100312	2025-11-12	CUST9788	Customer_229	64	Male	Hyderabad	Mobile	Electronics	8	17270.72	138165.76
+ORD100313	2025-10-23	CUST2687	Customer_190	64	Female	Hyderabad	Book	Education	6	8249.36	49496.16
+ORD100314	2025-07-22	CUST3094	Customer_47	49	Female	Bengaluru	Mobile	Electronics	8	42935.06	343480.48
+ORD100315	2025-06-08	CUST7059	Customer_224	51	Female	Delhi	Laptop	Electronics	8	1722.06	13776.48
+ORD100316	2025-04-21	CUST8229	Customer_161	32	Male	Pune	Mobile	Electronics	5	25857.91	129289.55
+ORD100317	2025-02-25	CUST9307	Customer_274	37	Female	Hyderabad	Book	Education	4	47319.13	189276.52
+ORD100318	2025-01-30	CUST2457	Customer_462	51	Male	Kolkata	Mobile	Electronics	2	21816.67	43633.34
+ORD100319	2025-06-08	CUST5057	Customer_158	52	Female	Patna	Shoes	Fashion	3	10075.98	30227.94
+ORD100320	2025-05-07	CUST1516	Customer_148	52	Male	Mumbai	Laptop	Electronics	9	22182.44	199641.96
+ORD100321	2025-06-22	CUST4527	Customer_359	54	Male	Mumbai	Book	Education	6	35006.3	210037.8
+ORD100322	2025-08-15	CUST2650	Customer_276	56	Female	Kolkata	Chair	Furniture	10	16222.64	162226.4
+ORD100323	2025-09-20	CUST1932	Customer_369	35	Male	Delhi	Mobile	Electronics	4	1935.28	7741.12
+ORD100324	2025-07-20	CUST2094	Customer_165	54	Female	Hyderabad	Book	Education	4	28385.87	113543.48
+ORD100325	2025-08-26	CUST7196	Customer_286	40	Male	Delhi	Chair	Furniture	8	33388.11	267104.88
+ORD100326	2025-05-27	CUST2537	Customer_32	30	Female	Bengaluru	Mobile	Electronics	1	1005.21	1005.21
+ORD100327	2025-03-30	CUST9627	Customer_444	47	Male	Gaya	Rice	Grocery	5	27900.36	139501.8
+ORD100328	2025-05-06	CUST3044	Customer_27	65	Female	Bengaluru	Rice	Grocery	10	31855.44	318554.4
+ORD100329	2025-04-12	CUST9693	Customer_343	48	Male	Patna	Book	Education	9	45988.02	413892.18
+ORD100330	2025-10-14	CUST5621	Customer_427	62	Female	Delhi	Shoes	Fashion	7	19261.81	134832.67
+ORD100331	2025-04-28	CUST6067	Customer_316	55	Male	Patna	Laptop	Electronics	8	22233.15	177865.2
+ORD100332	2025-02-03	CUST9465	Customer_470	44	Male	Kolkata	Shoes	Fashion	4	2247.11	8988.44
+ORD100333	2025-07-23	CUST3773	Customer_336	41	Female	Pune	Chair	Furniture	6	27965.93	167795.58
+ORD100334	2025-01-29	CUST5933	Customer_92	29	Male	Mumbai	Chair	Furniture	5	13013.63	65068.15
+ORD100335	2025-10-16	CUST8904	Customer_152	28	Female	Kolkata	Rice	Grocery	2	31943.19	63886.38
+ORD100336	2025-02-24	CUST2599	Customer_390	35	Male	Mumbai	Laptop	Electronics	5	26823.14	134115.7
+ORD100337	2025-12-05	CUST5249	Customer_236	57	Male	Pune	Shoes	Fashion	10	11637.38	116373.8
+ORD100338	2025-09-21	CUST9849	Customer_264	53	Female	Delhi	Chair	Furniture	5	38518.95	192594.75
+ORD100339	2025-03-02	CUST3891	Customer_453	65	Male	Mumbai	Laptop	Electronics	6	25123.86	150743.16
+ORD100340	2025-10-28	CUST8154	Customer_224	47	Female	Pune	Mobile	Electronics	9	47289.86	425608.74
+ORD100341	2025-02-13	CUST1614	Customer_267	52	Female	Bengaluru	Book	Education	4	18655.09	74620.36
+ORD100342	2025-01-28	CUST9557	Customer_475	47	Male	Mumbai	Book	Education	3	45718.65	137155.95
+ORD100343	2025-10-29	CUST9253	Customer_371	50	Female	Pune	Rice	Grocery	10	21580.33	215803.3
+ORD100344	2025-12-18	CUST2794	Customer_98	31	Female	Patna	Shoes	Fashion	5	10932.32	54661.6
+ORD100345	2025-05-01	CUST1463	Customer_257	56	Female	Gaya	Mobile	Electronics	6	12740.73	76444.38
+ORD100346	2025-02-09	CUST2051	Customer_103	31	Male	Bengaluru	Rice	Grocery	9	12137.54	109237.86
+ORD100347	2025-02-16	CUST1577	Customer_59	37	Male	Delhi	Shoes	Fashion	1	36943.51	36943.51
+ORD100348	2025-07-16	CUST7654	Customer_172	42	Male	Delhi	Rice	Grocery	2	33566.2	67132.4
+ORD100349	2025-03-27	CUST9304	Customer_216	38	Female	Bengaluru	Shoes	Fashion	2	32332.27	64664.54
+ORD100350	2025-07-11	CUST9709	Customer_409		Male	Pune	Laptop	Electronics	8	47254.7	378037.6
+ORD100351	2025-03-26	CUST6828	Customer_222	50	Male	Bengaluru	Chair	Furniture	3	42538.14	127614.42
+ORD100352	2025-02-24	CUST1170	Customer_67	37	Male	Mumbai	Mobile	Electronics	4	25840.34	103361.36
+ORD100353	2025-02-13	CUST3075	Customer_249	55	Male	Bengaluru	Laptop	Electronics	1	8162.84	8162.84
+ORD100354	2025-11-08	CUST7104	Customer_498	34	Male	Mumbai	Chair	Furniture	5	49012.25	245061.25
+ORD100355	2025-10-20	CUST3265	Customer_256	29	Male	Gaya	Rice	Grocery	5	19538.67	97693.35
+ORD100356	2025-08-17	CUST4601	Customer_82	55	Female	Hyderabad	Book	Education	1	5053.68	5053.68
+ORD100357	2025-07-15	CUST5743	Customer_248	28	Male	Gaya	Laptop	Electronics	6	14400.18	86401.08
+ORD100358	2025-08-11	CUST8871	Customer_345	43	Female	Kolkata	Chair	Furniture	4	28464.26	113857.04
+ORD100359	2025-01-26	CUST3763	Customer_221	32	Female	Delhi	Shoes	Fashion	5	40682.5	203412.5
+ORD100050	2025-02-11	CUST6467	Customer_181	24	Female	Pune	Rice	Grocery	7	45480.39	318362.73
+ORD100361	2025-04-26	CUST7309	Customer_266	52	Female	Delhi	Book	Education	6	42742.96	256457.76
+ORD100362	2025-10-01	CUST3281	Customer_243	64	Female	Pune	Laptop	Electronics	10	19010.69	190106.9
+ORD100363	2025-04-30	CUST9724	Customer_220	35	Male	Pune	Laptop	Electronics	5	31244.32	156221.6
+ORD100364	2025-11-16	CUST5468	Customer_463	32	Male	Bengaluru	Laptop	Electronics	7	42733.08	299131.56
+ORD100365	2025-12-30	CUST7621	Customer_375	61	Female	Gaya	Shoes	Fashion	1	44751.42	44751.42
+ORD100366	2025-03-13	CUST9551	Customer_230	18	Male	Bengaluru	Mobile	Electronics	10	47493.59	474935.9
+ORD100367	2025-09-07	CUST3023	Customer_223	43	Female	Gaya	Shoes	Fashion	8	46122.45	368979.6
+ORD100368	2025-06-06	CUST5318	Customer_376	61	Male	Bengaluru	Shoes	Fashion	3	31028.12	93084.36
+ORD100369	2025-06-12	CUST9900	Customer_496	26	Male	Bengaluru	Shoes	Fashion	2	48986.48	97972.96
+ORD100370	2025-01-26	CUST6142	Customer_410	37	Male	Patna	Mobile	Electronics	10	12839.38	128393.8
+ORD100371	2025-09-25	CUST8318	Customer_189	29	Female	Kolkata	Mobile	Electronics	1	6050.27	6050.27
+ORD100372	2025-06-15	CUST9485	Customer_43	57	Male	Mumbai	Mobile	Electronics	2	42518.8	85037.6
+ORD100373	2025-06-04	CUST9022	Customer_131	49	Female	Mumbai	Rice	Grocery	4	22806.21	91224.84
+ORD100374	2025-01-18	CUST4041	Customer_433	32	Female	Bengaluru	Laptop	Electronics	4	39453.46	157813.84
+ORD100375	2025-05-06	CUST5835	Customer_362	20	Male		Laptop	Electronics	2	28311.58	56623.16
+ORD100376	2025-02-28	CUST9776	Customer_345	54	Female	Delhi	Rice	Grocery	3	11513.96	34541.88
+ORD100377	2025-10-25	CUST9292	Customer_89	33	Male	Bengaluru	Shoes	Fashion	8	16079.7	128637.6
+ORD100378	2025-09-29	CUST3607	Customer_266	64	Female	Patna	Book	Education	5	21152.92	105764.6
+ORD100379	2025-04-28	CUST1032	Customer_20	22	Female	Pune	Mobile	Electronics	7	20998.7	146990.9
+ORD100380	2025-04-04	CUST6531	Customer_218	57	Male	Kolkata	Rice	Grocery	6	13054.61	78327.66
+ORD100381	2025-06-07	CUST4482	Customer_139	53	Male	Pune	Mobile	Electronics	9	46780.58	421025.22
+ORD100382	2025-10-16	CUST4655	Customer_167	35	Male	Kolkata	Shoes	Fashion	7	34258.83	239811.81
+ORD100383	2025-08-25	CUST3365	Customer_80	23	Male	Delhi	Mobile	Electronics	7	17055.84	119390.88
+ORD100384	2025-10-15	CUST1481	Customer_40	40	Female	Patna	Chair	Furniture	10	7876.48	78764.8
+ORD100385	2025-11-24	CUST2242	Customer_331	53	Female	Delhi	Mobile	Electronics	10	34976.79	349767.9
+ORD100386	2025-06-30	CUST8164	Customer_156	34	Female	Delhi	Chair	Furniture	8	38672.34	309378.72
+ORD100387	2025-06-17	CUST9469	Customer_426	18	Female	Kolkata	Shoes	Fashion	1	48695.59	48695.59
+ORD100388	2025-10-04	CUST3129	Customer_138	39	Male	Hyderabad	Book	Education	9	41871.43	376842.87
+ORD100389	2025-08-30	CUST6180	Customer_73	64	Male	Patna	Mobile	Electronics	6	26179.81	157078.86
+ORD100390	2025-03-23	CUST2671	Customer_58	52	Male	Delhi	Shoes	Fashion	1	23398.57	23398.57
+ORD100391	2025-03-30	CUST6111	Customer_388	20	Male	Kolkata	Laptop	Electronics	5	24596.56	122982.8
+ORD100392	2025-08-11	CUST9927	Customer_357	37	Female	Bengaluru	Shoes	Fashion	1	35804.49	35804.49
+ORD100393	2025-09-09	CUST3393	Customer_175	24	Female	Hyderabad	Mobile	Electronics	3	36239.15	108717.45
+ORD100394	2025-11-22	CUST5569	Customer_188	27	Female	Pune	Shoes	Fashion	5	21143.07	105715.35
+ORD100395	2025-04-01	CUST5128	Customer_192	47	Male	Bengaluru	Rice	Grocery	8	30277.06	242216.48
+ORD100396	2025-10-26	CUST8053	Customer_159	53	Female	Mumbai	Laptop	Electronics	4	41264.56	165058.24
+ORD100397	2025-02-12	CUST3345	Customer_202	35	Female	Gaya	Book	Education	5	11761.9	58809.5
+ORD100398	2025-03-07	CUST6600	Customer_242	58	Female	Bengaluru	Mobile	Electronics	9	48807.37	439266.33
+ORD100399	2025-06-14	CUST5615	Customer_56	63	Female	Bengaluru	Rice	Grocery	4	1895.99	7583.96
+ORD100400	2025-04-20	CUST5102	Customer_416		Female	Hyderabad	Book	Education	3	26269.62	78808.86
+ORD100401	2025-01-13	CUST6037	Customer_121	28	Male	Patna	Mobile	Electronics	2	1793.29	3586.58
+ORD100402	2025-04-05	CUST2137	Customer_57	40	Female	Mumbai	Shoes	Fashion	5	18223.06	91115.3
+ORD100403	2025-02-22	CUST4625	Customer_296	25	Female	Gaya	Book	Education	7	43850.91	306956.37
+ORD100404	2025-01-10	CUST4414	Customer_194	53	Female	Delhi	Book	Education	1	15617.29	15617.29
+ORD100405	2025-04-05	CUST5778	Customer_346	37	Male	Patna	Shoes	Fashion	2	36062.36	72124.72
+ORD100406	2025-03-21	CUST1528	Customer_170	46	Male	Patna	Mobile	Electronics	2	24194.96	48389.92
+ORD100407	2025-06-29	CUST5430	Customer_333	48	Male	Mumbai	Shoes	Fashion	3	46253.94	138761.82
+ORD100408	2025-02-28	CUST8759	Customer_20	64	Female	Hyderabad	Chair	Furniture	1	22534.47	22534.47
+ORD100409	2025-01-23	CUST9421	Customer_355	64	Female	Bengaluru	Shoes	Fashion	5	23003.28	115016.4
+ORD100410	2025-07-07	CUST3440	Customer_28	32	Female	Pune	Laptop	Electronics	5	6619.66	33098.3
+ORD100411	2025-07-11	CUST6631	Customer_141	58	Male	Kolkata	Book	Education	4	7231.17	28924.68
+ORD100412	2025-12-16	CUST9089	Customer_177	24	Male	Patna	Book	Education	10	14441.39	144413.9
+ORD100413	2025-12-03	CUST4703	Customer_394	58	Male	Patna	Laptop	Electronics	4	39636.15	158544.6
+ORD100414	2025-07-18	CUST4598	Customer_96	33	Female	Patna	Shoes	Fashion	10	6633.6	66336
+ORD100415	2025-01-16	CUST3277	Customer_148	46	Female	Gaya	Mobile	Electronics	6	31722.52	190335.12
+ORD100416	2025-06-30	CUST5932	Customer_183	62	Female	Gaya	Rice	Grocery	3	24990.09	74970.27
+ORD100417	2025-03-25	CUST7628	Customer_120	56	Male	Bengaluru	Chair	Furniture	6	26716.59	160299.54
+ORD100418	2025-06-04	CUST9942	Customer_466	29	Female	Kolkata	Mobile	Electronics	8	28813.93	230511.44
+ORD100419	2025-08-21	CUST6436	Customer_288	52	Male	Bengaluru	Shoes	Fashion	2	2209.43	4418.86
+ORD100420	2025-05-12	CUST2231	Customer_38	51	Male	Delhi	Mobile	Electronics	2	572.39	1144.78
+ORD100421	2025-10-04	CUST2956	Customer_177	39	Male	Patna	Chair	Furniture	5	26522.29	132611.45
+ORD100422	2025-12-23	CUST1764	Customer_47	24	Male	Hyderabad	Laptop	Electronics	2	25875.53	51751.06
+ORD100423	2025-04-03	CUST9649	Customer_322	58	Male	Gaya	Mobile	Electronics	9	37176.15	334585.35
+ORD100424	2025-10-03	CUST6655	Customer_192	31	Female	Pune	Laptop	Electronics	10	315.67	3156.7
+ORD100425	2025-02-28	CUST4284	Customer_270	46	Male	Patna	Mobile	Electronics	1	30640.69	30640.69
+ORD100426	2025-06-21	CUST4269	Customer_268	65	Female	Gaya	Laptop	Electronics	8	23432.88	187463.04
+ORD100427	2025-05-31	CUST1253	Customer_334	32	Female	Gaya	Laptop	Electronics	3	29297.53	87892.59
+ORD100428	2025-02-14	CUST9754	Customer_304	19	Male	Delhi	Chair	Furniture	6	33928.27	203569.62
+ORD100429	2025-08-08	CUST2697	Customer_155	49	Male	Hyderabad	Book	Education	6	13857.45	83144.7
+ORD100430	2025-10-24	CUST9209	Customer_233	21	Female	Mumbai	Laptop	Electronics	9	29804.26	268238.34
+ORD100431	2025-07-21	CUST4215	Customer_103	28	Male	Delhi	Shoes	Fashion	9	12279.11	110511.99
+ORD100432	2025-02-04	CUST2935	Customer_26	28	Male	Delhi	Mobile	Electronics	6	5060.75	30364.5
+ORD100433	2025-05-11	CUST9381	Customer_352	45	Male	Kolkata	Laptop	Electronics	2	42427.93	84855.86
+ORD100434	2025-06-10	CUST4982	Customer_370	33	Male	Delhi	Mobile	Electronics	10	43997.22	439972.2
+ORD100435	2025-01-05	CUST4849	Customer_209	28	Male	Patna	Rice	Grocery	1	28812.06	28812.06
+ORD100436	2025-05-28	CUST3418	Customer_499	33	Female	Gaya	Mobile	Electronics	1	1229.02	1229.02
+ORD100437	2025-08-01	CUST3459	Customer_320	19	Male	Pune	Mobile	Electronics	3	29528.77	88586.31
+ORD100438	2025-11-29	CUST7937	Customer_158	43	Female	Mumbai	Chair	Furniture	9	24864.11	223776.99
+ORD100439	2025-12-13	CUST8269	Customer_104	34	Female	Bengaluru	Book	Education	8	11693.63	93549.04
+ORD100440	2025-05-26	CUST9209	Customer_173	49	Female	Gaya	Shoes	Fashion	2	5988.17	11976.34
+ORD100441	2025-01-22	CUST9619	Customer_491	30	Male	Pune	Mobile	Electronics	1	3839.04	3839.04
+ORD100442	2025-08-30	CUST6887	Customer_423	21	Male	Delhi	Chair	Furniture	5	3146.73	15733.65
+ORD100443	2025-07-24	CUST8515	Customer_445	22	Male	Mumbai	Chair	Furniture	7	33771.26	236398.82
+ORD100444	2025-10-01	CUST9942	Customer_227	47	Male	Delhi	Mobile	Electronics	3	28342.81	85028.43
+ORD100445	2025-06-16	CUST1256	Customer_279	34	Male	Kolkata	Mobile	Electronics	5	48457.94	242289.7
+ORD100446	2025-02-23	CUST1841	Customer_129	45	Male	Kolkata	Book	Education	2	41096.75	82193.5
+ORD100447	2025-02-28	CUST2777	Customer_417	49	Male	Gaya	Mobile	Electronics	9	19415.21	174736.89
+ORD100448	2025-02-08	CUST2031	Customer_309	45	Female	Gaya	Shoes	Fashion	4	8654.13	34616.52
+ORD100449	2025-02-02	CUST9219	Customer_132	30	Female	Gaya	Laptop	Electronics	5	26337.15	131685.75
+ORD100450	2025-02-13	CUST6714	Customer_31		Female		Book	Education	10	43946.96	439469.6
+ORD100451	2025-02-28	CUST3773	Customer_181	27	Male	Patna	Chair	Furniture	8	30576	244608
+ORD100452	2025-01-22	CUST5766	Customer_85	27	Male	Gaya	Shoes	Fashion	7	32289.77	226028.39
+ORD100453	2025-08-30	CUST1189	Customer_490	39	Female	Pune	Shoes	Fashion	2	18153.87	36307.74
+ORD100454	2025-09-15	CUST4756	Customer_104	57	Female	Delhi	Laptop	Electronics	1	5815.69	5815.69
+ORD100455	2025-08-10	CUST9125	Customer_19	21	Female	Mumbai	Chair	Furniture	1	47927.36	47927.36
+ORD100456	2025-04-16	CUST6806	Customer_316	46	Male	Pune	Laptop	Electronics	8	30816.21	246529.68
+ORD100457	2025-02-17	CUST9543	Customer_448	45	Female	Bengaluru	Chair	Furniture	2	45809.09	91618.18
+ORD100458	2025-03-20	CUST6136	Customer_328	22	Male	Hyderabad	Chair	Furniture	10	7127.33	71273.3
+ORD100459	2025-04-28	CUST9131	Customer_249	38	Female	Delhi	Book	Education	9	41434.83	372913.47
+ORD100460	2025-04-17	CUST4317	Customer_498	50	Female	Delhi	Book	Education	4	36242.41	144969.64
+ORD100461	2025-07-11	CUST5702	Customer_381	48	Female	Pune	Book	Education	10	13908.48	139084.8
+ORD100462	2025-03-22	CUST9379	Customer_263	38	Female	Kolkata	Laptop	Electronics	1	9009.36	9009.36
+ORD100463	2025-04-25	CUST7664	Customer_376	43	Female	Delhi	Shoes	Fashion	6	36021.08	216126.48
+ORD100464	2025-09-17	CUST1710	Customer_355	46	Female	Hyderabad	Book	Education	10	44045.66	440456.6
+ORD100465	2025-07-30	CUST2680	Customer_90	65	Female	Patna	Book	Education	3	41596.85	124790.55
+ORD100466	2025-08-25	CUST6783	Customer_7	30	Male	Kolkata	Book	Education	9	21020.37	189183.33
+ORD100467	2025-05-27	CUST8039	Customer_391	55	Female	Kolkata	Book	Education	6	28483.33	170899.98
+ORD100468	2025-12-23	CUST7564	Customer_478	20	Female	Patna	Book	Education	8	22060.38	176483.04
+ORD100469	2025-04-15	CUST8899	Customer_482	30	Male	Delhi	Mobile	Electronics	9	17074.46	153670.14
+ORD100470	2025-05-05	CUST1453	Customer_60	51	Male	Gaya	Shoes	Fashion	6	7136.1	42816.6
+ORD100471	2025-11-18	CUST5363	Customer_423	56	Male	Delhi	Rice	Grocery	4	33964.14	135856.56
+ORD100472	2025-03-19	CUST8325	Customer_16	62	Female	Bengaluru	Chair	Furniture	7	46331.16	324318.12
+ORD100473	2025-02-23	CUST7374	Customer_382	21	Male	Mumbai	Rice	Grocery	10	27530.02	275300.2
+ORD100474	2025-12-08	CUST3741	Customer_461	57	Female	Mumbai	Laptop	Electronics	2	24291.74	48583.48
+ORD100475	2025-07-24	CUST4758	Customer_372	63	Male	Pune	Laptop	Electronics	5	13257.79	66288.95
+ORD100476	2025-08-22	CUST1940	Customer_40	48	Male	Gaya	Shoes	Fashion	10	16360.67	163606.7
+ORD100477	2025-05-27	CUST3024	Customer_332	22	Female	Patna	Laptop	Electronics	6	40480.73	242884.38
+ORD100478	2025-10-09	CUST7981	Customer_196	46	Male	Mumbai	Chair	Furniture	2	747.57	1495.14
+ORD100479	2025-08-22	CUST9259	Customer_276	30	Male	Hyderabad	Laptop	Electronics	2	35420.46	70840.92
+ORD100050	2025-11-22	CUST8225	Customer_468	64	Male	Bengaluru	Rice	Grocery	8	38957.59	311660.72
+ORD100481	2025-08-26	CUST4966	Customer_367	47	Female	Bengaluru	Chair	Furniture	3	2762.18	8286.54
+ORD100482	2025-01-07	CUST2632	Customer_321	56	Male	Kolkata	Laptop	Electronics	2	33800.83	67601.66
+ORD100483	2025-02-16	CUST3723	Customer_208	52	Male	Kolkata	Laptop	Electronics	4	4113.4	16453.6
+ORD100484	2025-06-24	CUST8322	Customer_429	28	Male	Hyderabad	Chair	Furniture	10	24297.48	242974.8
+ORD100485	2025-12-25	CUST9464	Customer_357	39	Male	Gaya	Book	Education	9	5037.6	45338.4
+ORD100486	2025-11-15	CUST4264	Customer_304	26	Female	Patna	Mobile	Electronics	8	34803.41	278427.28
+ORD100487	2025-08-24	CUST8691	Customer_252	27	Male	Patna	Shoes	Fashion	9	9123.43	82110.87
+ORD100488	2025-02-22	CUST7117	Customer_6	53	Female	Gaya	Chair	Furniture	6	6567.81	39406.86
+ORD100489	2025-08-24	CUST4167	Customer_113	41	Female	Kolkata	Mobile	Electronics	9	27766.56	249899.04
+ORD100490	2025-04-16	CUST6969	Customer_83	41	Female	Hyderabad	Rice	Grocery	5	33535.53	167677.65
+ORD100491	2025-04-18	CUST9486	Customer_19	29	Male	Hyderabad	Shoes	Fashion	9	48011.48	432103.32
+ORD100492	2025-03-21	CUST2708	Customer_57	52	Male	Delhi	Book	Education	9	21084.4	189759.6
+ORD100493	2025-12-28	CUST1833	Customer_357	63	Male	Gaya	Book	Education	3	37002.06	111006.18
+ORD100494	2025-05-29	CUST8425	Customer_254	47	Male	Delhi	Laptop	Electronics	3	33382.46	100147.38
+ORD100495	2025-07-28	CUST3911	Customer_304	26	Female	Gaya	Shoes	Fashion	5	16321.45	81607.25
+ORD100496	2025-05-29	CUST2812	Customer_249	55	Male	Gaya	Chair	Furniture	1	767.61	767.61
+ORD100497	2025-04-07	CUST8000	Customer_275	51	Male	Kolkata	Rice	Grocery	8	18862.36	150898.88
+ORD100498	2025-12-31	CUST6862	Customer_257	45	Female	Patna	Chair	Furniture	2	47693.33	95386.66
+ORD100499	2025-08-24	CUST1616	Customer_288	44	Female	Delhi	Mobile	Electronics	3	33234.99	99704.97
+ORD100500	2025-06-26	CUST2835	Customer_468		Male	Kolkata	Chair	Furniture	9	7268.14	65413.26
+ORD100501	2025-06-18	CUST7494	Customer_188	30	Female	Mumbai	Mobile	Electronics	10	10702.89	107028.9
+ORD100502	2025-12-07	CUST8789	Customer_4	52	Female	Delhi	Book	Education	2	13323.8	26647.6
+ORD100503	2025-04-30	CUST4457	Customer_212	31	Female	Hyderabad	Laptop	Electronics	4	27565.01	110260.04
+ORD100504	2025-07-15	CUST6258	Customer_229	52	Male	Pune	Mobile	Electronics	1	40225.63	40225.63
+ORD100505	2025-09-06	CUST9324	Customer_58	61	Female	Hyderabad	Chair	Furniture	1	12494.97	12494.97
+ORD100506	2025-06-02	CUST2027	Customer_458	32	Male	Gaya	Rice	Grocery	3	40440.72	121322.16
+ORD100507	2025-11-06	CUST9966	Customer_199	44	Male	Kolkata	Laptop	Electronics	10	25386.4	253864
+ORD100508	2025-03-08	CUST3747	Customer_322	47	Female	Mumbai	Laptop	Electronics	3	7991.06	23973.18
+ORD100509	2025-08-25	CUST9303	Customer_321	44	Female	Kolkata	Mobile	Electronics	9	41886.87	376981.83
+ORD100510	2025-04-21	CUST9282	Customer_322	58	Female	Mumbai	Laptop	Electronics	10	7062.57	70625.7
+ORD100511	2025-10-22	CUST1565	Customer_353	27	Female	Delhi	Book	Education	10	8028.98	80289.8
+ORD100512	2025-10-29	CUST6704	Customer_335	24	Female	Mumbai	Chair	Furniture	7	49735.32	348147.24
+ORD100513	2025-10-24	CUST8023	Customer_118	50	Female	Mumbai	Shoes	Fashion	4	25461.32	101845.28
+ORD100514	2025-08-09	CUST6860	Customer_168	30	Male	Bengaluru	Laptop	Electronics	1	30210.72	30210.72
+ORD100515	2025-02-12	CUST2661	Customer_370	41	Male	Delhi	Mobile	Electronics	6	42150.74	252904.44
+ORD100516	2025-05-12	CUST1316	Customer_3	37	Female	Delhi	Mobile	Electronics	1	16249.69	16249.69
+ORD100517	2025-05-09	CUST7283	Customer_262	34	Male	Mumbai	Shoes	Fashion	6	16403.01	98418.06
+ORD100518	2025-12-16	CUST3089	Customer_339	35	Female	Kolkata	Laptop	Electronics	7	19933.44	139534.08
+ORD100519	2025-12-19	CUST8947	Customer_375	65	Female	Patna	Rice	Grocery	3	48879.87	146639.61
+ORD100520	2025-11-09	CUST9042	Customer_354	31	Female	Hyderabad	Chair	Furniture	2	32458.06	64916.12
+ORD100521	2025-10-23	CUST8907	Customer_51	47	Male	Hyderabad	Rice	Grocery	9	32104.55	288940.95
+ORD100522	2025-04-24	CUST6260	Customer_455	37	Male	Gaya	Laptop	Electronics	3	35318.2	105954.6
+ORD100523	2025-07-05	CUST9055	Customer_359	62	Male	Gaya	Mobile	Electronics	1	47870.04	47870.04
+ORD100524	2025-02-10	CUST3778	Customer_96	39	Female	Bengaluru	Shoes	Fashion	1	47848	47848
+ORD100525	2025-12-31	CUST1090	Customer_316	45	Female		Shoes	Fashion	7	751.97	5263.79
+ORD100526	2025-02-14	CUST6706	Customer_215	54	Male	Mumbai	Mobile	Electronics	2	22666.98	45333.96
+ORD100527	2025-03-27	CUST8200	Customer_147	22	Female	Patna	Mobile	Electronics	8	12225.23	97801.84
+ORD100528	2025-07-29	CUST5010	Customer_46	41	Female	Pune	Rice	Grocery	7	17760.62	124324.34
+ORD100529	2025-09-08	CUST5233	Customer_108	26	Male	Mumbai	Book	Education	6	8151.02	48906.12
+ORD100530	2025-12-18	CUST4089	Customer_79	42	Male	Gaya	Shoes	Fashion	9	12514.53	112630.77
+ORD100531	2025-05-15	CUST7568	Customer_12	65	Male	Gaya	Rice	Grocery	1	40250.63	40250.63
+ORD100532	2025-09-20	CUST3835	Customer_256	45	Male	Delhi	Book	Education	3	48031.9	144095.7
+ORD100533	2025-06-08	CUST1124	Customer_360	18	Female	Patna	Rice	Grocery	8	45296.32	362370.56
+ORD100534	2025-07-16	CUST8700	Customer_233	35	Female	Mumbai	Mobile	Electronics	5	25036.53	125182.65
+ORD100535	2025-04-05	CUST2742	Customer_216	22	Female	Delhi	Rice	Grocery	5	21466.01	107330.05
+ORD100536	2025-12-14	CUST6394	Customer_338	57	Female	Bengaluru	Rice	Grocery	2	28506.81	57013.62
+ORD100537	2025-01-30	CUST9469	Customer_154	37	Female	Mumbai	Chair	Furniture	6	30698.79	184192.74
+ORD100538	2025-08-09	CUST5133	Customer_86	56	Female	Pune	Laptop	Electronics	6	3230.47	19382.82
+ORD100539	2025-10-17	CUST5535	Customer_146	28	Male	Gaya	Rice	Grocery	6	13606.65	81639.9
+ORD100540	2025-06-12	CUST1419	Customer_226	28	Male	Mumbai	Rice	Grocery	6	9146.39	54878.34
+ORD100541	2025-11-17	CUST3972	Customer_336	20	Male	Gaya	Rice	Grocery	9	26764.87	240883.83
+ORD100542	2025-09-16	CUST2515	Customer_74	26	Female	Patna	Shoes	Fashion	7	6887.98	48215.86
+ORD100543	2025-06-30	CUST2394	Customer_293	27	Male	Patna	Rice	Grocery	6	49889.13	299334.78
+ORD100544	2025-11-21	CUST7033	Customer_359	33	Male	Gaya	Laptop	Electronics	4	39050.88	156203.52
+ORD100545	2025-02-19	CUST7824	Customer_21	20	Male	Pune	Rice	Grocery	1	14634.25	14634.25
+ORD100546	2025-02-24	CUST2039	Customer_32	31	Male	Mumbai	Mobile	Electronics	7	33006.89	231048.23
+ORD100547	2025-12-25	CUST4569	Customer_238	38	Male	Patna	Laptop	Electronics	9	46663.92	419975.28
+ORD100548	2025-12-10	CUST7568	Customer_212	37	Female	Pune	Shoes	Fashion	9	3626.27	32636.43
+ORD100549	2025-05-31	CUST1780	Customer_250	64	Male	Hyderabad	Book	Education	8	13184.14	105473.12
+ORD100550	2025-03-27	CUST5244	Customer_44		Male	Pune	Rice	Grocery	5	41509.54	207547.7
+ORD100551	2025-09-26	CUST7188	Customer_180	37	Male	Bengaluru	Laptop	Electronics	2	27044.74	54089.48
+ORD100552	2025-06-08	CUST7042	Customer_137	60	Male	Kolkata	Book	Education	2	35113.98	70227.96
+ORD100553	2025-12-25	CUST4646	Customer_365	36	Female	Bengaluru	Rice	Grocery	5	38032.02	190160.1
+ORD100554	2025-07-03	CUST3623	Customer_1	35	Male	Mumbai	Mobile	Electronics	9	37614.58	338531.22
+ORD100555	2025-01-28	CUST1399	Customer_431	60	Male	Gaya	Book	Education	4	18505.56	74022.24
+ORD100556	2025-12-09	CUST2515	Customer_219	21	Male	Hyderabad	Mobile	Electronics	6	21017.46	126104.76
+ORD100557	2025-03-05	CUST7285	Customer_493	18	Female	Hyderabad	Book	Education	8	1204.93	9639.44
+ORD100558	2025-10-02	CUST1401	Customer_151	35	Male	Delhi	Rice	Grocery	7	36390.58	254734.06
+ORD100559	2025-05-09	CUST9458	Customer_25	22	Male	Delhi	Mobile	Electronics	2	17302.3	34604.6
+ORD100560	2025-10-22	CUST9612	Customer_463	21	Male	Kolkata	Mobile	Electronics	10	6613.42	66134.2
+ORD100561	2025-01-11	CUST2520	Customer_93	34	Female	Kolkata	Mobile	Electronics	5	28280.37	141401.85
+ORD100562	2025-09-07	CUST3001	Customer_327	56	Female	Delhi	Book	Education	1	6150.86	6150.86
+ORD100563	2025-12-29	CUST7491	Customer_139	46	Female	Bengaluru	Rice	Grocery	4	26924.41	107697.64
+ORD100564	2025-03-16	CUST3473	Customer_20	56	Male	Hyderabad	Book	Education	3	6301.32	18903.96
+ORD100565	2025-10-12	CUST6748	Customer_2	40	Female	Patna	Book	Education	10	39690.68	396906.8
+ORD100566	2025-10-23	CUST4722	Customer_390	63	Male	Bengaluru	Chair	Furniture	6	36327.94	217967.64
+ORD100567	2025-01-20	CUST5431	Customer_396	60	Female	Mumbai	Mobile	Electronics	10	21547.89	215478.9
+ORD100568	2025-04-13	CUST3316	Customer_458	41	Female	Patna	Book	Education	8	32749.76	261998.08
+ORD100569	2025-03-17	CUST9510	Customer_345	21	Female	Kolkata	Chair	Furniture	10	43251.3	432513
+ORD100570	2025-03-08	CUST9273	Customer_162	32	Female	Hyderabad	Chair	Furniture	3	47748.45	143245.35
+ORD100571	2025-12-22	CUST5206	Customer_327	52	Female	Patna	Book	Education	4	16276.94	65107.76
+ORD100572	2025-05-10	CUST3820	Customer_312	48	Female	Delhi	Rice	Grocery	9	11122.7	100104.3
+ORD100573	2025-01-09	CUST5791	Customer_113	62	Male	Patna	Shoes	Fashion	2	39005.27	78010.54
+ORD100574	2026-01-01	CUST2343	Customer_39	28	Male	Patna	Mobile	Electronics	6	16346.82	98080.92
+ORD100575	2025-09-20	CUST6654	Customer_66	38	Female	Pune	Mobile	Electronics	4	3859.9	15439.6
+ORD100576	2025-05-16	CUST8820	Customer_339	39	Female	Kolkata	Laptop	Electronics	6	49058.94	294353.64
+ORD100577	2025-06-18	CUST9181	Customer_122	24	Female	Patna	Mobile	Electronics	7	413.2	2892.4
+ORD100578	2025-03-09	CUST8098	Customer_337	26	Female	Patna	Shoes	Fashion	5	21555.12	107775.6
+ORD100579	2025-04-19	CUST6006	Customer_344	38	Male	Delhi	Chair	Furniture	5	37214.58	186072.9
+ORD100580	2025-06-20	CUST1094	Customer_91	31	Female	Patna	Mobile	Electronics	10	21194.59	211945.9
+ORD100581	2025-07-07	CUST1468	Customer_266	49	Female	Kolkata	Shoes	Fashion	8	44971.9	359775.2
+ORD100582	2025-12-29	CUST6704	Customer_141	39	Male	Pune	Shoes	Fashion	4	26046.5	104186
+ORD100583	2025-03-07	CUST1936	Customer_15	59	Male	Delhi	Mobile	Electronics	3	43567.37	130702.11
+ORD100584	2025-09-24	CUST8399	Customer_160	40	Male	Mumbai	Book	Education	5	19565.23	97826.15
+ORD100585	2025-02-08	CUST8075	Customer_401	62	Female	Patna	Shoes	Fashion	5	7642.55	38212.75
+ORD100586	2025-01-13	CUST8826	Customer_206	20	Female	Gaya	Mobile	Electronics	7	22060	154420
+ORD100587	2025-09-04	CUST9700	Customer_441	25	Female	Kolkata	Laptop	Electronics	2	20074.3	40148.6
+ORD100588	2025-03-20	CUST8600	Customer_53	42	Male	Hyderabad	Book	Education	2	5442.06	10884.12
+ORD100589	2025-12-17	CUST8513	Customer_125	49	Female	Pune	Mobile	Electronics	6	38159.29	228955.74
+ORD100590	2025-12-19	CUST8595	Customer_63	44	Female	Mumbai	Laptop	Electronics	1	18229	18229
+ORD100591	2025-06-27	CUST9489	Customer_385	61	Male	Delhi	Book	Education	2	14656.73	29313.46
+ORD100592	2025-08-08	CUST7226	Customer_421	51	Male	Mumbai	Mobile	Electronics	3	1286.36	3859.08
+ORD100593	2025-01-01	CUST1840	Customer_90	43	Female	Kolkata	Laptop	Electronics	2	11893.8	23787.6
+ORD100594	2025-08-06	CUST9449	Customer_178	49	Female	Mumbai	Shoes	Fashion	2	11967.47	23934.94
+ORD100595	2025-04-17	CUST3537	Customer_377	24	Female	Pune	Chair	Furniture	4	35411.73	141646.92
+ORD100596	2025-10-12	CUST4041	Customer_394	30	Female	Delhi	Rice	Grocery	1	15515.24	15515.24
+ORD100597	2025-05-06	CUST4417	Customer_234	52	Male	Mumbai	Mobile	Electronics	9	697.87	6280.83
+ORD100598	2025-08-04	CUST4099	Customer_377	55	Female	Delhi	Shoes	Fashion	10	20857.23	208572.3
+ORD100599	2025-03-28	CUST3107	Customer_99	21	Female	Kolkata	Mobile	Electronics	8	3595.82	28766.56
+ORD100050	2025-02-21	CUST8859	Customer_53		Male		Laptop	Electronics	7	20144.84	141013.88
+ORD100601	2025-04-02	CUST9111	Customer_235	61	Female	Kolkata	Shoes	Fashion	5	30620.75	153103.75
+ORD100602	2025-09-05	CUST8813	Customer_83	54	Male	Bengaluru	Laptop	Electronics	9	38955.26	350597.34
+ORD100603	2025-08-04	CUST7221	Customer_478	39	Male	Gaya	Laptop	Electronics	2	7534.68	15069.36
+ORD100604	2025-07-28	CUST5899	Customer_500	31	Female	Gaya	Laptop	Electronics	4	5789.5	23158
+ORD100605	2025-07-27	CUST4483	Customer_109	63	Female	Patna	Book	Education	8	46278.59	370228.72
+ORD100606	2025-02-20	CUST4438	Customer_133	56	Female	Kolkata	Chair	Furniture	2	14770.13	29540.26
+ORD100607	2025-10-21	CUST9123	Customer_395	27	Female	Mumbai	Rice	Grocery	6	45095.75	270574.5
+ORD100608	2025-07-22	CUST2364	Customer_290	34	Female	Hyderabad	Rice	Grocery	8	10393.69	83149.52
+ORD100609	2025-02-20	CUST6314	Customer_66	19	Female	Gaya	Rice	Grocery	4	38952.78	155811.12
+ORD100610	2025-11-23	CUST8128	Customer_101	48	Male	Kolkata	Laptop	Electronics	5	3414.17	17070.85
+ORD100611	2025-12-21	CUST8583	Customer_290	37	Female	Delhi	Laptop	Electronics	7	5129.02	35903.14
+ORD100612	2025-04-09	CUST4488	Customer_414	39	Female	Kolkata	Mobile	Electronics	3	15846.45	47539.35
+ORD100613	2025-06-01	CUST5178	Customer_170	23	Male	Mumbai	Book	Education	4	27448.01	109792.04
+ORD100614	2025-05-06	CUST9217	Customer_448	39	Female	Delhi	Book	Education	4	5518.35	22073.4
+ORD100615	2025-03-26	CUST4150	Customer_415	31	Female	Delhi	Book	Education	9	39988.02	359892.18
+ORD100616	2025-12-10	CUST3751	Customer_270	36	Male	Bengaluru	Shoes	Fashion	3	23079.96	69239.88
+ORD100617	2025-06-04	CUST1991	Customer_359	41	Female	Kolkata	Book	Education	9	14044.67	126402.03
+ORD100618	2025-07-14	CUST8124	Customer_344	33	Female	Pune	Shoes	Fashion	2	43693.36	87386.72
+ORD100619	2025-12-17	CUST6678	Customer_241	41	Male	Kolkata	Rice	Grocery	2	14181.47	28362.94
+ORD100620	2025-10-11	CUST8268	Customer_18	47	Female	Kolkata	Shoes	Fashion	4	28783.13	115132.52
+ORD100621	2025-12-25	CUST1835	Customer_81	61	Female	Gaya	Chair	Furniture	2	32432.65	64865.3
+ORD100622	2025-05-11	CUST3497	Customer_408	57	Male	Patna	Laptop	Electronics	4	29976.58	119906.32
+ORD100623	2025-02-13	CUST1452	Customer_68	62	Female	Hyderabad	Shoes	Fashion	7	38029.64	266207.48
+ORD100624	2025-06-21	CUST7416	Customer_191	54	Female	Hyderabad	Rice	Grocery	10	48255.19	482551.9
+ORD100625	2025-06-19	CUST4137	Customer_51	46	Male	Mumbai	Laptop	Electronics	9	27971.17	251740.53
+ORD100626	2025-11-26	CUST8649	Customer_160	30	Male	Gaya	Rice	Grocery	9	46756.46	420808.14
+ORD100627	2025-02-02	CUST7361	Customer_159	20	Male	Hyderabad	Laptop	Electronics	3	47466.18	142398.54
+ORD100628	2025-06-13	CUST9567	Customer_218	38	Male	Delhi	Shoes	Fashion	1	33193.9	33193.9
+ORD100629	2025-05-16	CUST6432	Customer_194	62	Male	Mumbai	Book	Education	1	46021.88	46021.88
+ORD100630	2025-03-12	CUST4934	Customer_25	41	Male	Bengaluru	Rice	Grocery	7	45512.65	318588.55
+ORD100631	2025-09-04	CUST6845	Customer_337	34	Male	Hyderabad	Chair	Furniture	9	46924.58	422321.22
+ORD100632	2025-03-02	CUST1252	Customer_81	24	Male	Pune	Shoes	Fashion	3	37343.19	112029.57
+ORD100633	2025-07-20	CUST1994	Customer_408	27	Female	Patna	Chair	Furniture	10	14175.96	141759.6
+ORD100634	2025-03-13	CUST9488	Customer_147	37	Male	Pune	Shoes	Fashion	8	7259.89	58079.12
+ORD100635	2025-11-20	CUST9421	Customer_213	58	Male	Patna	Chair	Furniture	3	257.28	771.84
+ORD100636	2025-05-10	CUST4810	Customer_416	18	Male	Kolkata	Shoes	Fashion	4	24291.82	97167.28
+ORD100637	2025-03-10	CUST1106	Customer_135	31	Male	Patna	Rice	Grocery	2	25919.18	51838.36
+ORD100638	2025-03-27	CUST9693	Customer_267	19	Male	Bengaluru	Rice	Grocery	4	24382.42	97529.68
+ORD100639	2025-05-08	CUST3004	Customer_162	46	Female	Pune	Shoes	Fashion	1	3971.35	3971.35
+ORD100640	2025-10-13	CUST6421	Customer_218	22	Male	Gaya	Laptop	Electronics	5	7739.33	38696.65
+ORD100641	2025-06-14	CUST6345	Customer_214	32	Female	Delhi	Book	Education	1	34302.92	34302.92
+ORD100642	2025-10-19	CUST9384	Customer_230	28	Female	Mumbai	Rice	Grocery	1	20626.25	20626.25
+ORD100643	2025-05-12	CUST9081	Customer_244	63	Female	Mumbai	Laptop	Electronics	9	39545.61	355910.49
+ORD100644	2025-09-18	CUST6589	Customer_367	30	Male	Kolkata	Chair	Furniture	3	23490.33	70470.99
+ORD100645	2025-05-04	CUST7844	Customer_469	53	Male	Patna	Chair	Furniture	6	22343.44	134060.64
+ORD100646	2025-08-29	CUST4673	Customer_386	42	Female	Delhi	Shoes	Fashion	5	16279.37	81396.85
+ORD100647	2025-12-14	CUST7504	Customer_183	52	Male	Pune	Laptop	Electronics	4	26566.32	106265.28
+ORD100648	2025-09-09	CUST6921	Customer_68	62	Female	Patna	Mobile	Electronics	6	1867.81	11206.86
+ORD100649	2025-01-06	CUST4109	Customer_31	53	Female	Delhi	Rice	Grocery	10	22106.78	221067.8
+ORD100650	2025-09-22	CUST2181	Customer_125		Female	Bengaluru	Rice	Grocery	3	7467.04	22401.12
+ORD100651	2025-01-31	CUST8708	Customer_293	59	Male	Kolkata	Laptop	Electronics	7	27547.81	192834.67
+ORD100652	2025-02-03	CUST7219	Customer_391	30	Male	Pune	Book	Education	10	22952.77	229527.7
+ORD100653	2025-04-21	CUST5516	Customer_343	21	Male	Kolkata	Rice	Grocery	6	35222.23	211333.38
+ORD100654	2025-02-23	CUST9562	Customer_162	39	Male	Mumbai	Chair	Furniture	8	16240.66	129925.28
+ORD100655	2025-08-01	CUST8347	Customer_236	55	Male	Hyderabad	Book	Education	1	12255.87	12255.87
+ORD100656	2025-07-09	CUST3567	Customer_407	21	Male	Bengaluru	Chair	Furniture	7	42941.88	300593.16
+ORD100657	2025-12-01	CUST8110	Customer_268	54	Male	Delhi	Laptop	Electronics	10	10307.48	103074.8
+ORD100658	2025-10-14	CUST4584	Customer_138	18	Female	Pune	Shoes	Fashion	10	46270.13	462701.3
+ORD100659	2025-09-02	CUST4537	Customer_9	63	Male	Gaya	Book	Education	5	33524.03	167620.15
+ORD100660	2025-01-13	CUST5154	Customer_453	20	Male	Mumbai	Book	Education	2	38065.84	76131.68
+ORD100661	2025-09-13	CUST9614	Customer_235	23	Male	Bengaluru	Shoes	Fashion	10	8465.62	84656.2
+ORD100662	2025-09-17	CUST8300	Customer_242	44	Female	Hyderabad	Rice	Grocery	9	1610.18	14491.62
+ORD100663	2025-07-20	CUST1673	Customer_103	18	Male	Gaya	Rice	Grocery	5	35120.83	175604.15
+ORD100664	2025-07-07	CUST7016	Customer_88	33	Female	Pune	Chair	Furniture	6	30775.74	184654.44
+ORD100665	2025-07-04	CUST2672	Customer_324	27	Female	Pune	Laptop	Electronics	4	47796.53	191186.12
+ORD100666	2025-12-15	CUST3237	Customer_341	48	Female	Kolkata	Rice	Grocery	7	38583.88	270087.16
+ORD100667	2025-03-02	CUST2794	Customer_219	39	Male	Mumbai	Laptop	Electronics	6	38368.41	230210.46
+ORD100668	2025-03-22	CUST6684	Customer_426	59	Male	Bengaluru	Chair	Furniture	4	48299.85	193199.4
+ORD100669	2025-07-12	CUST3321	Customer_151	20	Female	Bengaluru	Laptop	Electronics	9	6889.29	62003.61
+ORD100670	2025-08-13	CUST2904	Customer_269	60	Female	Bengaluru	Shoes	Fashion	10	41268.06	412680.6
+ORD100671	2025-07-16	CUST1681	Customer_160	60	Male	Delhi	Shoes	Fashion	5	28065.77	140328.85
+ORD100672	2025-12-22	CUST7863	Customer_316	37	Female	Gaya	Chair	Furniture	8	25269.25	202154
+ORD100673	2025-05-26	CUST2218	Customer_392	57	Male	Delhi	Chair	Furniture	2	31615.64	63231.28
+ORD100674	2025-01-16	CUST6288	Customer_407	55	Male	Kolkata	Mobile	Electronics	1	17212.99	17212.99
+ORD100675	2025-11-20	CUST8502	Customer_220	47	Male		Laptop	Electronics	1	14756.18	14756.18
+ORD100676	2025-12-04	CUST1433	Customer_391	47	Female	Mumbai	Shoes	Fashion	5	21694.12	108470.6
+ORD100677	2025-07-21	CUST4997	Customer_371	31	Male	Hyderabad	Book	Education	8	5632.88	45063.04
+ORD100678	2025-08-01	CUST2827	Customer_287	35	Male	Hyderabad	Book	Education	5	16961.15	84805.75
+ORD100679	2025-05-30	CUST4559	Customer_466	57	Female	Bengaluru	Mobile	Electronics	3	17500.41	52501.23
+ORD100680	2025-07-04	CUST7093	Customer_174	23	Male	Mumbai	Chair	Furniture	5	47401.02	237005.1
+ORD100681	2025-07-07	CUST8364	Customer_325	21	Male	Hyderabad	Mobile	Electronics	7	12194.92	85364.44
+ORD100682	2025-06-03	CUST3285	Customer_232	30	Female	Mumbai	Mobile	Electronics	8	49052.97	392423.76
+ORD100683	2025-04-02	CUST1104	Customer_328	64	Female	Hyderabad	Book	Education	4	22686.59	90746.36
+ORD100684	2025-02-08	CUST5155	Customer_165	57	Male	Bengaluru	Laptop	Electronics	5	34508.6	172543
+ORD100685	2025-10-24	CUST6082	Customer_105	53	Female	Mumbai	Laptop	Electronics	7	21599.35	151195.45
+ORD100686	2025-12-06	CUST3966	Customer_338	47	Female	Hyderabad	Chair	Furniture	4	30019.56	120078.24
+ORD100687	2025-04-29	CUST2093	Customer_428	38	Female	Mumbai	Laptop	Electronics	5	24358.21	121791.05
+ORD100688	2025-12-31	CUST9957	Customer_116	29	Female	Pune	Chair	Furniture	6	16639.76	99838.56
+ORD100689	2025-11-13	CUST3682	Customer_132	56	Female	Kolkata	Book	Education	3	48276.39	144829.17
+ORD100690	2025-02-07	CUST4110	Customer_73	59	Female	Kolkata	Rice	Grocery	9	40069.01	360621.09
+ORD100691	2025-08-03	CUST2597	Customer_354	22	Male	Kolkata	Mobile	Electronics	9	31937.15	287434.35
+ORD100692	2025-02-22	CUST8390	Customer_297	47	Female	Mumbai	Laptop	Electronics	7	40754.69	285282.83
+ORD100693	2025-12-09	CUST4270	Customer_266	30	Male	Kolkata	Book	Education	10	45877.49	458774.9
+ORD100694	2025-06-22	CUST3138	Customer_440	30	Female	Mumbai	Rice	Grocery	5	20994.21	104971.05
+ORD100695	2025-11-30	CUST4602	Customer_150	26	Female	Pune	Chair	Furniture	2	3215.11	6430.22
+ORD100696	2025-11-11	CUST7631	Customer_115	62	Female	Gaya	Shoes	Fashion	4	26936.34	107745.36
+ORD100697	2025-04-18	CUST8708	Customer_462	51	Female	Pune	Laptop	Electronics	9	29470.1	265230.9
+ORD100698	2025-03-04	CUST7317	Customer_70	54	Female	Delhi	Book	Education	4	31076.31	124305.24
+ORD100699	2025-07-06	CUST2644	Customer_222	24	Male	Pune	Chair	Furniture	4	43864.35	175457.4
+ORD100700	2025-05-20	CUST9674	Customer_232		Female	Mumbai	Mobile	Electronics	9	11808.33	106274.97
+ORD100701	2025-09-01	CUST3078	Customer_230	22	Male	Gaya	Rice	Grocery	2	38128.32	76256.64
+ORD100702	2025-07-31	CUST8962	Customer_440	30	Female	Kolkata	Book	Education	9	28222.97	254006.73
+ORD100703	2025-01-18	CUST7236	Customer_366	38	Male	Gaya	Book	Education	6	21720.56	130323.36
+ORD100704	2025-08-18	CUST4420	Customer_268	38	Male	Gaya	Chair	Furniture	3	4568.61	13705.83
+ORD100705	2025-05-14	CUST6621	Customer_104	19	Female	Mumbai	Book	Education	3	11492.49	34477.47
+ORD100706	2025-05-05	CUST8532	Customer_323	43	Female	Delhi	Chair	Furniture	3	23252.08	69756.24
+ORD100707	2025-11-19	CUST6658	Customer_274	60	Male	Patna	Book	Education	9	31686.77	285180.93
+ORD100708	2025-10-06	CUST4742	Customer_177	21	Male	Kolkata	Laptop	Electronics	2	37278.21	74556.42
+ORD100709	2025-04-23	CUST2744	Customer_300	28	Male	Bengaluru	Laptop	Electronics	6	12680.8	76084.8
+ORD100710	2025-05-24	CUST6870	Customer_53	51	Female	Hyderabad	Rice	Grocery	4	17704.67	70818.68
+ORD100711	2025-01-07	CUST1175	Customer_472	20	Female	Gaya	Shoes	Fashion	5	22734.66	113673.3
+ORD100712	2025-09-04	CUST3745	Customer_138	55	Female	Hyderabad	Laptop	Electronics	6	36277.76	217666.56
+ORD100713	2025-12-14	CUST6638	Customer_350	45	Male	Bengaluru	Shoes	Fashion	6	27885.58	167313.48
+ORD100714	2025-05-05	CUST4037	Customer_205	30	Male	Kolkata	Mobile	Electronics	10	47079.86	470798.6
+ORD100715	2025-01-06	CUST8877	Customer_105	23	Female	Kolkata	Book	Education	2	30201.81	60403.62
+ORD100716	2025-02-08	CUST6096	Customer_53	51	Female	Patna	Shoes	Fashion	6	32890.28	197341.68
+ORD100717	2025-02-24	CUST7371	Customer_463	38	Female	Bengaluru	Mobile	Electronics	1	39342.98	39342.98
+ORD100718	2025-02-27	CUST4532	Customer_68	52	Male	Pune	Shoes	Fashion	5	42114.22	210571.1
+ORD100719	2025-09-13	CUST6697	Customer_137	26	Male	Pune	Chair	Furniture	5	15011.99	75059.95
+ORD100050	2025-11-06	CUST7824	Customer_190	31	Female	Mumbai	Rice	Grocery	4	42642.59	170570.36
+ORD100721	2025-09-14	CUST7615	Customer_277	37	Male	Patna	Rice	Grocery	6	27168.79	163012.74
+ORD100722	2025-08-13	CUST8431	Customer_90	28	Male	Delhi	Rice	Grocery	7	31567.62	220973.34
+ORD100723	2025-11-28	CUST8657	Customer_495	58	Female	Delhi	Laptop	Electronics	10	44401.64	444016.4
+ORD100724	2025-01-28	CUST6762	Customer_235	47	Male	Delhi	Rice	Grocery	2	5467.01	10934.02
+ORD100725	2025-10-10	CUST5477	Customer_249	37	Female	Kolkata	Laptop	Electronics	7	40635.52	284448.64
+ORD100726	2025-07-06	CUST8338	Customer_90	38	Male	Pune	Shoes	Fashion	7	26916.23	188413.61
+ORD100727	2025-09-29	CUST3850	Customer_163	27	Female	Kolkata	Chair	Furniture	5	24409.5	122047.5
+ORD100728	2025-10-11	CUST8017	Customer_371	37	Male	Patna	Chair	Furniture	10	19600.31	196003.1
+ORD100729	2025-07-30	CUST5295	Customer_223	58	Female	Kolkata	Book	Education	3	40119.65	120358.95
+ORD100730	2025-01-05	CUST4553	Customer_489	44	Female	Kolkata	Chair	Furniture	5	33187.56	165937.8
+ORD100731	2025-06-30	CUST1269	Customer_423	22	Female	Gaya	Book	Education	3	26807.04	80421.12
+ORD100732	2025-01-09	CUST6578	Customer_194	64	Female	Hyderabad	Shoes	Fashion	1	19202.88	19202.88
+ORD100733	2025-02-13	CUST2832	Customer_204	22	Male	Pune	Chair	Furniture	6	27085.46	162512.76
+ORD100734	2025-03-07	CUST8314	Customer_440	28	Female	Gaya	Chair	Furniture	3	24462.54	73387.62
+ORD100735	2025-01-27	CUST7026	Customer_317	28	Male	Bengaluru	Rice	Grocery	6	25359.39	152156.34
+ORD100736	2025-09-23	CUST2793	Customer_462	32	Female	Gaya	Mobile	Electronics	6	19210.66	115263.96
+ORD100737	2025-02-27	CUST7522	Customer_322	53	Female	Kolkata	Rice	Grocery	5	414.13	2070.65
+ORD100738	2025-12-29	CUST1987	Customer_35	24	Male	Kolkata	Laptop	Electronics	6	9761.46	58568.76
+ORD100739	2025-12-17	CUST9414	Customer_359	61	Female	Hyderabad	Rice	Grocery	4	19284.6	77138.4
+ORD100740	2025-07-13	CUST2589	Customer_426	49	Male	Delhi	Laptop	Electronics	4	21098.23	84392.92
+ORD100741	2025-09-30	CUST8851	Customer_118	64	Male	Kolkata	Chair	Furniture	2	1876.89	3753.78
+ORD100742	2025-10-31	CUST4103	Customer_454	33	Male	Pune	Rice	Grocery	7	9084.03	63588.21
+ORD100743	2025-03-09	CUST2138	Customer_303	42	Female	Gaya	Rice	Grocery	3	45959.58	137878.74
+ORD100744	2025-09-11	CUST9645	Customer_238	29	Male	Pune	Chair	Furniture	8	8692.39	69539.12
+ORD100745	2025-11-27	CUST5624	Customer_25	22	Male	Patna	Laptop	Electronics	7	45703.28	319922.96
+ORD100746	2025-11-13	CUST9518	Customer_192	22	Male	Pune	Mobile	Electronics	4	30973.53	123894.12
+ORD100747	2025-01-04	CUST9339	Customer_127	55	Male	Patna	Chair	Furniture	5	49147.41	245737.05
+ORD100748	2025-04-22	CUST9465	Customer_274	57	Male	Gaya	Laptop	Electronics	10	17533.55	175335.5
+ORD100749	2025-04-23	CUST6348	Customer_412	22	Female	Kolkata	Laptop	Electronics	5	18457.22	92286.1
+ORD100750	2025-07-18	CUST3730	Customer_273		Female		Chair	Furniture	10	43808.06	438080.6
+ORD100751	2025-01-11	CUST8058	Customer_273	60	Female	Pune	Book	Education	6	24375.93	146255.58
+ORD100752	2025-03-12	CUST2921	Customer_420	27	Male	Patna	Shoes	Fashion	4	34969.02	139876.08
+ORD100753	2025-09-19	CUST9650	Customer_361	33	Female	Hyderabad	Book	Education	1	17299.04	17299.04
+ORD100754	2025-01-24	CUST2604	Customer_356	40	Male	Kolkata	Mobile	Electronics	5	10274.45	51372.25
+ORD100755	2025-11-19	CUST9651	Customer_461	60	Female	Delhi	Book	Education	10	24270.17	242701.7
+ORD100756	2025-12-20	CUST1637	Customer_70	59	Male	Patna	Rice	Grocery	10	2066.93	20669.3
+ORD100757	2025-05-08	CUST9515	Customer_52	29	Female	Kolkata	Chair	Furniture	10	13304.47	133044.7
+ORD100758	2025-11-02	CUST7173	Customer_44	21	Male	Hyderabad	Mobile	Electronics	5	9442.5	47212.5
+ORD100759	2025-06-04	CUST6279	Customer_97	21	Female	Kolkata	Mobile	Electronics	10	25698.62	256986.2
+ORD100760	2025-12-27	CUST2867	Customer_221	61	Male	Hyderabad	Shoes	Fashion	8	32219.95	257759.6
+ORD100761	2025-10-02	CUST3851	Customer_487	59	Male	Delhi	Laptop	Electronics	2	14931.2	29862.4
+ORD100762	2025-12-07	CUST8729	Customer_72	48	Male	Kolkata	Chair	Furniture	4	40783.14	163132.56
+ORD100763	2025-05-01	CUST3580	Customer_60	56	Female	Gaya	Laptop	Electronics	5	17824.96	89124.8
+ORD100764	2025-10-13	CUST4706	Customer_200	32	Male	Bengaluru	Laptop	Electronics	10	49217.41	492174.1
+ORD100765	2025-07-05	CUST8834	Customer_413	61	Female	Mumbai	Rice	Grocery	2	36631.23	73262.46
+ORD100766	2025-06-24	CUST6815	Customer_295	43	Female	Patna	Chair	Furniture	3	5550.25	16650.75
+ORD100767	2025-03-31	CUST1790	Customer_12	43	Male	Hyderabad	Mobile	Electronics	1	12225.22	12225.22
+ORD100768	2025-05-09	CUST9952	Customer_453	30	Female	Bengaluru	Mobile	Electronics	10	19819.95	198199.5
+ORD100769	2025-10-10	CUST7600	Customer_208	23	Male	Pune	Laptop	Electronics	1	42736.43	42736.43
+ORD100770	2025-01-08	CUST9628	Customer_422	27	Male	Bengaluru	Chair	Furniture	2	36426.05	72852.1
+ORD100771	2025-10-31	CUST5415	Customer_460	29	Female	Delhi	Shoes	Fashion	1	12121.61	12121.61
+ORD100772	2025-10-16	CUST6752	Customer_52	65	Male	Kolkata	Rice	Grocery	5	11824.36	59121.8
+ORD100773	2025-04-24	CUST7110	Customer_176	60	Male	Hyderabad	Mobile	Electronics	4	988.45	3953.8
+ORD100774	2025-10-06	CUST5240	Customer_379	43	Male	Patna	Mobile	Electronics	7	13263.83	92846.81
+ORD100775	2025-01-10	CUST5505	Customer_189	38	Female	Bengaluru	Book	Education	6	35023.55	210141.3
+ORD100776	2025-07-09	CUST6116	Customer_343	32	Female	Gaya	Chair	Furniture	10	8630.9	86309
+ORD100777	2025-02-16	CUST3566	Customer_430	45	Female	Patna	Mobile	Electronics	6	29757.58	178545.48
+ORD100778	2025-12-04	CUST3763	Customer_257	57	Male	Hyderabad	Chair	Furniture	2	45538.2	91076.4
+ORD100779	2025-04-18	CUST3948	Customer_465	38	Male	Hyderabad	Chair	Furniture	6	19454.75	116728.5
+ORD100780	2025-07-29	CUST2369	Customer_259	56	Male	Mumbai	Chair	Furniture	3	21435.84	64307.52
+ORD100781	2025-02-21	CUST3542	Customer_156	51	Male	Patna	Laptop	Electronics	1	47618.43	47618.43
+ORD100782	2025-12-23	CUST7724	Customer_365	38	Male	Kolkata	Book	Education	4	25110.56	100442.24
+ORD100783	2025-09-20	CUST5419	Customer_263	65	Female	Patna	Book	Education	9	797.71	7179.39
+ORD100784	2025-12-11	CUST6571	Customer_156	43	Female	Pune	Chair	Furniture	3	25235.41	75706.23
+ORD100785	2025-01-18	CUST7650	Customer_453	50	Male	Kolkata	Book	Education	8	43467	347736
+ORD100786	2025-10-14	CUST7445	Customer_233	60	Female	Bengaluru	Shoes	Fashion	9	35691.39	321222.51
+ORD100787	2025-06-22	CUST6565	Customer_431	50	Female	Gaya	Book	Education	6	28107.77	168646.62
+ORD100788	2025-05-04	CUST2969	Customer_287	59	Male	Kolkata	Rice	Grocery	6	39662.1	237972.6
+ORD100789	2025-07-13	CUST3298	Customer_155	63	Female	Kolkata	Rice	Grocery	5	14533.4	72667
+ORD100790	2025-12-28	CUST3260	Customer_237	55	Male	Mumbai	Book	Education	9	12322.26	110900.34
+ORD100791	2025-09-03	CUST9962	Customer_161	45	Male	Mumbai	Chair	Furniture	10	18178.32	181783.2
+ORD100792	2025-05-21	CUST6814	Customer_70	62	Male	Bengaluru	Shoes	Fashion	9	6282.93	56546.37
+ORD100793	2025-12-11	CUST2859	Customer_395	21	Female	Kolkata	Rice	Grocery	4	40391.3	161565.2
+ORD100794	2025-05-24	CUST7228	Customer_200	21	Female	Bengaluru	Shoes	Fashion	3	39157.52	117472.56
+ORD100795	2025-01-30	CUST2551	Customer_343	19	Male	Patna	Book	Education	5	12334.78	61673.9
+ORD100796	2026-01-01	CUST6845	Customer_385	57	Female	Mumbai	Shoes	Fashion	9	38573.17	347158.53
+ORD100797	2025-07-22	CUST5806	Customer_167	48	Male	Bengaluru	Book	Education	6	18842.34	113054.04
+ORD100798	2025-07-01	CUST5718	Customer_251	62	Female	Kolkata	Shoes	Fashion	4	20118.35	80473.4
+ORD100799	2025-11-07	CUST8242	Customer_492	51	Male	Mumbai	Rice	Grocery	6	39243.45	235460.7
+ORD100800	2025-09-27	CUST1618	Customer_166		Male	Patna	Rice	Grocery	10	15891.66	158916.6
+ORD100801	2025-05-10	CUST3297	Customer_465	47	Male	Gaya	Mobile	Electronics	1	40350.67	40350.67
+ORD100802	2025-11-14	CUST4901	Customer_327	29	Female	Mumbai	Rice	Grocery	1	47545.23	47545.23
+ORD100803	2025-10-11	CUST3189	Customer_384	30	Female	Kolkata	Book	Education	4	17304.91	69219.64
+ORD100804	2025-12-11	CUST3690	Customer_413	32	Female	Delhi	Book	Education	6	17079.99	102479.94
+ORD100805	2025-05-22	CUST7876	Customer_34	57	Male	Bengaluru	Shoes	Fashion	9	44772.96	402956.64
+ORD100806	2025-03-02	CUST9089	Customer_303	50	Female	Gaya	Shoes	Fashion	10	32483.32	324833.2
+ORD100807	2025-10-05	CUST6442	Customer_10	62	Male	Kolkata	Chair	Furniture	9	47699.69	429297.21
+ORD100808	2025-06-20	CUST9514	Customer_180	28	Female	Patna	Chair	Furniture	2	23127.63	46255.26
+ORD100809	2025-06-02	CUST7903	Customer_163	60	Female	Bengaluru	Shoes	Fashion	6	16882.56	101295.36
+ORD100810	2025-06-04	CUST1658	Customer_324	52	Male	Hyderabad	Rice	Grocery	6	32296.32	193777.92
+ORD100811	2025-01-04	CUST6719	Customer_394	30	Female	Patna	Book	Education	3	15090.15	45270.45
+ORD100812	2025-01-31	CUST4941	Customer_457	50	Female	Mumbai	Chair	Furniture	2	30197.53	60395.06
+ORD100813	2025-05-14	CUST5851	Customer_418	50	Male	Patna	Mobile	Electronics	2	41544.45	83088.9
+ORD100814	2025-09-17	CUST1149	Customer_14	40	Female	Hyderabad	Laptop	Electronics	8	42593.69	340749.52
+ORD100815	2025-09-08	CUST6336	Customer_63	52	Male	Delhi	Mobile	Electronics	1	26771.99	26771.99
+ORD100816	2025-06-04	CUST1960	Customer_367	44	Male	Kolkata	Rice	Grocery	9	31690.41	285213.69
+ORD100817	2025-03-29	CUST6933	Customer_224	23	Female	Patna	Rice	Grocery	6	20913.85	125483.1
+ORD100818	2025-07-05	CUST3006	Customer_343	49	Male	Hyderabad	Chair	Furniture	7	36034.1	252238.7
+ORD100819	2025-12-09	CUST8754	Customer_77	28	Male	Kolkata	Mobile	Electronics	8	21646.64	173173.12
+ORD100820	2025-01-09	CUST9458	Customer_391	60	Male	Bengaluru	Laptop	Electronics	1	21553.66	21553.66
+ORD100821	2025-06-16	CUST4979	Customer_273	45	Male	Mumbai	Book	Education	3	17152.2	51456.6
+ORD100822	2025-09-15	CUST6340	Customer_125	37	Female	Gaya	Rice	Grocery	1	21368.29	21368.29
+ORD100823	2025-07-21	CUST7814	Customer_134	20	Female	Bengaluru	Shoes	Fashion	7	47413.32	331893.24
+ORD100824	2025-03-30	CUST8199	Customer_39	64	Female	Gaya	Chair	Furniture	4	2716.24	10864.96
+ORD100825	2025-07-13	CUST9718	Customer_11	57	Female		Laptop	Electronics	2	45863.13	91726.26
+ORD100826	2025-04-05	CUST7065	Customer_335	24	Female	Bengaluru	Shoes	Fashion	5	48228.96	241144.8
+ORD100827	2025-06-19	CUST6162	Customer_165	42	Male	Mumbai	Laptop	Electronics	1	31849.44	31849.44
+ORD100828	2025-11-03	CUST6944	Customer_460	33	Male	Gaya	Book	Education	4	8685.69	34742.76
+ORD100829	2025-02-27	CUST8319	Customer_362	44	Male	Delhi	Rice	Grocery	2	49685.64	99371.28
+ORD100830	2025-04-10	CUST6540	Customer_230	19	Male	Kolkata	Shoes	Fashion	8	10921.12	87368.96
+ORD100831	2025-01-09	CUST8453	Customer_68	53	Female	Patna	Laptop	Electronics	3	33896.35	101689.05
+ORD100832	2025-08-16	CUST5605	Customer_23	30	Female	Kolkata	Shoes	Fashion	4	31512.79	126051.16
+ORD100833	2025-11-05	CUST8704	Customer_440	20	Female	Kolkata	Mobile	Electronics	6	17944.07	107664.42
+ORD100834	2025-12-03	CUST3264	Customer_227	51	Female	Gaya	Mobile	Electronics	3	14145.7	42437.1
+ORD100835	2025-03-21	CUST9364	Customer_352	62	Female	Gaya	Book	Education	3	33186.38	99559.14
+ORD100836	2025-06-10	CUST3366	Customer_47	23	Male	Patna	Mobile	Electronics	5	24537.11	122685.55
+ORD100837	2025-09-05	CUST6067	Customer_499	26	Male	Kolkata	Mobile	Electronics	4	7989.47	31957.88
+ORD100838	2025-11-27	CUST5389	Customer_362	44	Female	Mumbai	Shoes	Fashion	6	9784.56	58707.36
+ORD100839	2025-05-12	CUST8766	Customer_140	47	Female	Hyderabad	Laptop	Electronics	5	47021.1	235105.5
+ORD100050	2025-08-03	CUST5585	Customer_289	35	Male	Kolkata	Chair	Furniture	9	28747.47	258727.23
+ORD100841	2025-04-16	CUST7544	Customer_225	26	Male	Mumbai	Book	Education	10	35093.39	350933.9
+ORD100842	2025-11-06	CUST8217	Customer_83	43	Female	Delhi	Book	Education	3	22843.06	68529.18
+ORD100843	2025-06-05	CUST6780	Customer_262	42	Female	Hyderabad	Book	Education	7	38502.79	269519.53
+ORD100844	2025-08-22	CUST9804	Customer_284	32	Male	Patna	Mobile	Electronics	5	45283.42	226417.1
+ORD100845	2025-11-07	CUST5876	Customer_389	42	Female	Patna	Mobile	Electronics	6	37149.97	222899.82
+ORD100846	2025-09-29	CUST1026	Customer_445	65	Female	Kolkata	Book	Education	7	23566.47	164965.29
+ORD100847	2025-11-08	CUST5432	Customer_163	57	Male	Patna	Shoes	Fashion	10	1557.12	15571.2
+ORD100848	2025-03-28	CUST8575	Customer_481	21	Male	Patna	Book	Education	1	38929.37	38929.37
+ORD100849	2025-03-17	CUST5455	Customer_287	26	Male	Bengaluru	Chair	Furniture	2	43357.83	86715.66
+ORD100850	2025-04-12	CUST2834	Customer_98		Male	Kolkata	Rice	Grocery	9	30091.26	270821.34
+ORD100851	2025-06-29	CUST4431	Customer_177	19	Male	Gaya	Chair	Furniture	10	3051.95	30519.5
+ORD100852	2025-06-01	CUST3744	Customer_2	20	Female	Mumbai	Shoes	Fashion	3	31063.57	93190.71
+ORD100853	2025-03-17	CUST1962	Customer_116	23	Male	Delhi	Rice	Grocery	10	5580.23	55802.3
+ORD100854	2025-06-25	CUST7787	Customer_139	40	Male	Pune	Book	Education	8	35859.94	286879.52
+ORD100855	2025-05-19	CUST3679	Customer_242	48	Male	Patna	Shoes	Fashion	5	47893	239465
+ORD100856	2025-05-26	CUST8455	Customer_468	37	Female	Bengaluru	Shoes	Fashion	2	47996.02	95992.04
+ORD100857	2025-09-18	CUST4973	Customer_443	24	Male	Kolkata	Shoes	Fashion	1	42500.65	42500.65
+ORD100858	2025-12-20	CUST7578	Customer_245	38	Female	Delhi	Rice	Grocery	8	7543.31	60346.48
+ORD100859	2025-07-28	CUST9287	Customer_281	54	Female	Bengaluru	Book	Education	4	7779.34	31117.36
+ORD100860	2025-07-10	CUST3430	Customer_184	51	Female	Kolkata	Mobile	Electronics	6	35959.07	215754.42
+ORD100861	2025-10-15	CUST9817	Customer_388	45	Male	Patna	Mobile	Electronics	7	9471.49	66300.43
+ORD100862	2025-09-28	CUST7072	Customer_4	62	Female	Gaya	Shoes	Fashion	8	26327.39	210619.12
+ORD100863	2025-05-10	CUST9510	Customer_15	63	Female	Delhi	Chair	Furniture	9	48313.36	434820.24
+ORD100864	2025-11-20	CUST3327	Customer_94	19	Female	Pune	Laptop	Electronics	2	45217.92	90435.84
+ORD100865	2025-07-20	CUST2202	Customer_26	26	Female	Patna	Chair	Furniture	2	40130.21	80260.42
+ORD100866	2025-12-23	CUST3767	Customer_470	49	Female	Hyderabad	Chair	Furniture	7	283.1	1981.7
+ORD100867	2025-01-09	CUST4947	Customer_352	58	Male	Bengaluru	Chair	Furniture	5	7521.13	37605.65
+ORD100868	2025-06-14	CUST4888	Customer_13	38	Male	Pune	Shoes	Fashion	5	8055.03	40275.15
+ORD100869	2025-12-21	CUST4996	Customer_184	64	Male	Delhi	Book	Education	4	28263.33	113053.32
+ORD100870	2025-09-12	CUST4112	Customer_71	33	Female	Kolkata	Shoes	Fashion	4	12941.53	51766.12
+ORD100871	2025-03-16	CUST1442	Customer_371	22	Female	Pune	Book	Education	1	27918.98	27918.98
+ORD100872	2025-12-23	CUST2757	Customer_366	55	Male	Patna	Mobile	Electronics	3	21349.35	64048.05
+ORD100873	2025-11-18	CUST5319	Customer_129	35	Female	Mumbai	Mobile	Electronics	5	27648.52	138242.6
+ORD100874	2025-12-12	CUST4391	Customer_214	36	Male	Hyderabad	Mobile	Electronics	5	39484.31	197421.55
+ORD100875	2025-10-12	CUST7317	Customer_304	25	Male	Delhi	Chair	Furniture	6	2417.66	14505.96
+ORD100876	2025-11-30	CUST7473	Customer_372	36	Female	Mumbai	Rice	Grocery	5	40104.71	200523.55
+ORD100877	2025-12-19	CUST9104	Customer_443	37	Male	Bengaluru	Book	Education	4	22929.61	91718.44
+ORD100878	2025-11-25	CUST7091	Customer_1	48	Female	Mumbai	Rice	Grocery	10	23757.31	237573.1
+ORD100879	2025-05-18	CUST1258	Customer_443	40	Male	Hyderabad	Laptop	Electronics	7	6769.87	47389.09
+ORD100880	2025-10-08	CUST1691	Customer_177	55	Male	Mumbai	Mobile	Electronics	2	7104.93	14209.86
+ORD100881	2025-06-27	CUST9404	Customer_463	19	Female	Gaya	Book	Education	2	35430.53	70861.06
+ORD100882	2025-08-22	CUST6532	Customer_187	43	Female	Hyderabad	Rice	Grocery	8	44811.59	358492.72
+ORD100883	2025-06-03	CUST1779	Customer_378	65	Female	Delhi	Shoes	Fashion	10	16661.37	166613.7
+ORD100884	2025-03-07	CUST4651	Customer_359	54	Male	Kolkata	Mobile	Electronics	7	14207.04	99449.28
+ORD100885	2025-05-07	CUST9027	Customer_153	43	Female	Mumbai	Shoes	Fashion	8	3220.99	25767.92
+ORD100886	2025-08-12	CUST1396	Customer_479	34	Male	Pune	Chair	Furniture	1	21572.48	21572.48
+ORD100887	2025-01-15	CUST9132	Customer_210	21	Female	Pune	Rice	Grocery	8	38808.88	310471.04
+ORD100888	2025-11-26	CUST4926	Customer_102	45	Male	Delhi	Book	Education	2	6525.25	13050.5
+ORD100889	2025-03-25	CUST3987	Customer_126	55	Female	Pune	Rice	Grocery	9	36721.83	330496.47
+ORD100890	2025-08-30	CUST5136	Customer_257	30	Male	Mumbai	Rice	Grocery	1	16506.48	16506.48
+ORD100891	2025-02-11	CUST8849	Customer_380	19	Female	Patna	Book	Education	4	45273.26	181093.04
+ORD100892	2025-04-26	CUST3603	Customer_448	56	Female	Delhi	Rice	Grocery	1	15061.67	15061.67
+ORD100893	2025-05-18	CUST4073	Customer_353	25	Female	Pune	Shoes	Fashion	3	30814.91	92444.73
+ORD100894	2025-12-01	CUST7068	Customer_106	24	Male	Hyderabad	Book	Education	8	36507.56	292060.48
+ORD100895	2025-10-20	CUST5762	Customer_404	20	Female	Mumbai	Book	Education	1	31247.14	31247.14
+ORD100896	2025-11-05	CUST1611	Customer_451	49	Male	Patna	Rice	Grocery	3	15350	46050
+ORD100897	2025-06-07	CUST1806	Customer_354	58	Male	Patna	Chair	Furniture	9	7148.05	64332.45
+ORD100898	2025-11-02	CUST4730	Customer_484	20	Female	Patna	Laptop	Electronics	8	25411.08	203288.64
+ORD100899	2025-12-15	CUST7164	Customer_251	64	Male	Pune	Shoes	Fashion	10	28254.51	282545.1
+ORD100900	2025-04-27	CUST3867	Customer_54		Female		Laptop	Electronics	5	5069.79	25348.95
+ORD100901	2025-10-21	CUST6152	Customer_438	39	Female	Bengaluru	Mobile	Electronics	3	39619.15	118857.45
+ORD100902	2025-11-19	CUST6881	Customer_158	41	Female	Delhi	Laptop	Electronics	7	42494.73	297463.11
+ORD100903	2025-11-12	CUST3438	Customer_98	56	Male	Patna	Shoes	Fashion	6	24739.29	148435.74
+ORD100904	2025-03-25	CUST1890	Customer_277	21	Male	Gaya	Chair	Furniture	3	43166.95	129500.85
+ORD100905	2025-01-11	CUST9994	Customer_13	49	Male	Delhi	Chair	Furniture	6	43613.07	261678.42
+ORD100906	2025-12-01	CUST1906	Customer_76	36	Male	Hyderabad	Chair	Furniture	2	20357.35	40714.7
+ORD100907	2025-01-19	CUST4977	Customer_359	33	Male	Mumbai	Chair	Furniture	5	40193.89	200969.45
+ORD100908	2025-02-14	CUST6241	Customer_242	55	Male	Hyderabad	Chair	Furniture	2	9063.83	18127.66
+ORD100909	2025-08-13	CUST1759	Customer_71	64	Female	Delhi	Laptop	Electronics	5	21830.06	109150.3
+ORD100910	2025-07-28	CUST4515	Customer_281	48	Female	Hyderabad	Rice	Grocery	2	39424.04	78848.08
+ORD100911	2025-06-06	CUST6309	Customer_345	55	Female	Mumbai	Rice	Grocery	2	30743.1	61486.2
+ORD100912	2025-02-10	CUST2384	Customer_365	49	Male	Gaya	Laptop	Electronics	3	10131.58	30394.74
+ORD100913	2025-05-04	CUST5025	Customer_159	28	Female	Patna	Book	Education	1	20875.52	20875.52
+ORD100914	2025-07-28	CUST5363	Customer_86	22	Female	Pune	Shoes	Fashion	3	43152.69	129458.07
+ORD100915	2025-05-21	CUST1753	Customer_493	58	Female	Hyderabad	Shoes	Fashion	1	3239.94	3239.94
+ORD100916	2025-02-27	CUST7186	Customer_150	36	Female	Mumbai	Shoes	Fashion	1	10625.65	10625.65
+ORD100917	2025-04-03	CUST2804	Customer_115	32	Female	Pune	Mobile	Electronics	3	30169.38	90508.14
+ORD100918	2025-11-06	CUST1997	Customer_219	29	Female	Patna	Mobile	Electronics	2	29914.46	59828.92
+ORD100919	2025-11-19	CUST7609	Customer_327	41	Female	Pune	Shoes	Fashion	5	30991.63	154958.15
+ORD100920	2025-12-08	CUST7026	Customer_105	36	Female	Bengaluru	Mobile	Electronics	7	15799.46	110596.22
+ORD100921	2025-05-06	CUST6414	Customer_82	30	Male	Delhi	Mobile	Electronics	6	10404.98	62429.88
+ORD100922	2025-10-19	CUST3652	Customer_436	59	Male	Hyderabad	Book	Education	1	21496.95	21496.95
+ORD100923	2025-10-08	CUST4106	Customer_226	33	Male	Gaya	Rice	Grocery	7	42785.56	299498.92
+ORD100924	2025-11-13	CUST7933	Customer_232	50	Male	Bengaluru	Rice	Grocery	10	9123.6	91236
+ORD100925	2025-06-10	CUST9299	Customer_13	62	Female	Delhi	Mobile	Electronics	6	35834.15	215004.9
+ORD100926	2025-12-24	CUST5160	Customer_144	52	Female	Delhi	Book	Education	3	653.97	1961.91
+ORD100927	2025-01-31	CUST2260	Customer_325	54	Male	Kolkata	Mobile	Electronics	3	3846.65	11539.95
+ORD100928	2025-08-03	CUST7676	Customer_42	39	Female	Bengaluru	Rice	Grocery	10	40522.56	405225.6
+ORD100929	2025-08-29	CUST7405	Customer_15	57	Male	Mumbai	Shoes	Fashion	4	39917.24	159668.96
+ORD100930	2025-12-07	CUST4565	Customer_359	65	Female	Delhi	Rice	Grocery	1	23886.69	23886.69
+ORD100931	2025-01-18	CUST6319	Customer_393	32	Female	Bengaluru	Shoes	Fashion	1	46629.03	46629.03
+ORD100932	2025-08-04	CUST4077	Customer_138	50	Male	Mumbai	Laptop	Electronics	4	27478.45	109913.8
+ORD100933	2025-01-21	CUST8537	Customer_494	50	Female	Hyderabad	Laptop	Electronics	8	4925.05	39400.4
+ORD100934	2025-04-02	CUST6407	Customer_107	63	Male	Kolkata	Shoes	Fashion	8	35023.64	280189.12
+ORD100935	2025-11-01	CUST2025	Customer_239	37	Female	Delhi	Chair	Furniture	2	49387.2	98774.4
+ORD100936	2025-11-10	CUST1122	Customer_447	65	Female	Kolkata	Rice	Grocery	4	30607.95	122431.8
+ORD100937	2025-10-22	CUST1997	Customer_437	40	Male	Patna	Chair	Furniture	10	7627.77	76277.7
+ORD100938	2025-09-28	CUST9287	Customer_420	30	Male	Pune	Shoes	Fashion	3	44146.06	132438.18
+ORD100939	2025-12-13	CUST5413	Customer_20	62	Male	Bengaluru	Laptop	Electronics	7	31015.64	217109.48
+ORD100940	2025-08-22	CUST8466	Customer_66	43	Male	Hyderabad	Laptop	Electronics	1	47743.08	47743.08
+ORD100941	2025-06-11	CUST9493	Customer_34	35	Male	Gaya	Laptop	Electronics	10	12754.35	127543.5
+ORD100942	2025-04-02	CUST3576	Customer_397	53	Male	Hyderabad	Laptop	Electronics	7	45883.95	321187.65
+ORD100943	2025-07-27	CUST2586	Customer_386	64	Male	Pune	Laptop	Electronics	5	16990.85	84954.25
+ORD100944	2025-07-13	CUST3499	Customer_139	20	Male	Mumbai	Chair	Furniture	2	20191.53	40383.06
+ORD100945	2025-08-12	CUST7718	Customer_293	26	Male	Delhi	Mobile	Electronics	8	46866.95	374935.6
+ORD100946	2025-06-28	CUST3330	Customer_450	62	Female	Hyderabad	Mobile	Electronics	8	20319.29	162554.32
+ORD100947	2025-08-04	CUST9113	Customer_175	61	Male	Hyderabad	Book	Education	6	31857.18	191143.08
+ORD100948	2025-02-24	CUST1004	Customer_191	64	Female	Bengaluru	Mobile	Electronics	2	4160.77	8321.54
+ORD100949	2025-05-17	CUST8381	Customer_112	40	Male	Kolkata	Book	Education	10	47314.42	473144.2
+ORD100950	2025-11-01	CUST6316	Customer_59		Male	Pune	Laptop	Electronics	9	34569.56	311126.04
+ORD100951	2025-05-17	CUST2403	Customer_258	22	Male	Pune	Mobile	Electronics	8	29747.29	237978.32
+ORD100952	2025-02-13	CUST1357	Customer_361	48	Male	Delhi	Shoes	Fashion	8	24450.18	195601.44
+ORD100953	2025-04-16	CUST4337	Customer_269	53	Female	Kolkata	Mobile	Electronics	4	13994.12	55976.48
+ORD100954	2025-08-11	CUST9175	Customer_441	36	Male	Mumbai	Shoes	Fashion	9	23583.66	212252.94
+ORD100955	2025-06-16	CUST7177	Customer_40	21	Male	Hyderabad	Shoes	Fashion	3	25138.65	75415.95
+ORD100956	2025-12-10	CUST9009	Customer_424	43	Male	Mumbai	Mobile	Electronics	3	25618.42	76855.26
+ORD100957	2025-03-07	CUST8996	Customer_165	59	Male	Hyderabad	Shoes	Fashion	3	42044.69	126134.07
+ORD100958	2025-04-10	CUST3759	Customer_313	65	Female	Mumbai	Rice	Grocery	9	33475.97	301283.73
+ORD100959	2025-01-09	CUST9966	Customer_455	46	Female	Kolkata	Rice	Grocery	5	29215.06	146075.3
+ORD100050	2025-02-09	CUST7188	Customer_89	62	Male	Bengaluru	Mobile	Electronics	1	34619.77	34619.77
+ORD100961	2025-10-31	CUST6311	Customer_257	65	Female	Mumbai	Book	Education	9	33480.07	301320.63
+ORD100962	2025-04-20	CUST8525	Customer_126	40	Female	Gaya	Shoes	Fashion	10	8532.9	85329
+ORD100963	2025-12-09	CUST9285	Customer_452	49	Female	Gaya	Laptop	Electronics	7	31899.76	223298.32
+ORD100964	2025-12-08	CUST8387	Customer_133	48	Female	Bengaluru	Chair	Furniture	5	30847.69	154238.45
+ORD100965	2025-09-02	CUST5726	Customer_192	20	Male	Pune	Mobile	Electronics	2	39578.6	79157.2
+ORD100966	2025-05-13	CUST7238	Customer_335	54	Female	Delhi	Mobile	Electronics	8	35028.53	280228.24
+ORD100967	2025-07-05	CUST3843	Customer_209	44	Female	Bengaluru	Mobile	Electronics	6	6287.85	37727.1
+ORD100968	2025-02-15	CUST7185	Customer_285	61	Female	Delhi	Chair	Furniture	3	32751.77	98255.31
+ORD100969	2025-07-21	CUST7757	Customer_494	58	Male	Mumbai	Laptop	Electronics	9	24421.73	219795.57
+ORD100970	2025-08-08	CUST1713	Customer_457	27	Female	Bengaluru	Shoes	Fashion	1	31739.18	31739.18
+ORD100971	2025-02-22	CUST6987	Customer_107	31	Female	Gaya	Rice	Grocery	1	6976.56	6976.56
+ORD100972	2025-09-05	CUST5829	Customer_37	32	Male	Delhi	Book	Education	4	9989.04	39956.16
+ORD100973	2025-11-05	CUST2542	Customer_219	43	Male	Hyderabad	Laptop	Electronics	10	43146.39	431463.9
+ORD100974	2025-07-28	CUST4869	Customer_392	37	Male	Kolkata	Laptop	Electronics	10	48566.78	485667.8
+ORD100975	2025-10-15	CUST2870	Customer_311	25	Female		Book	Education	6	6189.16	37134.96
+ORD100976	2025-05-29	CUST5338	Customer_269	22	Female	Patna	Shoes	Fashion	3	46910.35	140731.05
+ORD100977	2025-10-16	CUST5373	Customer_256	24	Male	Delhi	Shoes	Fashion	1	25737.43	25737.43
+ORD100978	2025-02-20	CUST2256	Customer_284	50	Male	Hyderabad	Shoes	Fashion	3	38656.45	115969.35
+ORD100979	2025-06-13	CUST7388	Customer_6	48	Male	Hyderabad	Rice	Grocery	6	44566.74	267400.44
+ORD100980	2025-11-22	CUST1159	Customer_492	30	Male	Pune	Laptop	Electronics	5	16513.54	82567.7
+ORD100981	2025-08-03	CUST9081	Customer_448	24	Male	Hyderabad	Book	Education	6	5066.44	30398.64
+ORD100982	2025-03-30	CUST4003	Customer_305	54	Female	Bengaluru	Rice	Grocery	10	46852.2	468522
+ORD100983	2025-09-03	CUST6511	Customer_15	54	Male	Mumbai	Shoes	Fashion	3	18013.26	54039.78
+ORD100984	2025-11-07	CUST2836	Customer_434	46	Female	Patna	Shoes	Fashion	4	36188.72	144754.88
+ORD100985	2025-05-19	CUST3730	Customer_397	58	Female	Gaya	Chair	Furniture	3	33517.79	100553.37
+ORD100986	2025-03-27	CUST9945	Customer_495	24	Male	Hyderabad	Rice	Grocery	1	3375.35	3375.35
+ORD100987	2025-03-16	CUST1603	Customer_434	37	Female	Mumbai	Mobile	Electronics	4	34140.07	136560.28
+ORD100988	2025-12-16	CUST9871	Customer_187	27	Female	Pune	Mobile	Electronics	2	17345.15	34690.3
+ORD100989	2025-10-18	CUST2418	Customer_425	57	Male	Gaya	Chair	Furniture	2	46527.93	93055.86
+ORD100990	2025-04-14	CUST2126	Customer_385	34	Male	Patna	Rice	Grocery	1	21819.5	21819.5
+ORD100991	2025-02-28	CUST1284	Customer_375	31	Male	Bengaluru	Mobile	Electronics	4	26365.27	105461.08
+ORD100992	2025-08-20	CUST6389	Customer_484	27	Male	Kolkata	Chair	Furniture	9	34835.55	313519.95
+ORD100993	2025-06-16	CUST9381	Customer_10	52	Male	Patna	Book	Education	8	44625.98	357007.84
+ORD100994	2025-07-11	CUST2967	Customer_483	52	Female	Mumbai	Chair	Furniture	5	7279.34	36396.7
+ORD100995	2025-07-30	CUST9092	Customer_97	64	Male	Mumbai	Chair	Furniture	1	37930.19	37930.19
+ORD100996	2025-06-12	CUST9351	Customer_352	36	Male	Pune	Book	Education	9	44322.64	398903.76
+ORD100997	2025-11-07	CUST6410	Customer_301	61	Male	Gaya	Laptop	Electronics	9	35405.54	318649.86
+ORD100998	2025-09-03	CUST7618	Customer_154	25	Male	Gaya	Shoes	Fashion	5	18454.65	92273.25
+ORD100999	2025-09-30	CUST9544	Customer_140	62	Female	Hyderabad	Laptop	Electronics	9	12971.59	116744.31
+ORD101000	2025-02-21	CUST9501	Customer_241		Male	Delhi	Mobile	Electronics	9	2879.01	25911.09
+ORD101001	2025-04-23	CUST2714	Customer_98	58	Female	Gaya	Chair	Furniture	9	22493.87	202444.83
